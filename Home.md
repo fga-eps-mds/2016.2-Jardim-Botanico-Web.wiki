@@ -2,7 +2,7 @@ Welcome to the 2016.2-Time06 wiki!
 
 ### Membros
 
-GPP -
+##GPP -
 
 Adailson Pinho dos Santos	        13/0140724
 Daniel Lucas Assunção Teles	        12/0114411
@@ -10,7 +10,7 @@ Gustavo Moreira Nascimento Araujo	11/0061250
 João Paulo Alves Ferreira	        10/0013929
 Nicácio Arruda Bezerra Neto	        13/0015857
 
-MDS -
+##MDS -
 
 Bernardo Henrique Rosa Lima	        14/0131973
 Diego Barbosa da Mota França	        14/0136355
@@ -18,4 +18,4 @@ Isaque Alves de Lima	                14/0144544
 João Henrique Egewarth	                14/0145575
 Mariana de Souza Mendes	                14/0154027
 
-- [Folha de Estilo](https://github.com/fga-gpp-mds/2016.2-Time06/wiki)
+- [Folha de Estilo](https://github.com/fga-gpp-mds/2016.2-Time06/wiki/Folha-de-Estilo)
