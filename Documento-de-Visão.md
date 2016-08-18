@@ -63,8 +63,12 @@ ___
 
 
 ## 1. Introdução
+###   De forma genérica, este documento aborda o desenvolvimento de um projeto para a sociedade. Mostra os aspectos deste processo, seus pontos vitais e técnicas utilizadas. Procura explicar de forma simplificada para o cliente as principais informações necessárias para o desenvolvimento deste.
+
 
 >### 1.1 Finalidade
+>####   O objetivo é desenvolver um projeto de engenharia, abrangendo todas as disciplinas até agora estudadas. Este, por sua vez, aplica cada fase do ciclo de vida de um software e metodologias específicas para produção de projetos em grupo.
+	A finalidade do projeto é desenvolver uma aplicação web que atenda à sociedade, estendendo o papel de alunos a cidadãos. Implementando um mapa interativo do Jardim Botânico de Brasília, visamos auxiliar e incentivar a população do DF a visitar e conhecer esta atração ecológica.
 
 >### 1.2 Escopo
 
