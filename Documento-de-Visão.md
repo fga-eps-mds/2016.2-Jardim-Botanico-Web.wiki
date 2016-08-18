@@ -19,3 +19,16 @@ ___
 >##### [3.3 Descrição do Problema](#33-descrição-do-problema-1)
 >##### [3.4 Diagrama Causa-Efeito](#34-diagrama-causa-efeito-1)
 >##### [3.5 Sentença de Posição de Produto](#35-sentença-de-posição-de-produto-1)
+
+#### [4. Descrições dos Usuários](#4-descrições-dos-usuários-1)
+>##### [4.1 Resumo dos Usuários](#41-resumo-dos-usuários-1)
+
+#### [5. Visão Geral do Produto](#5-visão-geral-do-produto-1)
+>##### [5.1 Perspectiva do Produto](#51-perspectiva-do-produto-1)
+
+#### [6. Requisitos Funcionais](#6--1)
+>##### [6.1 Épicos](#61-épicos-1)
+>##### [6.2 Features](#62-features-1)
+>##### [6.3 Histórias de Usuário](#63-histórias-de-usuário-1)
+>##### [6.4 Matriz de Rastreabilidade de Requisitos Funcionais](#64-matriz-de-rastreabilidade-de-requisitos-funcionais-1)
+>##### [6.5 Critérios de Aceitação](#65-critérios-de-aceitação-1)
