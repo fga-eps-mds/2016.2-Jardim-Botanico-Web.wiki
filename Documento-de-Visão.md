@@ -43,3 +43,48 @@ ___
 ### 1.2 Escopo
 
 ### 1.3 Definições, Acrônimos e Abreviaturas
+
+
+## 2. Técnicas de Elicitação
+
+>### 2.1 Workshop
+
+>### 2.2 Métodos
+
+>### 2.3 Prototipação
+
+
+## 3. Posicionamento
+
+>### 3.1 Oportunidade de Negócio
+
+>### 3.2 Tema de Investimento
+
+>### 3.3 Descrição do Problema
+
+>### 3.4 Diagrama Causa-Efeito
+
+>### 3.5 Sentença de Posição de Produto
+
+
+## 4. Descrições dos Usuários
+
+>### 4.1 Resumo dos Usuários
+
+
+## 5. Visão Geral do Produto
+
+>### 5.1 Perspectiva do Produto
+
+
+## 6. Requisitos Funcionais
+
+>### 6.1 Épicos
+
+>### 6.2 Features
+
+>### 6.3 Histórias de Usuário
+
+>### 6.4 Matriz de Rastreabilidade de Requisitos Funcionais
+
+>### 6.5 Critérios de Aceitação
