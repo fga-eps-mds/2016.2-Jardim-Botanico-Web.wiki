@@ -38,11 +38,12 @@ ___
 
 ## 1. Introdução
 
-### 1.1 Finalidade
+>### 1.1 Finalidade
 
-### 1.2 Escopo
+>### 1.2 Escopo
 
-### 1.3 Definições, Acrônimos e Abreviaturas
+>### 1.3 Definições, Acrônimos e Abreviaturas
+
 
 
 ## 2. Técnicas de Elicitação
