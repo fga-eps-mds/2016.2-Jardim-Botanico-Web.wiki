@@ -32,3 +32,14 @@ ___
 >##### [6.3 Histórias de Usuário](#63-histórias-de-usuário-1)
 >##### [6.4 Matriz de Rastreabilidade de Requisitos Funcionais](#64-matriz-de-rastreabilidade-de-requisitos-funcionais-1)
 >##### [6.5 Critérios de Aceitação](#65-critérios-de-aceitação-1)
+
+___
+
+
+## 1. Introdução
+
+### 1.1 Finalidade
+
+### 1.2 Escopo
+
+### 1.3 Definições, Acrônimos e Abreviaturas
