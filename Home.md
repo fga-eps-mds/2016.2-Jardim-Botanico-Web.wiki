@@ -1,4 +1,4 @@
-Welcome to the 2016.2-Time06 wiki!
+![](https://scontent.fbsb3-1.fna.fbcdn.net/v/t1.0-9/12088108_905510626194440_8421210906634398139_n.jpg?oh=28fe6ecf5b8d463c85a6ac760e56d40d&oe=583E3F90)
 
 ### Membros
 
