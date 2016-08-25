@@ -5,6 +5,8 @@
 
 [EAP](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki)
 
+[Atas de reunião](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki/Atas-de-Reuni%C3%A3o)
+
 ***
 
 ### Desenvolvimento
