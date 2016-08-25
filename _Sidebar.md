@@ -8,7 +8,7 @@
 ***
 
 ### Desenvolvimento
-[Documento de visão](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki/_Sidebar)
+[Documento de visão](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki/Documento-de-Vis%C3%A3o)
 
 [Documento de arquitetura](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki)
 
