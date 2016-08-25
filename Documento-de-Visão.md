@@ -118,6 +118,19 @@ Essa aplicação web busca aumentar a visibilidade do Jardim Botânico e informa
 
 >### 4.1 Resumo dos Usuários
 
+| Nome                                                          | Descrição                                                                                                   |
+|---------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------|
+| Funcionários do Jardim Botânico responsáveis por agendamentos | Usuários responsáveis por administrar o agendamento de visitas e eventos realizados no Jardim Botânico.     |
+| Visitantes da aplicação web                                   | Usuários interessados em visitar o parque ou adquirir conhecimentos sobre educação e preservação ambiental. |
+######_Tabela 3: Tabela de resumo do usuário._
+
+>### 4.2 Resumo da Parte Envolvida
+
+| Nome                        | Descrição                                                                                                                                                | Responsabilidades                                 |
+|-----------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------|
+| Equipe de programação       | Alunos da disciplina de Metodologias de Desenvolvimento de Software graduandos em Engenharia de Software da Universidade de Brasília - Faculdade do Gama | Desenvolvimento da aplicação web.                 |
+| Equipe de Gestão de Projeto | Alunos da disciplina de Metodologias de Desenvolvimento de Software graduandos em Engenharia de Software da Universidade de Brasília - Faculdade do Gama | Gestão do projeto e da equipe de desenvolvimento. |
+######_Tabela 4: Tabela de resumo da parte envolvida._
 
 ## 5. Visão Geral do Produto
 
