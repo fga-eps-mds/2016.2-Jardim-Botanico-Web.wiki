@@ -91,9 +91,9 @@ O site do Jardim Botânico de Brasília  mostra todas as informações do própr
 Jardim Botânico é um local de grande potencial turístico e educativo que infelizmente, não é muito visitado e conhecido. Uma parte significativa da população do Distrito Federal não sabe ao certo as características do parque assim como suas atrações e horários de funcionamento. Fora isso, os administradores do JBB desejam ampliar os meios pelos quais podem proporcionar educação e conscientização ambiental às pessoas interessadas.
 Essa aplicação web busca aumentar a visibilidade do Jardim Botânico e informações sobre o seu funcionamento, assim como ensinar sobre o meio ambiente e conscientizar a população acerca da importância da preservação do Cerrado.
 
->### 3.2 Tema de Investimento
+>#### 3.2 Tema de Investimento
 
->### 3.3 Descrição do Problema
+>#### 3.3 Descrição do Problema
 | O problema            | Apesar do Jardim Botânico ter sido inaugurado em 1985, ele ainda é pouco conhecido pela população de Brasília. Além disso, falta de conscientização a respeito do meio ambiente é muito grande. |
 |-----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | afeta                 | O Jardim Botânico e seus visitantes                                                                                                                                                             |
@@ -102,9 +102,9 @@ Essa aplicação web busca aumentar a visibilidade do Jardim Botânico e informa
           |
 ######_Tabela 1: Tabela de descrição do problema._
 
->### 3.4 Diagrama Causa-Efeito
+>#### 3.4 Diagrama Causa-Efeito
 
->### 3.5 Sentença de Posição de Produto
+>#### 3.5 Sentença de Posição de Produto
 | Para                | Jardim Botânico de Brasília                                                                                                                        |
 |---------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|
 | Que                 | Necessita informar melhor à população sobre o seu funcionamento e atrações, assim como informações de caráter educativo e de preservação ambiental |
@@ -114,9 +114,9 @@ Essa aplicação web busca aumentar a visibilidade do Jardim Botânico e informa
 | Nosso produto       | terá mapas interativos sobre trilhas, hidrografia, vegetação e espaços existentes no Jardim Botânico de Brasília                                   |
 ######_Tabela 2: Sentença de posição do produto._
 
-## 4. Descrições dos Usuários
+### 4. Descrições dos Usuários
 
->### 4.1 Resumo dos Usuários
+>#### 4.1 Resumo dos Usuários
 
 | Nome                                                          | Descrição                                                                                                   |
 |---------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------|
@@ -124,73 +124,73 @@ Essa aplicação web busca aumentar a visibilidade do Jardim Botânico e informa
 | Visitantes da aplicação web                                   | Usuários interessados em visitar o parque ou adquirir conhecimentos sobre educação e preservação ambiental. |
 ######_Tabela 3: Tabela de resumo do usuário._
 
->### 4.2 Resumo da Parte Envolvida
+>#### 4.2 Resumo da Parte Envolvida
 
 | Nome                        | Descrição                                                                                                                                                | Responsabilidades                                 |
 |-----------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------|
 | Equipe de programação       | Alunos da disciplina de Metodologias de Desenvolvimento de Software graduandos em Engenharia de Software da Universidade de Brasília - Faculdade do Gama | Desenvolvimento da aplicação web.                 |
 | Equipe de Gestão de Projeto | Alunos da disciplina de Metodologias de Desenvolvimento de Software graduandos em Engenharia de Software da Universidade de Brasília - Faculdade do Gama | Gestão do projeto e da equipe de desenvolvimento. |
 ######_Tabela 4: Tabela de resumo da parte envolvida._
+ 
+### 5. Visão Geral do Produto
 
-## 5. Visão Geral do Produto
+>#### 5.1 Perspectiva do Produto
+O produto é uma aplicação web auto contida, ou seja, não faz parte de uma aplicação maior. O ambiente necessário para utilização do produto é um computador desktop e/ou um notebook com acesso a internet e um navegador web como Chrome 51, Firefox 47 ou Edge XX ou suas versões mais atuais.
 
->### 5.1 Perspectiva do Produto
+### 6. Requisitos Funcionais
 
+>#### 6.1 Épicos
 
-## 6. Requisitos Funcionais
+>#### 6.2 Features
 
->### 6.1 Épicos
+>#### 6.3 Histórias de Usuário
 
->### 6.2 Features
+>#### 6.4 Matriz de Rastreabilidade de Requisitos Funcionais
 
->### 6.3 Histórias de Usuário
-
->### 6.4 Matriz de Rastreabilidade de Requisitos Funcionais
-
->### 6.5 Critérios de Aceitação
-
-
-## 7. Restrições
+>#### 6.5 Critérios de Aceitação
 
 
-## 8. Requisitos Não Funcionais
-
->### 8.1 Implementação
-
->### 8.2 Confiabilidade
-
->### 8.3 Suportabilidade
-
->### 8.4 Desempenho
-
->### 8.5 Portabilidade
+### 7. Restrições
 
 
-## 9. Requisitos de Documentação
+### 8. Requisitos Não Funcionais
 
->### 9.1 Manual do Usuário
+>#### 8.1 Implementação
 
->### 9.2 Ajuda On-line
+>#### 8.2 Confiabilidade
 
->### 9.3 Guias de Instalação e de Configuração, e Arquivo Leiame
+>#### 8.3 Suportabilidade
 
+>#### 8.4 Desempenho
 
-## 10. Roadmap
-
-
-## 11. Processo de ER
+>#### 8.5 Portabilidade
 
 
-## 12. Cronograma
+### 9. Requisitos de Documentação
+
+>#### 9.1 Manual do Usuário
+
+>#### 9.2 Ajuda On-line
+
+>#### 9.3 Guias de Instalação e de Configuração, e Arquivo Leiame
 
 
-## 13. Relato de Experiência
+### 10. Roadmap
 
->### 13.1 Interação entre a equipe de Requisitos de Software
 
->### 13.2 Interação entre as equipes
+### 11. Processo de ER
 
->### 13.3 Sugestão de Melhoria
 
->### 13.4 Lições Aprendidas
+### 12. Cronograma
+
+
+### 13. Relato de Experiência
+
+>#### 13.1 Interação entre a equipe de Requisitos de Software
+
+>#### 13.2 Interação entre as equipes
+
+>#### 13.3 Sugestão de Melhoria
+
+>#### 13.4 Lições Aprendidas
 
