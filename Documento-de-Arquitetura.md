@@ -5,7 +5,7 @@ ___
 
 
 #### [1. Introdução](#1-introdução-1)
->##### [1.1 Finalidade ](#11-finalidade-1)
+>##### [1.1 Finalidade](#11-finalidade-1)
 >##### [1.2 Escopo](#12-escopo-1)
 >##### [1.3 Visão Geral](#13-visão-geral-1)
 
@@ -23,10 +23,10 @@ ___
 #### [5. Visão Lógica](#5-visão-logica-1)
 >##### [5.1 Visão Geral](#51-visão-geral-1)
 >##### [5.2 Pacote de Design Significativos do Ponto de Vista da Arquitetura](#52-pacote-de-design-significativos-do-ponto-de-vista-da-arquitetura-1)
->>##### [5.2.1 Data Base(Banco de Dados)](#571-data-base-banco-de-dados-1)
->>##### [5.2.2 Views](#572-views-1)
->>##### [5.2.3 Models](#573-models-1)
->>##### [5.2.4 Controlers](#574-controlers-1)
+>>##### [5.2.1 Data Base(Banco de Dados)](#521-data-base-banco-de-dados-1)
+>>##### [5.2.2 Views](#522-views-1)
+>>##### [5.2.3 Models](#523-models-1)
+>>##### [5.2.4 Controlers](#524-controlers-1)
 
 
 #### [6. Referências](#6-referências-1)
@@ -89,8 +89,6 @@ A aplicação será codificada em camadas, ou seja, utilizará o modelo MVC (Mod
 
 
 >### 4.2 Especificação de Caso de Uso
-
-4.2  Especificação de Caso de Uso
 
 >* Acessar a área de educação ambiental:  Permite ao usuário acessar a área da aplicação com informações educacionais sobre o meio ambiente
 >* Ver o mapa das trilhas: Permite ao usuário ver e interagir com os mapas das trilhas do Jardim Botânico
