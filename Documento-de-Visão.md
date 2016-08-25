@@ -1,7 +1,6 @@
-# Documento de Visão
-
+## Documento de Visão
+##Versão <1.0>
 ## Sumário
-___
 
 #### [1. Introdução](#1-introdução-1)
 >##### [1.1 Finalidade](#11-finalidade-1)
@@ -62,40 +61,58 @@ ___
 ___
 
 
-## 1. Introdução
-###   De forma genérica, este documento aborda o desenvolvimento de um projeto para a sociedade. Mostra os aspectos deste processo, seus pontos vitais e técnicas utilizadas. Procura explicar de forma simplificada para o cliente as principais informações necessárias para o desenvolvimento deste.
+### 1. Introdução
+De forma genérica, este documento aborda o desenvolvimento de um projeto para a sociedade. Mostra os aspectos deste processo, seus pontos vitais e técnicas utilizadas. Procura explicar de forma simplificada para o cliente as principais informações necessárias para o desenvolvimento deste.
 
 
->### 1.1 Finalidade
->####   O objetivo é desenvolver um projeto de engenharia, abrangendo todas as disciplinas até agora estudadas. Este, por sua vez, aplica cada fase do ciclo de vida de um software e metodologias específicas para produção de projetos em grupo.
->####	A finalidade do projeto é desenvolver uma aplicação web que atenda à sociedade, estendendo o papel de alunos a cidadãos. Implementando um mapa interativo do Jardim Botânico de Brasília, visamos auxiliar e incentivar a população do DF a visitar e conhecer esta atração ecológica.
+>#### 1.1 Finalidade
+>O objetivo é desenvolver um projeto de engenharia, abrangendo todas as disciplinas até agora estudadas. Este, por sua vez, aplica cada fase do ciclo de vida de um software e metodologias específicas para produção de projetos em grupo.
 
->### 1.2 Escopo
+>A finalidade do projeto é desenvolver uma aplicação web que atenda à sociedade, estendendo o papel de alunos a cidadãos. Implementando um mapa interativo do Jardim Botânico de Brasília, visamos auxiliar e incentivar a população do DF a visitar e conhecer esta atração ecológica.
 
->### 1.3 Definições, Acrônimos e Abreviaturas
+>####1.2 Escopo
+O site do Jardim Botânico de Brasília  mostra todas as informações do próprio lugar e também possui um material de cunho educativo acerca do meio ambiente. O diferencial da nossa aplicação é que esta tem uma interface mais interativa com o usuário, possuindo mapas com trilhas, espaços do próprio JBB e muito mais. Contém também uma área para agendamentos de visitas e eventos.
 
-
-## 2. Técnicas de Elicitação
-
->### 2.1 Workshop
-
->### 2.2 Métodos
-
->### 2.3 Prototipação
+>#### 1.3 Definições, Acrônimos e Abreviaturas
 
 
-## 3. Posicionamento
+### 2. Técnicas de Elicitação
 
->### 3.1 Oportunidade de Negócio
+>#### 2.1 Workshop
+
+>#### 2.2 Métodos
+
+>#### 2.3 Prototipação
+
+
+### 3. Posicionamento
+
+>#### 3.1 Oportunidade de Negócio
+Jardim Botânico é um local de grande potencial turístico e educativo que infelizmente, não é muito visitado e conhecido. Uma parte significativa da população do Distrito Federal não sabe ao certo as características do parque assim como suas atrações e horários de funcionamento. Fora isso, os administradores do JBB desejam ampliar os meios pelos quais podem proporcionar educação e conscientização ambiental às pessoas interessadas.
+Essa aplicação web busca aumentar a visibilidade do Jardim Botânico e informações sobre o seu funcionamento, assim como ensinar sobre o meio ambiente e conscientizar a população acerca da importância da preservação do Cerrado.
 
 >### 3.2 Tema de Investimento
 
 >### 3.3 Descrição do Problema
+| O problema            | Apesar do Jardim Botânico ter sido inaugurado em 1985, ele ainda é pouco conhecido pela população de Brasília. Além disso, falta de conscientização a respeito do meio ambiente é muito grande. |
+|-----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| afeta                 | O Jardim Botânico e seus visitantes                                                                                                                                                             |
+| cujo impacto é        | Não preservação do meio ambiente em virtude da falta de educação ambiental, mal uso dos recursos do parque devido à falta de informação sobre o funcionamento deste                             |
+| uma boa solução seria | Uma aplicação web que disponilibilize informações sobre o parque, sua flora e suas trilhas, assim como educar e conscientizar os visitantes sobre o meio ambiente e sua preservação.  
+          |
+######_Tabela 1: Tabela de descrição do problema._
 
 >### 3.4 Diagrama Causa-Efeito
 
 >### 3.5 Sentença de Posição de Produto
-
+| Para                | Jardim Botânico de Brasília                                                                                                                        |
+|---------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|
+| Que                 | Necessita informar melhor à população sobre o seu funcionamento e atrações, assim como informações de caráter educativo e de preservação ambiental |
+| O (nome do produto) | [COLOCAR O FUTURO NOME DO PRODUTO AQUI]                                                                                                            |
+| Que                 | é uma aplicação web                                                                                                                                |
+| Diferente do        | atual site do Jardim Botânico de Brasília                                                                                                          |
+| Nosso produto       | terá mapas interativos sobre trilhas, hidrografia, vegetação e espaços existentes no Jardim Botânico de Brasília                                   |
+######_Tabela 2: Sentença de posição do produto._
 
 ## 4. Descrições dos Usuários
 
