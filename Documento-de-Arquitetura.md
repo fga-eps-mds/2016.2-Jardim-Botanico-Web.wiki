@@ -1,0 +1,152 @@
+# Documento de Arquitetura
+
+## Sumário
+___
+
+
+#### [1. Introdução](#1-introdução-1)
+>##### [1.1 Finalidade ](#11-finalidade-1)
+>##### [1.2 Escopo](#12-escopo-1)
+>##### [1.3 Visão Geral](#13-visão-geral-1)
+
+#### [2. Representação Arquitetural](#2-representação-arquitetural-1)
+
+
+#### [3. Metas e Restrições da Arquitetura](#3-metas-e-restrições-da-arquitetura-1)
+
+
+#### [4. Visão Geral de Casos de Uso](#4-visão-geral-de-casos-de-uso-1)
+>##### [4.1 Atores](#41-atores-1)
+>##### [4.2 Especificação de Caso de Uso](#42-especificação-de-caso-de-uso-1)
+
+
+#### [5. Visão Lógica](#5-visão-logica-1)
+>##### [5.1 Visão Geral](#51-visão-geral-1)
+>##### [5.2 Pacote de Design Significativos do Ponto de Vista da Arquitetura](#52-pacote-de-design-significativos-do-ponto-de-vista-da-arquitetura-1)
+>>##### [5.2.1 Data Base(Banco de Dados)](#571-data-base-banco-de-dados-1)
+>>##### [5.2.2 Views](#572-views-1)
+>>##### [5.2.3 Models](#573-models-1)
+>>##### [5.2.4 Controlers](#574-controlers-1)
+
+
+#### [6. Referências](#6-referências-1)
+
+___
+
+
+## 1. Introdução
+
+
+>### 1.1 Finalidade
+
+>Este documento tem como objetivo apresentar uma visão geral da arquitetura do software que está sendo desenvolvido nesse projeto. A finalidade é pegar e comunicar as decisões arquiteturais tomadas em relação ao software, tais como características da organização do sistema, da portabilidade, da confiabilidade e o desenho relacionado, ajudando assim a guiar os desenvolvedores a construir essa aplicação.
+
+
+>### 1.2 Escopo
+
+>O escopo tem o objetivo de descrever e apresentar tudo aquilo que está sendo abordado nesse documento, como apresentar as representações da arquitetura, visão do casos de uso, visão do sistema em todo (lógico) e os demais tópicos relacionados a aplicação [NOME DO PROJETO].
+
+
+>### 1.3 Visão Geral
+
+>Este documento apresenta as diferentes visões do documento. Elas são introdução, representação da arquitetura, metas e restrições, casos de uso, visão de arquitetura (lógica) e referências.
+
+## 2. Representação Arquitetural
+
+A aplicação será codificada em camadas, ou seja, utilizará o modelo MVC (Model-View-Controller). Desta forma, alterações feitas no layout não afetam a manipulação de dados, e estes poderão ser reorganizados sem alterar naquele.
+
+
+>![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img923/1917/oSSfRr.jpg)
+
+>* Model: É responsável pelo armazenamento dos dados, assim como a  validação e manipulação deles.
+>* View: A camada de interação com o usuário e também de exibição de dados.
+>* Controller: É responsável por receber todas as requisições do usuário. Seus métodos, chamados actions, são responsáveis pela página, controlando qual model usar e qual view será mostrado ao usuário.
+
+
+## 3. Metas e Restrições da Arquitetura
+
+>A aplicação web desenvolvida possui as seguintes restrições acerca da arquitetura:
+>* Linguagem e Framework: a linguagem utilizada é o Ruby (versão 2.3.1) e o framework o Rails (versão 5.0.0.1).
+>* Persistência de dados: o banco de dados utilizado é o MySQL (versão 14.14 Distribuição 5.5.50), que é relacional. Nele serão mantidos tanto os dados dos usuários como os dados utilizados por eles.
+>* Rede: a aplicação só pode ser utilizada se houver acesso a internet.
+>* Disponibilidade: deve-se evitar ao máximo que o sistema esteja fora do ar e que, quando quedas ocorrerem, durem o menor tempo possível.  Assim, a manutenção do sistema deve ser feita em horários que costumem ter menor fluxo de usuários.
+>* Comunicação com o usuário: para a comunicação com o usuário a interface utilizada é simples e de fácil acesso ao usuário. Esta interface deve se comportar adequadamente em independente da forma de acesso: navegador, celulares ou tablet.
+>* Organização: com o uso de um sistema de agendamento, os funcionários do Jardim Botânico podem administrar melhor visitas e eventos.
+
+
+
+## 4. Visão Geral de Casos de Uso
+
+>![Imagem não carregada, por favor verifique sua conexão com a internet](https://imageshack.com/i/pl08hi1mp.jpg)
+
+>### 4.1 Atores
+
+>![Imagem não carregada, por favor verifique sua conexão com a internet](https://imageshack.com/i/pmu3Lwzjp.jpg)
+
+>* Usuário cadastrado: Representa um usuário visitante que possui um cadastro no site onde ele passa a ter acesso ao agendamento de visitas, enviar fotos e ver e editar seu perfil, alem de poder visitar as demais áreas do site como: mapa interativo, espaços JBB e informações e estudos à respeito da hidrografia e educação ambiental.
+>* Usuário: Representa um usuário visitante que não realizou nenhum tipo de cadastro com o site e tem acesso à página de cadastro, mapa interativo, espaços JBB e informações e estudos à respeito da hidrografia e educação ambiental.
+>* Usuário Funcionário: Representa um usuário que tem acesso usuários que agendaram visitas, cancelar as visitas ou confirmar com o visitante.
+
+
+>### 4.2 Especificação de Caso de Uso
+
+4.2  Especificação de Caso de Uso
+
+>* Acessar a área de educação ambiental:  Permite ao usuário acessar a área da aplicação com informações educacionais sobre o meio ambiente
+>* Ver o mapa das trilhas: Permite ao usuário ver e interagir com os mapas das trilhas do Jardim Botânico
+>* Ver o mapa do mosaico: Permite ao usuário ver e interagir com o mapa que mostra o mosaico fitofisionômico existente no Jardim Botânico
+>* Ver mapa da hidrografia: Permite ao usuário ver e interagir com o mapa que mostra a hidrografia existente no Jardim Botânico
+>* Ver mapa da vegetação: Permite ao usuário ver e interagir com o mapa que mostra a vegetação existente no Jardim Botânico
+>* Ver mapa dos espaços do Jardim Botânico: Permite ao usuário ver e interagir com o mapa que mostra a localização dos diversos espaços existentes no Jardim Botânico abertos à visitação do público
+>* Cadastrar usuário: Permite que o usuário se cadastre na aplicação web para que agendar visitas ou eventos no Jardim Botânico
+>* Logar: Permite ao usuário, utilizando seu login e senha cadastrados, logar no aplicativo. O login é necessário para que usuários cadastrados e funcionários acessem os recursos relacionados à agendamento de visitas e eventos.
+>* Ver perfil cadastrado: Permite ao usuário ver as informações que ele cadastrou na aplicação
+
+
+## 5. Visão Lógica
+
+>### 5.1 Visão Geral
+
+>Neste projeto, tanto o back-end quanto o front-end farão uso do framework Rails. Sua organização de pastas segue a seguinte organização:
+
+![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img922/5959/9FcOvL.png)
+
+
+>### 5.2 Pacote de Design Significativos do Ponto de Vista da Arquitetura
+
+
+>>### 5.2.1 Data Base(Banco de Dados)
+
+>>No projeto, utilizaremos o banco de dados MySql. O qual englobará dados dos usuários e informações sobre o local. Tais como: trilhas, hidrografia, vegetação, espaços especiais do parque e agendamento de visitas.
+
+>>![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img922/1348/c1Y8qZ.png)
+
+
+>>### 5.2.2 Views
+
+>>A View é composta por 5 pastas, sendo cada uma delas responsável por uma área da interação com os usuários, alem de ser implementadas usando o framework Rails e JavaScript.
+
+>>![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img924/5666/Bl8j5D.png)
+
+
+>>### 5.2.3 Models
+
+>>Na Model se encontra todos os dados que foram abstraídos do mundo real e responsável por sua manipulação (inserção, edição e remoção), além de também ser encarregado das validações.
+O diagrama da Model, por ser uma representação dos dados abstraídos, é mesmo do banco de dados encontrado no tópico 5.2.1 deste documento.
+
+![Imagem não carregada, por favor verifique sua conexão com a internet]()
+
+
+>>### 5.2.4 Controlers
+
+>>A controller define os metodos que representam as funcionalidades da aplicação. Na arquitetura definida pelo ruby cada controller tem uma view correspondente. Cada controller manipula os dados antes dos mesmos serem enviados para a view ou para o banco de dados.
+
+
+>>![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img924/9913/nH1AZM.png)
+
+
+
+
+## 6. Refêrencias
+
+IBM Knowledge Center: Definindo a arquitetura de um projeto de software. Disponível em: <https://www.ibm.com/developerworks/community/blogs/fd26864d-cb41-49cf-b719-d89c6b072893/entry/net_definindo_a_arquitetura_de_um_projeto_de_software1?lang=en> Acessado em: 22/08/2016 às 18:00
