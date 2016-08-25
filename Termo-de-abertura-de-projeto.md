@@ -119,9 +119,13 @@ O projeto inciou-se no dia 11/09/2016 e está divido em dois pontos de controle:
 
 ####8. Ferramentas utilizadas
 Github - Repositório para código e documentação oficial. (https://www.github.com/)
+
 Google Drive - Compartilhamento e organização de documentos. (https://drive.google.com/)
+
 Ruby - Linguagem de programação. (https://www.ruby-lang.org)
+
 Rails - Framework. (http://rubyonrails.org/)
+
 MindMeister - Ferramenta de mapeamento mental. (https://www.mindmeister.com/)
 
 ####9. Referências bibliográficas
