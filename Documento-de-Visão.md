@@ -82,9 +82,6 @@ A proposta da nossa aplicação é fazer com as pessoas sejam conscientizadas à
 >####1.3. Escopo
 O site do Jardim Botânico de Brasília  mostra todas as informações do próprio lugar e também possui um material de cunho educativo acerca do meio ambiente. O diferencial da nossa aplicação é que esta tem uma interface mais interativa com o usuário, possuindo mapas com trilhas, espaços do próprio JBB e muito mais. Contém também uma área para agendamentos de visitas e eventos.
 
-
-
-
 ### 2. Posicionamento
 
 >#### 2.1 Oportunidade de Negócio
@@ -93,7 +90,6 @@ Jardim Botânico é um local de grande potencial turístico e educativo que infe
 Essa aplicação web busca aumentar a visibilidade do Jardim Botânico e informações sobre o seu funcionamento, assim como ensinar sobre o meio ambiente e conscientizar a população acerca da importância da preservação do Cerrado.
 
 >#### 2.2. Instrução do Problema
-
 | O problema            | Apesar do Jardim Botânico ter sido inaugurado em 1985, ele ainda é pouco conhecido pela população de Brasília. Além disso, falta de conscientização a respeito do meio ambiente é muito grande. |
 |-----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | afeta                 | O Jardim Botânico e seus visitantes                                                                                                                                                             |
@@ -113,9 +109,7 @@ Essa aplicação web busca aumentar a visibilidade do Jardim Botânico e informa
 ######_Tabela 2: Sentença de posição do produto._
 
 ### 3. Descrições da Parte Envolvida e do Usuário
-
 >#### 3.1 Resumo dos Usuários
-
 | Nome                                                          | Descrição                                                                                                   |
 |---------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------|
 | Funcionários do Jardim Botânico responsáveis por agendamentos | Usuários responsáveis por administrar o agendamento de visitas e eventos realizados no Jardim Botânico.     |
@@ -123,7 +117,6 @@ Essa aplicação web busca aumentar a visibilidade do Jardim Botânico e informa
 ######_Tabela 3: Tabela de resumo do usuário._
 
 >#### 3.2 Resumo da Parte Envolvida
-
 | Nome                        | Descrição                                                                                                                                                | Responsabilidades                                 |
 |-----------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------|
 | Equipe de programação       | Alunos da disciplina de Metodologias de Desenvolvimento de Software graduandos em Engenharia de Software da Universidade de Brasília - Faculdade do Gama | Desenvolvimento da aplicação web.                 |
@@ -132,7 +125,6 @@ Essa aplicação web busca aumentar a visibilidade do Jardim Botânico e informa
  
 
 >#### 3.3. Ambiente do Usuário
-
 O ambiente de uso será uma plataforma web onde o usuário poderá utilizar essa aplicação através de seus navegadores. Por essa aplicação os usuários poderão consultar todos os dados disponíveis por nossa equipe.
 Essa aplicação poderá ser usada em notebooks e/ou computadores desktop com acesso a internet e 
 um navegador web.
@@ -154,91 +146,62 @@ A aplicação web do Jardim Botânico de Brasília, tem funções como mostrar a
 
 
 ### 4. Visão Geral do Produto
-
 >#### 4.1 Perspectiva do Produto
 O produto é uma aplicação web auto contida, ou seja, não faz parte de uma aplicação maior. O ambiente necessário para utilização do produto é um computador desktop e/ou um notebook com acesso a internet e um navegador web como Chrome 51, Firefox 47 ou Edge XX ou suas versões mais atuais.
 
->####4.2. Resumo das Capacidades
+>#### 4.2. Resumo das Capacidades
 
 
 ### 5. Recursos do Produto 
+>#### 5.1 Mapas interativos 
+O usuário poderá visualizar e interagir, para obter mais informações, com mapas das trilhas, da vegetação, da hidrografia, do mosaico fitofisionômico e dos espaços que o Jardim Botânico dispõe.
 
->#### 5.1 Mapas interativos: o usuário poderá visualizar e interagir, para obter mais informações, com mapas das trilhas, da vegetação, da hidrografia, do mosaico fitofisionômico e dos espaços que o Jardim Botânico dispõe.
+>#### 5.2 Agendar visitas ou eventos
+O usuário da aplicação poderá agendar visitas ou eventos no Jardim Botânico.
 
->#### 5.2 Agendar visitas ou eventos: o usuário da aplicação poderá agendar visitas ou eventos no Jardim Botânico.
+>#### 5.3 Administração de visitas e eventos 
+Funcionários do Jardim Botânico poderão acessar e administrar os pedidos de agendamento de visitas e eventos.
 
->#### 5.3 Administração de visitas e eventos: funcionários do Jardim Botânico poderão acessar e administrar os pedidos de agendamento de visitas e eventos.
-
->#### 5.4 Confirmação de agendamentos: os usuários que agendarem visitas ou eventos no Jardim Botânico irão receber um e-mail avisando se o pedido foi aceito, recusado ou se será necessário um outro contato com a administração do parque.
+>#### 5.4 Confirmação de agendamentos 
+Os usuários que agendarem visitas ou eventos no Jardim Botânico irão receber um e-mail avisando se o pedido foi aceito, recusado ou se será necessário um outro contato com a administração do parque.
 * Login de funcionários: para acessar os dados de agendamento, os funcionários necessitarão logar na aplicação.
 
 
->#### 6.1 Épicos
-
->#### 6.2 Features
-
->#### 6.3 Histórias de Usuário
-
->#### 6.4 Matriz de Rastreabilidade de Requisitos Funcionais
-
->#### 6.5 Critérios de Aceitação
-
-
-### 7. Restrições
+### 6. Restrições
 Por se tratar de uma aplicativo web, as restrições do produto em relação à sua portabilidade e aplicação são básicas: um aparelho com o navegador Chrome 51, Firefox 47 ou Edge XX ou suas versões mais atuais. Também é necessário o acesso a internet. 
 Em relação ao design, o site deve ser de fácil acesso para que todos usuários, de várias idades, possam utilizar. Por se tratar de uma aplicação simples, não é necessária muita manutenção, e quando acontecem não devem ser demoradas. E mesmo assim devem ser feitas nos horários de menor trafego de visitantes no site.
 
 
-### 8. Requisitos Não Funcionais
+### 8. Intervalos de Qualidade
 
->#### 8.1 Implementação
+>#### 7.1. Restrições de Implementação
 Utilizando o MVC (Model-View-Controler) como modelo de arquitetura, será desenvolvido em duas partes: O back-end  será realizado em Ruby on Rails, utilizando como banco de dados o MySQL. A parte do front-end será feita em HTML e JavaScript.
 
->#### 8.2 Confiabilidade
-A aplicação deve manter uma conexão estável para uma boa experiencia do cliente e também deve se comprometer em gerenciar e disponibilizar dados transparentes e confiáveis aos usuários, tais como as informações sobre a trilha, vegetação e tudo mais.
-
->#### 8.3 Suportabilidade
-
->#### 8.4 Desempenho
-
->#### 8.5 Portabilidade
- A aplicação é utilizável nos sistemas operacionais Mac OS, Windows e distribuições do sistema Linux, desde que atendam os requisitos de sistema descritos no item 7.2.
-
->#### 8.6 Requisitos de sistema
-
+>#### 7.2 Requisitos de Sistema
 A aplicação deve ser acessada em navegadores web atuais (Chrome 51, Firefox 47 ou Edge XX), tendo a necessidade de uma conexão com a internet para acesso a todos os recursos.
 
->#### 8.7 Requisitos de Design
-
+>#### 7.3 Requisitos de Design
 A aplicação deve ter uma boa usabilidade para ter uma fácil interação com usuário, deve ser de fácil aprendizado e auto explicativa, ou seja, uma aplicação intuitiva.
 Além disso, a aplicação deve conter o menor número de bugs possível e, caso estes ocorra, deve ser passíveis de recuperação.
 
->#### 8.8 Requisitos de Privacidade 
 
+>#### 7.4 Requisitos de Portabilidade
+ A aplicação é utilizável nos sistemas operacionais Mac OS, Windows e distribuições do sistema Linux, desde que atendam os requisitos de sistema descritos no item 7.2.
+
+>#### 7.5 Requisitos de Confiança
+A aplicação deve manter uma conexão estável para uma boa experiencia do cliente e também deve se comprometer em gerenciar e disponibilizar dados transparentes e confiáveis aos usuários, tais como as informações sobre a trilha, vegetação e tudo mais.
+
+
+>### 7.6. Requisitos de Privacidade 
 A aplicação deve armazenar os dados dos funcionários cadastrados para administrar os agendamentos de forma segura, garantindo que a privacidade destas informações sejam mantidas.
 
-### 9. Requisitos de Documentação
+### 8. Referências do Documento
 
->#### 9.1 Manual do Usuário
+IBM Knowledge Center: Gerenciando e Compondo os Requisitos - Trabalhando no Web Client - Definindo Requisitos - Documento de Visão / Rational Team Concert. Disponível em: 
 
->#### 9.2 Ajuda On-line
+<http://www.ibm.com/support/knowledgecenter/SSCP65_4.0.7/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.html?lang=pt-br/> Acessado em: 21/08/2016 - 17:22
 
->#### 9.3 Guias de Instalação e de Configuração, e Arquivo Leiame
+Jardim Botânico de Brasília. Disponível em: 
+<http://www.jardimbotanico.df.gov.br/> Acessado em: 20/08/2016 - 09:30
 
-### 10. Roadmap
-
-### 11. Processo de ER
-
-
-### 12. Cronograma
-
-### 13. Relato de Experiência
-
->#### 13.1 Interação entre a equipe de Requisitos de Software
-
->#### 13.2 Interação entre as equipes
-
->#### 13.3 Sugestão de Melhoria
-
->#### 13.4 Lições Aprendidas
 
