@@ -1,1 +1,120 @@
-Termo de abertura de projeto
+##Termo de Abertura de Projeto
+##Versão <1.0>
+
+###Histórico de Versões 
+
+| Data  | Versão | Descrição                       | Responsável    |
+|-------|--------|---------------------------------|----------------|
+| 22/08 | 1.0    | inclusão dos tópicos principais | Nicácio Arruda |
+| 25/08 | 1.1    | Complementação de tópicos       | Nicácio Arruda |
+
+##Sumário
+
+1. Introdução
+
+2. Visão Geral do Produto e Projeto
+
+3. Oportunidade de Negócio
+
+4. Escopo
+
+    4.1. Objetivos
+
+    4.3. Restrições do Projeto
+
+5. Prazo
+
+    5.1. Linha do Tempo
+
+    5.2. Entregáveis do Produto
+
+6. Estimativa de Custo
+
+    6.1. Recursos Humanos
+
+    6.2. Equipamentos e Serviços
+
+    6.3. Estimativa
+
+7. Organização do Projeto
+
+    7.1. Papéis e Responsabilidades
+
+    7.2. StakeHolders
+
+8. Ferramentas Utilizadas
+
+9. Bibliografia
+
+
+####1. Introdução
+O Jardim Botânico de Brasília – JBB, é uma área protegida, vinculada à Secretaria de Meio Ambiente do Distrito Federal – SEMA/DF, cujas atividades são: a constituição eac manutenção de Coleções de Plantas, Desenvolvimento de Pesquisa, Educação Ambiental e Lazer orientados para a conservação da Biodiversidade. 
+FONTE: http://www.jardimbotanico.df.gov.br/institucional/quem-somos/
+Em meio a este contexto, o Jardim Botânico mantém projetos de divulgação e educação ambiental aos visitantes e interessados.
+
+####2. Visão geral do produto e projeto
+O projeto Jardim Botânico Web é um projeto criado por um grupo de estudantes da Universidade de Brasília, do curso Engenharia de Software, mais precisamente do campus Gama, e o Jardim Botânico de Brasília. Este projeto possui como objetivos:
+1 - A divulgação do Jardim Botânico de Brasília, bem como, do habitat típico da região  
+2 - A Educação ambiental dos usuários do Jardim Botânico, bem como de todos os interessados.
+3 - Criação de ferramentas que facilitem a localização do usuário no Jardim
+4 - Criação de ferramentas de agendamento de visitas ao Jardim.
+
+####3. Oportunidades de negócio
+O Jardim Botânico de Brasília recebe um grande número de visitantes que estão interessados nas mais diversas atrações do local. Cerca de 180.000 pessoas por ano visitam o Jardim. Diante dos fatos, nota-se que os usuários necessitam de mais mecanismos que possibilitem uma melhor experiência na utilização dos espaços, e os funcionários do JBB necessitam de ferramentas de agendamento e monitoramento dessas visitas. Para satisfazer essas necessidades, o projeto Jardim botânico Web visa fornecer diversos recursos que visam facilitar a utilização dos serviços do JBB.  
+
+####4. Escopo
+ 
+#####4.1 Objetivos
+O principal objetivo do projeto é divulgar o JBB e realizar a conscientização da população sobre a temática ambiental e a importância da preservação do cerrado, tanto em fauna como em flora. Dentre outros objetivos, destacam-se:
+ Criação de uma ferramenta que facilite o trabalho dos funcionários do JBB, no que tange ao agendamento de visitas. 
+Criação de um mapa interativo, que possa ser explorado remotamente, e que possua os principais  locais do jardim.
+
+#####4.3 Restrições do projeto 
+O Sistema deve ser implementado utilizando a linguagem Ruby com o framework para desenvolvimento web Rails.
+O sistema deve ser um Web-Site, e deve oferecer suporte aos browsers Google Chrome, Mozilla Firefox, Safari, Internet Explorer e Microsoft Edge.
+O projeto tem um prazo fixo para ser desenvolvido, pois será desenvolvido por alunos de uma disciplina com duração fixa.
+
+####5. Prazo 
+#####5.1 Linha do tempo
+O projeto inciou-se no dia 11/09/2016 e está divido em dois pontos de controle:
+Release 1: O primeiro ponto de controle esta previsto para os dias 24/09/2016 e 25/09/2016. 
+Release 2: O segundo ponto de controle esta previsto para os dias 29/11/2016 e 01/12/2016
+
+
+#####5.2 Entregáveis do produto
+Release 1: Projeto parcialmente implementado, arquitetura definida, cobertura de testes satisfatória, documentação parcialmente elaborada e implementação das seguintes funcionalidades:
+* 1
+* 2
+
+Release 2: Projeto completamente finalizado, cobertura de testes acima de 90% do código, documentação completamente elaborada e implementação das seguintes funcionalidades:
+* 1
+* 2
+####6. Estimativa de custo
+#####6.1 Recursos humanos
+#####6.2 Equipamentos e serviços
+#####6.3 Estimativa
+
+####7. Organização do projeto
+#####7.1 Papéis e responsabilidades
+| Nome                        | Descrição                                                                                                                                                | Responsabilidades                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |   |
+|-----------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---|
+| Equipe de programação       | Alunos da disciplina de Metodologias de Desenvolvimento de Software graduandos em Engenharia de Software da Universidade de Brasília - Faculdade do Gama | Desenvolvimento da aplicação web, além da realização de testes. Elaboração de documentos/artefatos do projeto Cumprimento das atividades planejadas Entrega do resultado/produto final                                                                                                                                                                                                                                                                                                                        |   |
+| Equipe de Gestão de Projeto | Alunos da disciplina de Metodologias de Desenvolvimento de Software graduandos em Engenharia de Software da Universidade de Brasília - Faculdade do Gama | Gerenciamento da equipe de desenvolvimento Identificação das necessidades Definição dos objetivos Estudos de viabilidade  Busca de alternativas  Identificação de restrições, premissas e riscos  Definição do escopo do projeto e atividades  Elaboração de documentos/artefatos  Cumprimento das atividades planejadas  Monitoramento e controle das atividades  Adaptação dos planos às mudanças  Entrega de produtos intermediários Verificação da qualidade do projetoEntrega do resultado/produto final |   |
+
+
+#####7.2 Stakeholders
+| Nome        | Descrição                                  | Responsabilidades                                                                             |   |
+|-------------|--------------------------------------------|-----------------------------------------------------------------------------------------------|---|
+| Funcionário | Funcionário do Jardim Botânico de Brasília | Efetivar o agendamento,através ferramenta de agendamento.                                     |   |
+| Visitante   | Usuário interessado em visitar o Jardim    | Utilizar a ferramenta de agendamento para realizar o agendamento da visita de modo antecipado |   |
+
+####8. Ferramentas utilizadas
+Github - Repositório para código e documentação oficial. (https://www.github.com/)
+Google Drive - Compartilhamento e organização de documentos. (https://drive.google.com/)
+Ruby - Linguagem de programação. (https://www.ruby-lang.org)
+Rails - Framework. (http://rubyonrails.org/)
+MindMeister - Ferramenta de mapeamento mental. (https://www.mindmeister.com/)
+
+####9. Referências bibliográficas
+PMBOK - 5 ED
+
