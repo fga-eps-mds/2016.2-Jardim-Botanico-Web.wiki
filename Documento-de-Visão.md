@@ -137,6 +137,7 @@ Essa aplicação web busca aumentar a visibilidade do Jardim Botânico e informa
 >#### 5.1 Perspectiva do Produto
 O produto é uma aplicação web auto contida, ou seja, não faz parte de uma aplicação maior. O ambiente necessário para utilização do produto é um computador desktop e/ou um notebook com acesso a internet e um navegador web como Chrome 51, Firefox 47 ou Edge XX ou suas versões mais atuais.
 
+
 ### 6. Requisitos Funcionais
 
 >#### 6.1 Épicos
@@ -151,20 +152,37 @@ O produto é uma aplicação web auto contida, ou seja, não faz parte de uma ap
 
 
 ### 7. Restrições
+Por se tratar de uma aplicativo web, as restrições do produto em relação à sua portabilidade e aplicação são básicas: um aparelho com o navegador Chrome 51, Firefox 47 ou Edge XX ou suas versões mais atuais. Também é necessário o acesso a internet. 
+Em relação ao design, o site deve ser de fácil acesso para que todos usuários, de várias idades, possam utilizar. Por se tratar de uma aplicação simples, não é necessária muita manutenção, e quando acontecem não devem ser demoradas. E mesmo assim devem ser feitas nos horários de menor trafego de visitantes no site.
 
 
 ### 8. Requisitos Não Funcionais
 
 >#### 8.1 Implementação
+Utilizando o MVC (Model-View-Controler) como modelo de arquitetura, será desenvolvido em duas partes: O back-end  será realizado em Ruby on Rails, utilizando como banco de dados o MySQL. A parte do front-end será feita em HTML e JavaScript.
 
 >#### 8.2 Confiabilidade
+A aplicação deve manter uma conexão estável para uma boa experiencia do cliente e também deve se comprometer em gerenciar e disponibilizar dados transparentes e confiáveis aos usuários, tais como as informações sobre a trilha, vegetação e tudo mais.
 
 >#### 8.3 Suportabilidade
 
 >#### 8.4 Desempenho
 
 >#### 8.5 Portabilidade
+ A aplicação é utilizável nos sistemas operacionais Mac OS, Windows e distribuições do sistema Linux, desde que atendam os requisitos de sistema descritos no item 7.2.
 
+>#### 8.6 Requisitos de sistema
+
+A aplicação deve ser acessada em navegadores web atuais (Chrome 51, Firefox 47 ou Edge XX), tendo a necessidade de uma conexão com a internet para acesso a todos os recursos.
+
+>#### 8.7 Requisitos de Design
+
+A aplicação deve ter uma boa usabilidade para ter uma fácil interação com usuário, deve ser de fácil aprendizado e auto explicativa, ou seja, uma aplicação intuitiva.
+Além disso, a aplicação deve conter o menor número de bugs possível e, caso estes ocorra, deve ser passíveis de recuperação.
+
+>#### 8.8 Requisitos de Privacidade 
+
+A aplicação deve armazenar os dados dos funcionários cadastrados para administrar os agendamentos de forma segura, garantindo que a privacidade destas informações sejam mantidas.
 
 ### 9. Requisitos de Documentação
 
@@ -174,15 +192,12 @@ O produto é uma aplicação web auto contida, ou seja, não faz parte de uma ap
 
 >#### 9.3 Guias de Instalação e de Configuração, e Arquivo Leiame
 
-
 ### 10. Roadmap
-
 
 ### 11. Processo de ER
 
 
 ### 12. Cronograma
-
 
 ### 13. Relato de Experiência
 
