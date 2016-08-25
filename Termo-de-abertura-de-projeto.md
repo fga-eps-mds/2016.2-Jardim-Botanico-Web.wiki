@@ -10,41 +10,29 @@
 
 ##Sumário
 
-1. Introdução
+#### [1. Introdução](#1-introdução-1)
+#### [2. Visão Geral do Produto e Projeto](#2-visão-geral-do-produto-e-projeto-1)
+#### [3. Oportunidade de Negócio](#3-oportunidade-de-negócio-1)
+#### [4. Escopo](#4-escopo-1)
+>##### [4.1. Objetivos](#4.1-objetivos-1)
+>##### [4.2. Restrições do Projeto](#4.2-restrições-de-projeto-1)
 
-2. Visão Geral do Produto e Projeto
+#### [5. Prazo](#5-prazo-1)
+>##### [5.1. Linha do Tempo](#5.1-linha-do-tempo-1)
+>##### [5.2. Entregáveis do Produto](#5.2-entregáveis-do-produto-1)
 
-3. Oportunidade de Negócio
+#### [6. Estimativa de Custo](#6-estimativa-de-custo-1)
+>##### [6.1. Recursos Humanos](#6.1-recursos-humanos-1)
+>##### [6.2. Equipamentos e Serviços](#6.2-equipamentos-e-serviços-1)
+>##### [6.3. Estimativa](#6.3-estimativa-1)
 
-4. Escopo
+#### [7. Organização do Projeto](#7-organização-do-projeto-1)
+>##### [7.1. Papéis e Responsabilidades](#7.1-papéis-e-responsabilidades-1)
+>##### [7.2. StakeHolders](#7.2-stakeholders-1)
 
-    4.1. Objetivos
+#### [8. Ferramentas Utilizadas](#8-ferramentas-utilizadas-1)
 
-    4.3. Restrições do Projeto
-
-5. Prazo
-
-    5.1. Linha do Tempo
-
-    5.2. Entregáveis do Produto
-
-6. Estimativa de Custo
-
-    6.1. Recursos Humanos
-
-    6.2. Equipamentos e Serviços
-
-    6.3. Estimativa
-
-7. Organização do Projeto
-
-    7.1. Papéis e Responsabilidades
-
-    7.2. StakeHolders
-
-8. Ferramentas Utilizadas
-
-9. Bibliografia
+#### [9. Bibliografia](#9-bibliografia-1)
 
 
 ####1. Introdução
@@ -54,7 +42,7 @@ FONTE: http://www.jardimbotanico.df.gov.br/institucional/quem-somos/
 
 Em meio a este contexto, o Jardim Botânico mantém projetos de divulgação e educação ambiental aos visitantes e interessados.
 
-####2. Visão geral do produto e projeto
+####2. Visão Geral do Produto e Projeto
 O projeto Jardim Botânico Web é um projeto criado por um grupo de estudantes da Universidade de Brasília, do curso Engenharia de Software, mais precisamente do campus Gama, e o Jardim Botânico de Brasília. Este projeto possui como objetivos:
 
 1 - A divulgação do Jardim Botânico de Brasília, bem como, do habitat típico da região 
@@ -65,7 +53,7 @@ O projeto Jardim Botânico Web é um projeto criado por um grupo de estudantes d
 
 4 - Criação de ferramentas de agendamento de visitas ao Jardim.
 
-####3. Oportunidades de negócio
+####3. Oportunidade de Negócio
 O Jardim Botânico de Brasília recebe um grande número de visitantes que estão interessados nas mais diversas atrações do local. Cerca de 180.000 pessoas por ano visitam o Jardim. Diante dos fatos, nota-se que os usuários necessitam de mais mecanismos que possibilitem uma melhor experiência na utilização dos espaços, e os funcionários do JBB necessitam de ferramentas de agendamento e monitoramento dessas visitas. Para satisfazer essas necessidades, o projeto Jardim botânico Web visa fornecer diversos recursos que visam facilitar a utilização dos serviços do JBB.  
 
 ####4. Escopo
@@ -76,7 +64,7 @@ O principal objetivo do projeto é divulgar o JBB e realizar a conscientização
 * Criação de uma ferramenta que facilite o trabalho dos funcionários do JBB, no que tange ao agendamento de visitas. 
 * Criação de um mapa interativo, que possa ser explorado remotamente, e que possua os principais  locais do jardim.
 
-#####4.3 Restrições do projeto
+#####4.2 Restrições do projeto
  
 * O Sistema deve ser implementado utilizando a linguagem Ruby com o framework para desenvolvimento web Rails.
 * O sistema deve ser um Web-Site, e deve oferecer suporte aos browsers Google Chrome, Mozilla Firefox, Safari, Internet Explorer e Microsoft Edge.
@@ -98,9 +86,13 @@ O projeto inciou-se no dia 11/09/2016 e está divido em dois pontos de controle:
 * Release 2: Projeto completamente finalizado, cobertura de testes acima de 90% do código, documentação completamente elaborada e implementação das seguintes funcionalidades:
 * 1
 * 2
+
 ####6. Estimativa de custo
+
 #####6.1 Recursos humanos
+
 #####6.2 Equipamentos e serviços
+
 #####6.3 Estimativa
 
 ####7. Organização do projeto
