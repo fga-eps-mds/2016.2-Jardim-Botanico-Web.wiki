@@ -49,14 +49,20 @@
 
 ####1. Introdução
 O Jardim Botânico de Brasília – JBB, é uma área protegida, vinculada à Secretaria de Meio Ambiente do Distrito Federal – SEMA/DF, cujas atividades são: a constituição eac manutenção de Coleções de Plantas, Desenvolvimento de Pesquisa, Educação Ambiental e Lazer orientados para a conservação da Biodiversidade. 
+
 FONTE: http://www.jardimbotanico.df.gov.br/institucional/quem-somos/
+
 Em meio a este contexto, o Jardim Botânico mantém projetos de divulgação e educação ambiental aos visitantes e interessados.
 
 ####2. Visão geral do produto e projeto
 O projeto Jardim Botânico Web é um projeto criado por um grupo de estudantes da Universidade de Brasília, do curso Engenharia de Software, mais precisamente do campus Gama, e o Jardim Botânico de Brasília. Este projeto possui como objetivos:
-1 - A divulgação do Jardim Botânico de Brasília, bem como, do habitat típico da região  
+
+1 - A divulgação do Jardim Botânico de Brasília, bem como, do habitat típico da região 
+ 
 2 - A Educação ambiental dos usuários do Jardim Botânico, bem como de todos os interessados.
+
 3 - Criação de ferramentas que facilitem a localização do usuário no Jardim
+
 4 - Criação de ferramentas de agendamento de visitas ao Jardim.
 
 ####3. Oportunidades de negócio
@@ -66,27 +72,30 @@ O Jardim Botânico de Brasília recebe um grande número de visitantes que estã
  
 #####4.1 Objetivos
 O principal objetivo do projeto é divulgar o JBB e realizar a conscientização da população sobre a temática ambiental e a importância da preservação do cerrado, tanto em fauna como em flora. Dentre outros objetivos, destacam-se:
- Criação de uma ferramenta que facilite o trabalho dos funcionários do JBB, no que tange ao agendamento de visitas. 
-Criação de um mapa interativo, que possa ser explorado remotamente, e que possua os principais  locais do jardim.
 
-#####4.3 Restrições do projeto 
-O Sistema deve ser implementado utilizando a linguagem Ruby com o framework para desenvolvimento web Rails.
-O sistema deve ser um Web-Site, e deve oferecer suporte aos browsers Google Chrome, Mozilla Firefox, Safari, Internet Explorer e Microsoft Edge.
-O projeto tem um prazo fixo para ser desenvolvido, pois será desenvolvido por alunos de uma disciplina com duração fixa.
+* Criação de uma ferramenta que facilite o trabalho dos funcionários do JBB, no que tange ao agendamento de visitas. 
+* Criação de um mapa interativo, que possa ser explorado remotamente, e que possua os principais  locais do jardim.
+
+#####4.3 Restrições do projeto
+ 
+* O Sistema deve ser implementado utilizando a linguagem Ruby com o framework para desenvolvimento web Rails.
+* O sistema deve ser um Web-Site, e deve oferecer suporte aos browsers Google Chrome, Mozilla Firefox, Safari, Internet Explorer e Microsoft Edge.
+* O projeto tem um prazo fixo para ser desenvolvido, pois será desenvolvido por alunos de uma disciplina com duração fixa.
 
 ####5. Prazo 
 #####5.1 Linha do tempo
 O projeto inciou-se no dia 11/09/2016 e está divido em dois pontos de controle:
-Release 1: O primeiro ponto de controle esta previsto para os dias 24/09/2016 e 25/09/2016. 
-Release 2: O segundo ponto de controle esta previsto para os dias 29/11/2016 e 01/12/2016
+
+* Release 1: O primeiro ponto de controle esta previsto para os dias 24/09/2016 e 25/09/2016. 
+* Release 2: O segundo ponto de controle esta previsto para os dias 29/11/2016 e 01/12/2016
 
 
 #####5.2 Entregáveis do produto
-Release 1: Projeto parcialmente implementado, arquitetura definida, cobertura de testes satisfatória, documentação parcialmente elaborada e implementação das seguintes funcionalidades:
+* Release 1: Projeto parcialmente implementado, arquitetura definida, cobertura de testes satisfatória, documentação parcialmente elaborada e implementação das seguintes funcionalidades:
 * 1
 * 2
 
-Release 2: Projeto completamente finalizado, cobertura de testes acima de 90% do código, documentação completamente elaborada e implementação das seguintes funcionalidades:
+* Release 2: Projeto completamente finalizado, cobertura de testes acima de 90% do código, documentação completamente elaborada e implementação das seguintes funcionalidades:
 * 1
 * 2
 ####6. Estimativa de custo
