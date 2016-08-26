@@ -56,7 +56,7 @@ ___
 A aplicação será codificada em camadas, ou seja, utilizará o modelo MVC (Model-View-Controller). Desta forma, alterações feitas no layout não afetam a manipulação de dados, e estes poderão ser reorganizados sem alterar naquele.
 
 
->![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img923/1917/oSSfRr.jpg)
+>![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img923/1828/MWvDax.png)
 
 >* Model: É responsável pelo armazenamento dos dados, assim como a  validação e manipulação deles.
 >* View: A camada de interação com o usuário e também de exibição de dados.
