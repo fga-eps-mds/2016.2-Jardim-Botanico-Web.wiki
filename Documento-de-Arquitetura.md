@@ -77,11 +77,11 @@ A aplicação será codificada em camadas, ou seja, utilizará o modelo MVC (Mod
 
 ## 4. Visão Geral de Casos de Uso
 
->![Imagem não carregada, por favor verifique sua conexão com a internet](https://imageshack.com/i/pl08hi1mp.jpg)
+>![Imagem não carregada, por favor verifique sua conexão com a internet]()
 
 >### 4.1 Atores
 
->![Imagem não carregada, por favor verifique sua conexão com a internet](https://imageshack.com/i/pmu3Lwzjp.jpg)
+>![Imagem não carregada, por favor verifique sua conexão com a internet]()
 
 >* Usuário cadastrado: Representa um usuário visitante que possui um cadastro no site onde ele passa a ter acesso ao agendamento de visitas, enviar fotos e ver e editar seu perfil, alem de poder visitar as demais áreas do site como: mapa interativo, espaços JBB e informações e estudos à respeito da hidrografia e educação ambiental.
 >* Usuário: Representa um usuário visitante que não realizou nenhum tipo de cadastro com o site e tem acesso à página de cadastro, mapa interativo, espaços JBB e informações e estudos à respeito da hidrografia e educação ambiental.
@@ -107,7 +107,7 @@ A aplicação será codificada em camadas, ou seja, utilizará o modelo MVC (Mod
 
 >Neste projeto, tanto o back-end quanto o front-end farão uso do framework Rails. Sua organização de pastas segue a seguinte organização:
 
-![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img922/5959/9FcOvL.png)
+![Imagem não carregada, por favor verifique sua conexão com a internet]()
 
 
 >### 5.2 Pacote de Design Significativos do Ponto de Vista da Arquitetura
@@ -117,14 +117,14 @@ A aplicação será codificada em camadas, ou seja, utilizará o modelo MVC (Mod
 
 >>No projeto, utilizaremos o banco de dados MySql. O qual englobará dados dos usuários e informações sobre o local. Tais como: trilhas, hidrografia, vegetação, espaços especiais do parque e agendamento de visitas.
 
->>![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img922/1348/c1Y8qZ.png)
+>>![Imagem não carregada, por favor verifique sua conexão com a internet]()
 
 
 >>### 5.2.2 Views
 
 >>A View é composta por 5 pastas, sendo cada uma delas responsável por uma área da interação com os usuários, alem de ser implementadas usando o framework Rails e JavaScript.
 
->>![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img924/5666/Bl8j5D.png)
+>>![Imagem não carregada, por favor verifique sua conexão com a internet]()
 
 
 >>### 5.2.3 Models
@@ -140,7 +140,7 @@ O diagrama da Model, por ser uma representação dos dados abstraídos, é mesmo
 >>A controller define os metodos que representam as funcionalidades da aplicação. Na arquitetura definida pelo ruby cada controller tem uma view correspondente. Cada controller manipula os dados antes dos mesmos serem enviados para a view ou para o banco de dados.
 
 
->>![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img924/9913/nH1AZM.png)
+>>![Imagem não carregada, por favor verifique sua conexão com a internet]()
 
 
 
