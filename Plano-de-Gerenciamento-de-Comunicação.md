@@ -59,8 +59,3 @@ As reuniões permitem trocas de informações entre as equipes, proporcionando m
 
 A Prof. da disciplina Carla Rocha faz parte do meio de comunicação externa, pois ela não está diretamente ligada ao nosso projeto e acompanha por meio da wiki da disciplina disponível no GitHub. 
 
-###3.1 Agenda Semanal/Reuniões
-    
-A equipe de GPP e MDS trabalham juntas em alguns aspectos e separadas em outros, portanto as reuniões de cada equipe são estruturadas de acordo com cada integrante e reuniões do time GPP/MDS são marcadas independente das reuniões de cada disciplina.
-
-As reuniões permitem trocas de informações entre as equipes, proporcionando melhorias no desenvolvimento geral do time. Geralmente, é feito uma Ata de Reunião para cada reunião realizada, descrevendo os principais objetivos e o que foi abordado no respectivo encontro.
