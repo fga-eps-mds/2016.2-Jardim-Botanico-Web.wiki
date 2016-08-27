@@ -7,6 +7,7 @@
 | 22/08 | 1.0    | inclusão dos tópicos principais | Adaílson Santos |
 | 25/08 | 1.1    | Desenvolvimento  dos tópicos    | Adaílson Santos |
 | 26/08 | 1.2    | Refinação dos tópicos           | Adaílson Santos |
+
 ###Sumário
 
 [1. Objetivo](#1-objetivo)
@@ -25,11 +26,11 @@
 
 ###1. Objetivo
 
-    O Plano de Gerenciamento das comunicações tem a finalidade de abordar os meios de comunicação utilizados no desenvolvimento do projeto, entre os grupos GPP e MDS. A comunicação se faz importante para o sucesso ou falha de projeto e interfere diretamente no conhecimento compartilhado entre as equipes.
+O Plano de Gerenciamento das comunicações tem a finalidade de abordar os meios de comunicação utilizados no desenvolvimento do projeto, entre os grupos GPP e MDS. A comunicação se faz importante para o sucesso ou falha de projeto e interfere diretamente no conhecimento compartilhado entre as equipes.
 
 ###2. Introdução
 
-    Neste documento será descrito aspectos relevantes para o gerenciamento de comunicação como a frequência de encontros e as ferramentas utilizadas para obter uma forte integração entre as equipes.
+Neste documento será descrito aspectos relevantes para o gerenciamento de comunicação como a frequência de encontros e as ferramentas utilizadas para obter uma forte integração entre as equipes.
 
 ###3. Comunicação
 
@@ -56,10 +57,10 @@ As reuniões permitem trocas de informações entre as equipes, proporcionando m
 
 ###3.3 Comunicação Externa
 
-    A Prof. da disciplina Carla Rocha faz parte do meio de comunicação externa, pois ela não está diretamente ligada ao nosso projeto e acompanha por meio da wiki da disciplina disponível no GitHub. 
+A Prof. da disciplina Carla Rocha faz parte do meio de comunicação externa, pois ela não está diretamente ligada ao nosso projeto e acompanha por meio da wiki da disciplina disponível no GitHub. 
 
 ###3.1 Agenda Semanal/Reuniões
     
 A equipe de GPP e MDS trabalham juntas em alguns aspectos e separadas em outros, portanto as reuniões de cada equipe são estruturadas de acordo com cada integrante e reuniões do time GPP/MDS são marcadas independente das reuniões de cada disciplina.
-   As reuniões permitem trocas de informações entre as equipes, proporcionando melhorias no desenvolvimento geral do time.  
-   Geralmente, é feito uma Ata de Reunião para cada reunião realizada, descrevendo os principais objetivos e o que foi abordado no respectivo encontro.
+
+As reuniões permitem trocas de informações entre as equipes, proporcionando melhorias no desenvolvimento geral do time. Geralmente, é feito uma Ata de Reunião para cada reunião realizada, descrevendo os principais objetivos e o que foi abordado no respectivo encontro.
