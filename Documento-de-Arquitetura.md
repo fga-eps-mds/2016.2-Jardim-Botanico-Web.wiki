@@ -77,7 +77,7 @@ A aplicação será codificada em camadas, ou seja, utilizará o modelo MVC (Mod
 
 ## 4. Visão Geral de Casos de Uso
 
->![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img923/8101/p8oSAU.png)
+>![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img924/1739/4r2Wcc.png)
 
 >### 4.1 Atores
 
@@ -132,7 +132,7 @@ A aplicação será codificada em camadas, ou seja, utilizará o modelo MVC (Mod
 >>Na Model se encontra todos os dados que foram abstraídos do mundo real e responsável por sua manipulação (inserção, edição e remoção), além de também ser encarregado das validações.
 O diagrama da Model, por ser uma representação dos dados abstraídos, é mesmo do banco de dados encontrado no tópico 5.2.1 deste documento.
 
-![Imagem não carregada, por favor verifique sua conexão com a internet]()
+![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img921/5656/1UK9il.png)
 
 
 >>### 5.2.4 Controlers
@@ -140,7 +140,7 @@ O diagrama da Model, por ser uma representação dos dados abstraídos, é mesmo
 >>A controller define os metodos que representam as funcionalidades da aplicação. Na arquitetura definida pelo ruby cada controller tem uma view correspondente. Cada controller manipula os dados antes dos mesmos serem enviados para a view ou para o banco de dados.
 
 
->>![Imagem não carregada, por favor verifique sua conexão com a internet]()
+>>![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img921/4169/gaZU7O.png)
 
 
 
