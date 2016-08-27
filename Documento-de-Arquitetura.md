@@ -140,7 +140,7 @@ O diagrama da Model, por ser uma representação dos dados abstraídos, é mesmo
 >>A controller define os metodos que representam as funcionalidades da aplicação. Na arquitetura definida pelo ruby cada controller tem uma view correspondente. Cada controller manipula os dados antes dos mesmos serem enviados para a view ou para o banco de dados.
 
 
->>![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img921/4169/gaZU7O.png)
+>>![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img924/998/MfnRVr.png)
 
 
 
