@@ -124,7 +124,7 @@ A aplicação será codificada em camadas, ou seja, utilizará o modelo MVC (Mod
 
 >>A View é composta por 5 pastas, sendo cada uma delas responsável por uma área da interação com os usuários, alem de ser implementadas usando o framework Rails e JavaScript.
 
->>![Imagem não carregada, por favor verifique sua conexão com a internet]()
+>>![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img924/9302/CZpGJr.png)
 
 
 >>### 5.2.3 Models
