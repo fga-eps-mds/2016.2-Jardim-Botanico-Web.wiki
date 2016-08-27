@@ -132,7 +132,7 @@ A aplicação será codificada em camadas, ou seja, utilizará o modelo MVC (Mod
 >>Na Model se encontra todos os dados que foram abstraídos do mundo real e responsável por sua manipulação (inserção, edição e remoção), além de também ser encarregado das validações.
 O diagrama da Model, por ser uma representação dos dados abstraídos, é mesmo do banco de dados encontrado no tópico 5.2.1 deste documento.
 
->>![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img921/5656/1UK9il.png)
+>>![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img922/4681/NtrYe8.png)
 
 
 >>### 5.2.4 Controlers
