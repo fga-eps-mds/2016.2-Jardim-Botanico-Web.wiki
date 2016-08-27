@@ -10,18 +10,25 @@
 ###Sumário
 
 [1. Objetivo](#1-objetivo)
-2.Introdução
-3.Comunicação
-3.1 Agenda Semanal/Reuniões
-3.2 Tecnologias De Comunicação
-3.3 Comunicação Externa
+
+[2. Introdução](#2-introdução)
+
+[3. Comunicação](#3-comunicação)
+
+>[3.1 Agenda Semanal/Reuniões](#31-agenda-semanal/reuniões)
+
+>[3.2 Tecnologias De Comunicação](#32-tecnologias-de-comunicação)
+
+>[3.3 Comunicação Externa](#33-comunicação-externa)
 
 
 
 ###1. Objetivo
+
     O Plano de Gerenciamento das comunicações tem a finalidade de abordar os meios de comunicação utilizados no desenvolvimento do projeto, entre os grupos GPP e MDS. A comunicação se faz importante para o sucesso ou falha de projeto e interfere diretamente no conhecimento compartilhado entre as equipes.
 
 ###2. Introdução
+
     Neste documento será descrito aspectos relevantes para o gerenciamento de comunicação como a frequência de encontros e as ferramentas utilizadas para obter uma forte integração entre as equipes.
 
 ###3. Comunicação
@@ -48,6 +55,7 @@ As reuniões permitem trocas de informações entre as equipes, proporcionando m
 | Hangouts     | Média                    | Reuniões Online                                          | Comunicação Interativa |
 
 ###3.3 Comunicação Externa
+
     A Prof. da disciplina Carla Rocha faz parte do meio de comunicação externa, pois ela não está diretamente ligada ao nosso projeto e acompanha por meio da wiki da disciplina disponível no GitHub. 
 
 ###3.1 Agenda Semanal/Reuniões
