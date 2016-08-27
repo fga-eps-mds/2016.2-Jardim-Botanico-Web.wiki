@@ -13,6 +13,17 @@ As aquisições devem ser realizadas de forma coordenada e seguindo o planejamen
 
 | Quantidade | Item         | Custo Total                 | Justificativa                                                        | Fornecedores                   |
 |------------|--------------|-----------------------------|----------------------------------------------------------------------|--------------------------------|
-| 11         | Notebook     |                             | Ferramenta de extrema importância para o ambiente de desenvolvimento |                                |
+| 11         | Notebook     |          
+R$2100
+R$2300
+R$1800
+R$8000
+R$1800
+R$1600
+R$15400
+R$1500
+R$2000
+R$1200
+                   | Ferramenta de extrema importância para o ambiente de desenvolvimento |                                |
 | 1          | Domínio      |                             | Domínio jardimbotanicoweb.com.br                                     | http://www.uolhost.uol.com.br/ |
 | 1          | Servidor Web | R$14,90/mês  X 4m = R$56,00 | Servidor de aplicação                                                | locaweb.com.br                 |
