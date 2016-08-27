@@ -107,7 +107,7 @@ A aplicação será codificada em camadas, ou seja, utilizará o modelo MVC (Mod
 
 >Neste projeto, tanto o back-end quanto o front-end farão uso do framework Rails. Sua organização de pastas segue a seguinte organização:
 
-![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img923/1148/XjLAVz.png)
+>![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img923/1148/XjLAVz.png)
 
 
 >### 5.2 Pacote de Design Significativos do Ponto de Vista da Arquitetura
