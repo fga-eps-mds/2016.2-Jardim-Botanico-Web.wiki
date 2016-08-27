@@ -194,7 +194,11 @@ Essa aplicação poderá ser usada em notebooks e/ou computadores desktop com ac
 
 
 >### 3.6 Principais Necessidades da Parte do Usuário
-
+| Necessidade        | Prioridade | Solução atual                     | Solução proposta                                 |
+|--------------------|------------|-----------------------------------|--------------------------------------------------|
+| Compartilhar notas | Alta       | Outras formas de compartilhamento | Web-Site que permite o compartilhamento de notas |
+|                    |            |                                   |                                                  |
+|                    |            |                                   |                                                  |
 >*Tabela 9: Tabela das principais necessidades da parte do usuário*
 
 >|Necessidade | Prioridade | Preocupações | Proposta de Solução |
