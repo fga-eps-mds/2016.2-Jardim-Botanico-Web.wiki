@@ -77,7 +77,7 @@ A aplicação será codificada em camadas, ou seja, utilizará o modelo MVC (Mod
 
 ## 4. Visão Geral de Casos de Uso
 
->![Imagem não carregada, por favor verifique sua conexão com a internet]()
+>![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img923/8101/p8oSAU.png)
 
 >### 4.1 Atores
 
