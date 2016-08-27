@@ -20,14 +20,22 @@ O projeto será desenvolvido utilizando a linguagem Ruby on Rails, deste modo, f
 O metric_Fu é uma ferramenta que auxilia a realização da análise estática do código. Ela é amplamente difundida na comunidade Ruby on Rails e possui os seguintes recursos:
 
 FLOG = Avalia a complexidade do código
+
 ACC = Avaliação de acoplamento entre as classes
+
 Saikuro = Ferramenta de análise de complexidade ciclomática
+
 NOM = Realiza a contagem e análise do número de métodos contido em cada classe
+
 ANPM = Realiza a contagem e análise do número de parâmetros por método
+
 AMLOC = Realiza a contagem e análise do número de linhas de cada método
+
 Detalhamento dos Aspectos da Medição
 
-###Objeto da medição: O objeto da medição é o código fonte do projeto Jardim Botânico Web, disponível pelo link https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web 
+###Objeto da medição: O objeto da medição é o código fonte do projeto Jardim Botânico Web, disponível pelo link
+
+https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web 
 
 ###Periodicidade: As medições serão coletadas ao fim das interações do projeto. O planejamento do projeto prevê 5 iterações, ou seja espera-se que hajam ao menos cinco aferições de qualidade. 
 
