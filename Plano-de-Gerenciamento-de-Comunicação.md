@@ -2,8 +2,11 @@
 ##Versão <1.2>
 
 ###Histórico de Versões 
-
-
+| Data  | Versão | Descrição                       | Responsável    |
+|-------|--------|---------------------------------|----------------|
+| 22/08 | 1.0    | inclusão dos tópicos principais | Adaílson Santos |
+| 25/08 | 1.1    | Desenvolvimento  dos tópicos    | Adaílson Santos |
+| 26/08 | 1.2    | Refinação dos tópicos           | Adaílson Santos |
 ###Sumário
 
 [1. Objetivo](#1-objetivo)
