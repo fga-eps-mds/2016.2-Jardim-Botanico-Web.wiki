@@ -1,0 +1,35 @@
+##Plano de Gerenciamento de Aquisições
+
+##Versão <1.0>
+
+###Histórico de Versões
+
+| Data  | Versão | Descrição                       | Responsável    |
+|-------|--------|---------------------------------|----------------|
+| 27/08 | 1.0    | inclusão dos tópicos principais | Nicácio Arruda |
+
+
+###Objetivos
+A qualidade do projeto é um ponto de extrema importância para seu sucesso. o monitoramento deste atributo deve ser realizado com extremo rigor. Por este motivo a equipe de Gerenciamento de Projeto deve elaborar um planejamento de todas as operações de medição e análise da qualidade. 
+
+###Ferramentas de Medição
+
+O projeto será desenvolvido utilizando a linguagem Ruby on Rails, deste modo, faz-se necessário a busca e utilização de ferramentas adequadas para esta tecnologia. Nesse contexto, a equipe de Gerenciamento definiu que serão utilizadas as seguintes ferramentas:
+
+####1 - Metric_Fu
+O metric_Fu é uma ferramenta que auxilia a realização da análise estática do código. Ela é amplamente difundida na comunidade Ruby on Rails e possui os seguintes recursos:
+
+FLOG = Avalia a complexidade do código
+ACC = Avaliação de acoplamento entre as classes
+Saikuro = Ferramenta de análise de complexidade ciclomática
+NOM = Realiza a contagem e análise do número de métodos contido em cada classe
+ANPM = Realiza a contagem e análise do número de parâmetros por método
+AMLOC = Realiza a contagem e análise do número de linhas de cada método
+Detalhamento dos Aspectos da Medição
+
+###Objeto da medição: O objeto da medição é o código fonte do projeto Jardim Botânico Web, disponível pelo link https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web 
+
+###Periodicidade: As medições serão coletadas ao fim das interações do projeto. O planejamento do projeto prevê 5 iterações, ou seja espera-se que hajam ao menos cinco aferições de qualidade. 
+
+###Procedimento de Refatoração
+A partir da análise do relatório fornecido pela ferramenta metric_fu, a equipe de Gestão do Projeto tomará decisão a respeito da necessidade de refatoração do código fonte. Neste contexto a equipe de desenvolvimento terá  um acompanhamento mais intenso pela equipe de Gestão, certificando que a qualidade do código esteja como o esperado.
