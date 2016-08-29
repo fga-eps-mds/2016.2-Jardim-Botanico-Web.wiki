@@ -3,6 +3,7 @@
 
 [Registro das partes interessadas](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki)
 
+[Cronograma](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki/Cronograma)
 [EAP](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki/EAP)
 
 [Atas de reunião](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki/Atas-de-Reuni%C3%A3o)
