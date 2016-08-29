@@ -1,3 +1,8 @@
+### Histórico de Versões
+| Data  | Versão | Descrição                       | Responsável    |
+|-------|--------|---------------------------------|----------------|
+| 26/08 | 1.0    | Criação do documento | Daniel Teles |
+
 # 1.	Introdução
 ## 1.1	Descrição do projeto
 O JBB-WEB é um projeto que tem como objetivo disseminar informações a respeito do Jardim Botânico de Brasília. O mesmo tem como missão principal conscientizar, os visitantes do Jardim Botânico, sobre a importância de preservar determinadas áreas que não são abertas a visitação.
