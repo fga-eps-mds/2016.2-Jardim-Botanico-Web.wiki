@@ -11,6 +11,8 @@
 
 [Plano de Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o)
 
+[Plano de Gerenciamento de Recursos Humanos]()
+
 ***
 
 ### Desenvolvimento
