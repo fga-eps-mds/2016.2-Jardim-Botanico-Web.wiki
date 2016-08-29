@@ -51,6 +51,7 @@ Impactos:
 Para controlar os riscos de forma eficaz, um planejamento deve ser realizado, a estratégia a ser utilizada pela equipe será traçada por pontos, que serão distribuídos pelo seu nível de impacto e a sua probabilidade de ocorrer. A partir da soma dos pontos associados, teremos o grau de gravidade do risco, isto posto será traçado um plano de ação por grau de prioridade.
 
 Impacto:
+
 | Impacto | Pontos |
 |---------|--------|
 | Baixo   | 5      |
@@ -58,6 +59,7 @@ Impacto:
 | Alto    | 15     |
 
 Probabilidade:
+
 | Probabilidade | Pontos |
 |---------------|--------|
 | Baixo         | 5      |
@@ -65,6 +67,7 @@ Probabilidade:
 | Alto          | 15     |
 
 Prioridade:
+
 | Prioridade | Intervalo | Ação      |
 |------------|-----------|-----------|
 | Baixo      | 0 - 10    | Aceitação |
