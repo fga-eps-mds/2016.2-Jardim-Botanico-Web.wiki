@@ -3,7 +3,7 @@
 
 ___
 |Histórico de Revisão|
-|---|---|---|---|
+|---|---|---|---|---|
 |**Versão**|**Data**|**Descrição da Atualização**|**Responsável**|
 |1.0.0|27/08/2016|Criação do Documento|Isaque Alves|
 |1.0.1|27/08/2016|Manter Usuário|Isaque Alves e Mariana Mendes|
