@@ -10,27 +10,6 @@ ___
 | 1.1.0 | 29/08/2016 | Revisão do Documento | Mariana Mendes |
 | 1.2.1 | 29/08/2016| Alteração nos casos de testes e Revisão do documento | João Henrique Egewarth e Mariana Mendes |
 ___
-## Sumário
-
-###   [1. C1 - ](#1--1)
->####   [1.1 C1UC1 - Solicitar visita](#11-solicitar-visita-1)
->####   [1.2 C1UC2 - Cancelar solicitação de visita](#12-cancelar-solicitação-de-visita-1)
->####   [1.3 C1UC3 - Confirmar agendamento de visita](#13-confirmar-agendamento-de-visita-1)
->####   [1.4 C1UC4 - Recusar agendamento de visita](#14-recusar-agendamento-de-visita-1)
->####   [1.5 C1UC5 - Cancelar agendamento de visita](#15-cancelar-agendamento-de-visita-1)
-
-###   [2. C2 - ](#1--1)
->####   [1.1 C2UC6 - Solicitar evento](#11-solicitar-evento-1)
->####   [1.2 C2UC7 - Cancelar solicitação de evento](#12-cancelar-solicitação-de-evento-1)
->####   [1.3 C2UC8 - Confirmar agendamento de evento](#13-confirmar-agendamento-de-evento-1)
->####   [1.4 C2UC9 - Recusar agendamento de evento](#14-recusar-agendamento-de-evento-1)
->####   [1.5 C2UC10 - Cancelar agendamento de evento](#15-cancelar-agendamento-de-evento-1)
-
-####   [3. C1C2UC11 - Visualizar agendamentos]()
-
-###   [4. C2 - ](#1--1)
->####   [4.1 C3UC12 - Manter Usuário](#41-manter-usuário-1)
-___
 
 ## 1. C1UC1 - Solicitar Visita
 
