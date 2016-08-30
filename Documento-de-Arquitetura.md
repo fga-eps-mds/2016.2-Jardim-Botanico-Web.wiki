@@ -105,7 +105,7 @@ A aplicação será codificada em camadas, ou seja, utilizará o modelo MVC (Mod
 
 >### 4.2 Especificação de Caso de Uso
 
-**1 - Manter Usuário:** Permite ao usuário criar, visualizar, alterar e remover um cadastro feito.  
+>**1 - Manter Usuário:** Permite ao usuário criar, visualizar, alterar e remover um cadastro feito.  
 **2 - Solicitar Visita:** Permite ao usuário solicitar o agendamento de uma visita ao Jardim Botânico.  
 **3 - Cancelar Visita:** Permite ao usuário cancelar uma visita previamente agendada ao Jardim Botânico.  
 **4 - Solicitar Evento:** Permite ao usuário solicitar o agendamento de um evento ao Jardim Botânico.  
