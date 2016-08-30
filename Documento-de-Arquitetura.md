@@ -92,7 +92,7 @@ A aplicação será codificada em camadas, ou seja, utilizará o modelo MVC (Mod
 
 ## 4. Visão Geral de Casos de Uso
 
->![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img923/4949/20bHX5.png)
+>![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img921/7379/M61jGr.png)
 
 >### 4.1 Atores
 
@@ -135,7 +135,7 @@ A aplicação será codificada em camadas, ou seja, utilizará o modelo MVC (Mod
 
 >>No projeto, utilizaremos o banco de dados MySql. O qual englobará dados dos usuários e informações sobre o local. Tais como: trilhas, hidrografia, vegetação, espaços especiais do parque e agendamento de visitas.
 
->>![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img924/5381/w0uxiT.png)
+>>![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img921/3593/xGXwX7.png)
 
 
 >>### 5.2.2 Views
@@ -150,7 +150,7 @@ A aplicação será codificada em camadas, ou seja, utilizará o modelo MVC (Mod
 >>Na Model se encontra todos os dados que foram abstraídos do mundo real e responsável por sua manipulação (inserção, edição e remoção), além de também ser encarregado das validações.
 >>As ligações abaixo representam que uma classe utilizará de algum atributo outra, como o evento que nele terá o código do Id do usuário e os espaços do Jardim Botânico que irão utilizar.
 
->>![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img922/4681/NtrYe8.png)
+>>![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img922/2167/Utd8oK.png)
 
 
 >>### 5.2.4 Controlers
