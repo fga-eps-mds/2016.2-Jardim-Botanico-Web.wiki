@@ -98,7 +98,7 @@ ___
 |**Pré-condições**|Preencher o formulário de pedido de evento incorretamente. O local escolhido pode ter um evento marcado.|
 |**Pós-condições**|Informa ao usuário que algum dado está preenchido incorretamente. O sistema exibirá a seguinte mensagem: “Informações invalidas.”|
 
-## 7. C1UC1 - Cancelar solicitação de svento
+## 7. C2UC7 - Cancelar solicitação de evento
 
 |**Caso de Teste**|TC09 - Desmarcar evento|
 |---|---||
@@ -107,7 +107,7 @@ ___
 |**Pós-condições**|Ter solicitação de evento cancelada.|
 
 
-## 8. C1UC1 - Confirmar agendamento de evento
+## 8. C2UC8 - Confirmar agendamento de evento
 
 |**Caso de Teste**|TC10 - Confirmar agendamento de evento|
 |---|---||
@@ -116,7 +116,7 @@ ___
 |**Pós-condições**|Ter eventos e/ou visitas selecionados confirmados. Sistema exibirá a seguinte mensagem: “Agendamento confirmado com sucesso.”|
 
 
-## 9. C1UC1 - Recusar agendamento de evento
+## 9. C2UC9 - Recusar agendamento de evento
 
 |**Caso de Teste**|TC11- Recusar agendamento de evento|
 |---|---||
@@ -125,7 +125,7 @@ ___
 |**Pós-condições**|Ter eventos selecionados recusados. Sistema exibirá a seguinte mensagem: “Agendamento recusado com sucesso.”|
 
 
-## 10. C1UC1 - Cancelar agendamento de evento
+## 10. C2UC10 - Cancelar agendamento de evento
 
 |**Caso de Teste**|TC12 - Cancelar agendamento de evento|
 |---|---||
@@ -135,7 +135,7 @@ ___
 
 
 
-## 11. C1UC1 - Visualizar agendamentos
+## 11. C1C2UC11 - Visualizar agendamentos
 
 |**Caso de Teste**|TC13 - Visualizar agendamento|
 |---|---||
@@ -151,6 +151,8 @@ ___
 |**Pré-condições**|Não estar cadastrado no sistema. Preencher o formulário de cadastro corretamente.|
 |**Pós-condições**|Cadastra o usuário com sucesso no banco de dados. O sistema exibirá a seguinte mensagem: “Cadastro efetuado com sucesso.”|
 
+
+## 12. C3UC12 - Manter Usuario
 
 |**Caso de Teste**|TC15 - Cadastrar o Usuário com informações invalidas.|
 |---|---||
