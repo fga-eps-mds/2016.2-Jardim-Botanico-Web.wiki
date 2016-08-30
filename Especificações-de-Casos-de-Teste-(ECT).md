@@ -2,6 +2,7 @@
 
 
 ___
+
 | Histórico de Revisão |s|a|a|
 |---||||
 | **Versão** | **Data** | **Descrição da Atualização** | **Responsável** |
@@ -10,6 +11,7 @@ ___
 | 1.0.2 | 27/08/2016 | Agendar visita/evento e Desagendar visita/evento | Mariana Mendes |
 | 1.0.3 | 28/08/2016 | Término do Documento | Mariana Mendes |
 | 1.1.0 | 29/08/2016 | Revisão do Documento | Mariana Mendes |
+
 ___
 
 
