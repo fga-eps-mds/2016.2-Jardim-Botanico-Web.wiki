@@ -1,3 +1,4 @@
+
 # Especificações de Casos de Teste (ECT)
 
 
@@ -162,5 +163,4 @@ ___
 |**Descrição**|Este caso de teste tem como objetivo mostrar para o funcionários todas as solicitações de visitas e/ ou eventos, tantos as que foram aceitas, quanto as que foram recusadas.|
 |**Pré-condições**|Ter um agendamento cadastrado no banco de dados.|
 |**Pós-condições**|Mostrar todos os atributos e seus valores para o usuário/funcionário cadastrado no sistema.|
-
 
