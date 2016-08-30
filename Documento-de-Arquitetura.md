@@ -98,9 +98,9 @@ A aplicação será codificada em camadas, ou seja, utilizará o modelo MVC (Mod
 
 >![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img923/7123/0snx5F.png)
 
->* Usuário cadastrado: Representa um usuário visitante que possui um cadastro no site onde ele passa a ter acesso ao agendamento de visitas, enviar fotos e ver e editar seu perfil, alem de poder visitar as demais áreas do site como: mapa interativo, espaços JBB e informações e estudos à respeito da hidrografia e educação ambiental.
->* Usuário: Representa um usuário visitante que não realizou nenhum tipo de cadastro com o site e tem acesso à página de cadastro, mapa interativo, espaços JBB e informações e estudos à respeito da hidrografia e educação ambiental.
->* Usuário Funcionário: Representa um usuário que tem acesso usuários que agendaram visitas, cancelar as visitas ou confirmar com o visitante.
+>* **Usuário Cadastrado:** Representa um usuário visitante que possui um cadastro no site onde ele passa a ter acesso ao agendamento de visitas, enviar fotos e ver e editar seu perfil, alem de poder visitar as demais áreas do site como: mapa interativo, espaços JBB e informações e estudos à respeito da hidrografia e educação ambiental.
+>* **Usuário:** Representa um usuário visitante que não realizou nenhum tipo de cadastro com o site e tem acesso à página de cadastro, mapa interativo, espaços JBB e informações e estudos à respeito da hidrografia e educação ambiental.
+>* **Usuário Funcionário:** Representa um usuário que tem acesso usuários que agendaram visitas, cancelar as visitas ou confirmar com o visitante.
 
 
 >### 4.2 Especificação de Caso de Uso
