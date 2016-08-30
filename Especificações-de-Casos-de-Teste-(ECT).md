@@ -3,7 +3,7 @@
 
 ___
 
-| Histórico de Revisão |s|a|a|
+| Histórico de Revisão | s | a | a |
 |---||||
 | **Versão** | **Data** | **Descrição da Atualização** | **Responsável** |
 | 1.0.0 | 27/08/2016 | Criação do Documento | Isaque Alves |
