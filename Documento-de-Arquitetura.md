@@ -105,18 +105,18 @@ A aplicação será codificada em camadas, ou seja, utilizará o modelo MVC (Mod
 
 >### 4.2 Especificação de Caso de Uso
 
->**1 - Manter Usuário:** Permite ao usuário criar, visualizar, alterar e remover um cadastro feito.  
-**2 - Solicitar Visita:** Permite ao usuário solicitar o agendamento de uma visita ao Jardim Botânico.  
-**3 - Cancelar Visita:** Permite ao usuário cancelar uma visita previamente agendada ao Jardim Botânico.  
-**4 - Solicitar Evento:** Permite ao usuário solicitar o agendamento de um evento ao Jardim Botânico.  
-**5 - Cancelar Evento:** Permite ao usuário cancelar um evento previamente agendado no Jardim Botânico.  
-**6 - Confirmar Agendamento de Visita:** Permite ao funcionário confirmar pedidos de agendamento de visitas feitos por usuários cadastrados.  
-**7 - Confirmar Agendamento de Evento:** Permite ao funcionário confirmar pedidos de agendamento de eventos feitos por usuários cadastrados.  
-**8 - Recusar Agendamento de Visita:** Permite ao funcionário recusar pedidos de agendamento de visitas feitos por usuários cadastrados.  
-**9 - Recusar Agendamento de Evento:** Permite ao funcionário recusar pedidos de agendamento de eventos feitos por usuários cadastrados.  
-**10 - Cancelar Agendamento de Visita:** Permite ao funcionário cancelar pedidos de agendamento de visitas feitos por usuários cadastrados, depois que já foram confirmados.
-**11 - Cancelar agendamento de evento:** Permite ao funcionário cancelar pedidos de agendamento de eventos feitos por usuários cadastrados, depois que já foram confirmados.
-**12 - Visualizar agendamentos:** Permite ao funcionário visualizar agendamentos de visitas ou eventos já confirmados ou solicitados.
+>* **Manter Usuário:** Permite ao usuário criar, visualizar, alterar e remover um cadastro feito.  
+* **Solicitar Visita:** Permite ao usuário solicitar o agendamento de uma visita ao Jardim Botânico.  
+* **Cancelar Visita:** Permite ao usuário cancelar uma visita previamente agendada ao Jardim Botânico.  
+* **Solicitar Evento:** Permite ao usuário solicitar o agendamento de um evento ao Jardim Botânico.  
+* **Cancelar Evento:** Permite ao usuário cancelar um evento previamente agendado no Jardim Botânico.  
+* **Confirmar Agendamento de Visita:** Permite ao funcionário confirmar pedidos de agendamento de visitas feitos por usuários cadastrados.  
+* **Confirmar Agendamento de Evento:** Permite ao funcionário confirmar pedidos de agendamento de eventos feitos por usuários cadastrados.  
+* **Recusar Agendamento de Visita:** Permite ao funcionário recusar pedidos de agendamento de visitas feitos por usuários cadastrados.  
+* **Recusar Agendamento de Evento:** Permite ao funcionário recusar pedidos de agendamento de eventos feitos por usuários cadastrados.  
+* **Cancelar Agendamento de Visita:** Permite ao funcionário cancelar pedidos de agendamento de visitas feitos por usuários cadastrados, depois que já foram confirmados.
+* **Cancelar agendamento de evento:** Permite ao funcionário cancelar pedidos de agendamento de eventos feitos por usuários cadastrados, depois que já foram confirmados.
+* **Visualizar agendamentos:** Permite ao funcionário visualizar agendamentos de visitas ou eventos já confirmados ou solicitados.
 
 
 ## 5. Visão Lógica
