@@ -1,5 +1,20 @@
 # Documento de Arquitetura
 
+ **Versão** | **Data** | **Descrição da Atualização** | **Responsável** |
+|------------|------------------------|------------|------------------------|
+| 1.0.0 | 20/08/2016 | Criação do Documento e Sumário | Isaque Alves, Mariana Mendes |
+| 1.0.1 | 22/08/2016| Introdução e Representação da Arquitetura | Mariana Mendes |
+| 1.0.2 | 22/08/2016 | Alteração na Introdução | Diego França |
+| 1.0.3 | 22/08/2016 | Metas e Restições da Arquitetura | Bernardo Henrique, Isaque Alves, João Henrique, Mariana Mendes |
+| 1.0.4 | 22/08/2016 | Visão Geral de Casos de Uso | Isaque Alves, João Henrique |
+| 1.0.5 | 22/08/2016 | Visão Lógica | Mariana Mendes |
+| 1.0.6 | 23/08/2016 | Intervalos de Confiança | Isaque Alves, João Henrique |
+| 1.0.7 | 23/08/2016 | Alteração Visão Logica e Casos de Uso | Bernardo Henrique, Diego França, Isaque Alves, João Henrique, Mariana Mendes |
+| 1.1.0 | 24/08/2016 | Adaptação dos Documentos para a Wiki | João Henrique |
+
+
+
+
 ## Sumário
 ___
 
