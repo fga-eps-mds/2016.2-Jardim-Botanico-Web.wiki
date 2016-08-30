@@ -1,5 +1,20 @@
 # Documento de Visão
 
+-| **Versão** | **Data** | **Descrição da Atualização** | **Responsável** |
+-|------------|------------------------|------------|------------------------|
+-| 1.0.0 | 16/08/2016 | Início do documento e criação do sumário | Isaque Alves, Mariana Mendes |
+-| 1.0.1 | 17/08/2016| Início da Introdução | Bernardo Henrique |
+-| 1.0.1 | 20/08/2016 | Finalização da Introdução | João Henrique, Bernardo Henrique |
+-| 1.0.2 | 20/08/2016 | Posicionamento e descrição da parte interessada e do usuário | Mariana Mendes, Isaque Alves |
+-| 1.0.3 | 20/08/2016 | Visão geral do Produto | Bernardo Henrique |
+-| 1.0.4 | 21/08/2016 | Recursos do Produto | Diego França |
+-| 1.0.5 | 21/08/2016 | Intervalos de Confiança | Isaque Alves, João Henrique |
+-| 1.0.5 | 21/08/2016 | Referências | Isaque Alves, Mariana Mendes |
+-| 1.1.0 | 22/08/2016 | Revisão do Documento | Bernardo Henrique, Diego França, Isaque Alves, João Henrique, Mariana Mendes |
+-| 1.1.1 | 22/08/2016 | Adaptação dos Documentos para a Wiki | João Henrique |
+-| 1.1.2 | 25/08/2016 | Revisão | Bernardo Henrique, Isaque Alves, João Henrique, Mariana Mendes |
+-| 1.1.3 | 26/08/2016 | Revisão | Isaque Alves, Mariana Mendes |
+
 ## Sumário
 ___
 
