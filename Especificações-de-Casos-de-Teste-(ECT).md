@@ -3,13 +3,13 @@
 
 ___
 |Histórico de Revisão|
-|---|---|---|---|---|
-|**Versão**|**Data**|**Descrição da Atualização**|**Responsável**|
-|1.0.0|27/08/2016|Criação do Documento|Isaque Alves|
-|1.0.1|27/08/2016|Manter Usuário|Isaque Alves e Mariana Mendes|
-|1.0.2|27/08/2016|Agendar visita/evento e Desagendar visita/evento|Mariana Mendes|
-|1.0.3|28/08/2016|Término do Documento|Mariana Mendes|
-|1.1.0|29/08/2016|Revisão do Documento|Mariana Mendes|
+|---||||
+| **Versão** | **Data** | **Descrição da Atualização** | **Responsável** |
+| 1.0.0 | 27/08/2016 | Criação do Documento | Isaque Alves |
+| 1.0.1 | 27/08/2016 | Manter Usuário | Isaque Alves e Mariana Mendes |
+| 1.0.2 | 27/08/2016 | Agendar visita/evento e Desagendar visita/evento | Mariana Mendes |
+| 1.0.3 | 28/08/2016 | Término do Documento | Mariana Mendes |
+| 1.1.0 | 29/08/2016 | Revisão do Documento | Mariana Mendes |
 ___
 
 
