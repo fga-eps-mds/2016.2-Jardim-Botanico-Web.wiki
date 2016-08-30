@@ -1,29 +1,12 @@
 # Documento de Visão
 
-
-| **Versão** | **Data** | **Descrição da Atualização** | **Responsável** |
-|------------|------------------------|------------|------------------------|
-| 1.0.0 | 16/08/2016 | Início do documento e criação do sumário | Isaque Alves, Mariana Mendes |
-| 1.0.1 | 17/08/2016| Início da Introdução | Bernardo Henrique |
-| 1.0.1 | 20/08/2016 | Finalização da Introdução | João Henrique, Bernardo Henrique |
-| 1.0.2 | 20/08/2016 | Posicionamento e descrição da parte interessada e do usuário | Mariana Mendes, Isaque Alves |
-| 1.0.3 | 20/08/2016 | Visão geral do Produto | Bernardo Henrique |
-| 1.0.4 | 21/08/2016 | Recursos do Produto | Diego França |
-| 1.0.5 | 21/08/2016 | Intervalos de Confiança | Isaque Alves, João Henrique |
-| 1.0.5 | 21/08/2016 | Referências | Isaque Alves, Mariana Mendes |
-| 1.1.0 | 22/08/2016 | Revisão do Documento | Bernardo Henrique, Diego França, Isaque Alves, João Henrique, Mariana Mendes |
-| 1.1.1 | 22/08/2016 | Adaptação dos Documentos para a Wiki | João Henrique |
-| 1.1.2 | 25/08/2016 | Revisão | Bernardo Henrique, Isaque Alves, João Henrique, Mariana Mendes |
-| 1.1.3 | 26/08/2016 | Revisão | Isaque Alves, Mariana Mendes |
-
-
 ## Sumário
 ___
 
 #### [1. Introdução](#1-introdução-1)
 >##### [1.1 Propósito](#11-propósito-1)
->##### [1.2 Escopo](#12-escopo-1)
->##### [1.3 Referências](#13-referências-1)
+>##### [1.2 Problema](#12-problema-1)
+>##### [1.3 Escopo](#13-escopo-1)
 
 #### [2. Posicionamento](#2-posicionamento-1)
 >##### [2.1 Oportunidade de Negócio](#21-oportunidade-de-negócio-1)
@@ -72,44 +55,42 @@ ___
 
 
 ## 1. Introdução
-De forma genérica, este documento aborda o desenvolvimento de um projeto para a sociedade. Mostra os aspectos deste processo, seus pontos vitais e técnicas utilizadas.    Procura explicar de forma simplificada para o cliente as principais informações necessárias para o desenvolvimento deste.
-Este documento está organizado em 8 tópicos que visam uma melhor compreensão do leitor, sendo eles: introdução, posicionamento, descrição da parte interessada e do usuário, visão geral do produto, recursos do produto, restrições e intervalos de qualidade. Em todos tópicos são abordados pontos cruciais para o desenvolvimento do projeto.
+O presente documento tem por base a descrição do desenvolvimento de um projeto à serviço da sociedade, o [NOME DO PROJETO]. Serão explicitados os aspectos deste processo, seus pontos vitais e as técnicas utilizadas em sua execução, visando uma melhor definição do projeto de forma simplificada. O documento está organizado em 8 tópicos que visam uma melhor compreensão do leitor, sendo eles: introdução, posicionamento, descrição da parte interessada e do usuário, visão geral do produto, recursos do produto, restrições e intervalos de qualidade. Em todos os tópicos são abordados pontos cruciais para o desenvolvimento do projeto.
 
 
 >### 1.1 Propósito
 
->O objetivo do documento de visão, é definir todos os requisitos e o escopo inicial do projeto. Selecionando os pontos principais que deverão ser abordados durante sua primeira parte.
-Este documento define as necessidades dos usuários, do projeto e da equipe. Especificando a importância do projeto para as partes envolvidas. Mas também pontuando as restrições e dificuldades do mesmo.
-A finalidade do projeto é desenvolver uma aplicação web que atenda à sociedade, estendendo o papel de alunos a cidadãos. Implementando um mapa interativo do Jardim Botânico de Brasília, visamos auxiliar e incentivar a população do DF a visitar e conhecer esta atração ecológica
+>O objetivo do documento de visão é definir todos os requisitos e o escopo inicial do projeto, selecionando os pontos principais que deverão ser abordados durante sua primeira parte.
+Este documento define as necessidades dos usuários, do projeto e da equipe, especificando a importância do projeto para as partes envolvidas e também pontuando suas restrições e dificuldades.
+A finalidade do projeto é desenvolver uma aplicação web que atenda à sociedade, estendendo o papel de alunos a cidadãos. Implementando uma ferramenta que permita gerenciar os eventos e dê mais visibilidade ao Jardim Botânico de Brasília (JBB), objetiva-se auxiliar e incentivar a população do Distrito Federal a visitar e conhecer a atração ecológica.
 
 
->### 1.2 Escopo
+>### 1.2 Problema
 
->Atualmente poucas são as pessoas que se interessam em meio ambiente e/ou visitam o Jardim Botânico e por conta desse problema surgiu o [NOME DA APLICAÇÃO].
-A proposta da nossa aplicação é fazer com as pessoas sejam conscientizadas à respeito do meio ambiente, tal como o Jardim Botânico e também com que cresça um interesse em visitar o Jardim através dos nossos mapas iterativos.
+>Não raro, questões ambientais e visitas a jardins botânicos são negligenciadas pela população. Em virtude da necessidade de um gerenciamento rápido e ágil das visitas e eventos do Jardim Botânico de Brasília, surgiu a proposta da aplicação [NOME DA APLICAÇÃO]. O objetivo é aumentar o interesse de visitantes ao JBB por meio da produção de uma plataforma que auxilie na gerência e na visibilidade do parque, além de estimular o senso crítico da população sobre a preservação ambiental
 
 
->### 1.3 Referências
+>### 1.3 Escopo
 
->O site do Jardim Botânico de Brasília  mostra todas as informações do próprio lugar e também possui um material de cunho educativo acerca do meio ambiente. O diferencial da nossa aplicação é que esta tem uma interface mais interativa com o usuário, possuindo mapas com trilhas, espaços do próprio JBB e muito mais. Contém também uma área para agendamentos de visitas e eventos.
+>O site do Jardim Botânico de Brasília permite a visualização de todas as informações do espaço e também possui material de cunho educativo acerca do meio ambiente. O diferencial da [NOME DA APLICAÇÃO] está em sua interface mais interativa com o usuário, mapas com trilhas de localização e área para agendamento de visitas e eventos.
 
 
 ## 2. Posicionamento
 
 >### 2.1 Oportunidade de Negócio
->O Jardim Botânico é um local de grande potencial turístico e educativo que infelizmente, não é muito visitado e conhecido. Uma parte significativa da população do Distrito Federal não sabe ao certo as características do parque assim como suas atrações e horários de funcionamento. Fora isso, os administradores do JBB desejam ampliar os meios pelos quais podem proporcionar educação e conscientização ambiental às pessoas interessadas.
->Essa aplicação web busca aumentar a visibilidade do Jardim Botânico e informações sobre o seu funcionamento, assim como ensinar sobre o meio ambiente e conscientizar a população acerca da importância da preservação do Cerrado.
-
+>O Jardim Botânico de Brasília é um local de grande potencial turístico e educativo, mas infelizmente pouco visitado e conhecido. Uma parte significativa da população do Distrito Federal não conhece a área, assim como suas atrações e horários de funcionamento. Neste sentido, os administradores do Jardim Botânico de Brasília desejam ampliar os meios pelos quais podem proporcionar turismo e conscientização ambiental às pessoas interessadas.
+Essa aplicação web busca auxiliar na visibilidade e no gerenciamento do Jardim Botânico, assim como ensinar sobre o meio ambiente e conscientizar a população acerca da importância da preservação do Cerrado.
 
 >### 2.2 Instrução do Problema
 
 >*Tabela 1: Tabela de descrição do problema.*
 
->| O problema | Apesar do Jardim Botânico ter sido inaugurado em 1985, ele ainda é pouco conhecido pela população de Brasília. Além disso, falta de conscientização a respeito do meio ambiente é muito grande. |
+>| ID | P1 |
 |------------|------------------------|
-| Afeta | O Jardim Botânico e seus visitantes.|
-| Cujo impacto é: | Não preservação do meio ambiente em virtude da falta de educação ambiental, mal uso dos recursos do parque devido à falta de informação sobre o funcionamento deste |
-| Uma boa solução seria | Uma aplicação web que disponilibilize informações sobre o parque, sua flora e suas trilhas, assim como educar e conscientizar os visitantes sobre o meio ambiente e sua preservação |
+| O problema | Apesar do Jardim Botânico (JBB) ter sido inaugurado em 1985, ele ainda não possui um plano de gerenciamento efetivo. A dificuldade de agendar visitas ou eventos no JBB, tanto por parte dos funcionários quanto por parte dos visitantes, gera a falta de visibilidade do parque. |
+| Afeta | o Jardim Botânico de Brasília e seus visitantes.|
+| Cujo impacto é: | a experiência superficial dos visitantes do Parque |
+| Uma boa solução seria | uma aplicação web que disponibilize informações sobre o parque, além de possuir suporte para agendamentos de visitas e eventos |
 
 
 >### 2.3 Instrução de Posição de Produto
@@ -118,11 +99,11 @@ A proposta da nossa aplicação é fazer com as pessoas sejam conscientizadas à
 
 >| Para | Jardim Botânico de Brasília |
 |------------|------------------------|
-| Que | necessita informar melhor à população sobre o seu funcionamento e atrações, assim como informações de caráter educativo e de preservação ambiental |
-| O (nome do produto) | [COLOCAR O FUTURO NOME DO PRODUTO AQUI] |
+| Que | necessita informar melhor a população sobre o seu funcionamento, suas atrações e seu caráter educativo. Também é necessária a organização eficiente de eventos e visitas para um maior proveito por parte do público |
+| O (nome do produto) | [DESCREVER O FUTURO NOME DO PRODUTO AQUI] |
 | Que | é uma aplicação web |
 | Diferente do | atual site do Jardim Botânico de Brasília |
-| Nosso produto | terá mapas interativos sobre trilhas, hidrografia, vegetação e espaços existentes no Jardim Botânico de Brasília. |
+| Nosso produto | apresenta mapas interativos que indicam as trilhas do Jardim Botânico de Brasília, suas informações locais, hidrográficas e fitofisionômicas, além de uma parte reservada para o agendamento de visitas e eventos |
 
 
 ## 3. Descrições da Parte Envolvida e do Usuário
@@ -133,7 +114,7 @@ A proposta da nossa aplicação é fazer com as pessoas sejam conscientizadas à
 
 >| Nome | Descrição |
 |------------|------------------------|
-| Funcionários do Jardim Botânico responsáveis por agendamentos | Usuários responsáveis por administrar o agendamento de visitas e eventos realizados no Jardim Botânico. |
+| Funcionários do Jardim Botânico de Brasília | Usuários responsáveis por administrar o agendamento de visitas e eventos.|
 | Visitantes da aplicação web | Usuários interessados em visitar o parque ou adquirir conhecimentos sobre educação e preservação ambiental. |
 
 
@@ -143,14 +124,13 @@ A proposta da nossa aplicação é fazer com as pessoas sejam conscientizadas à
 
 >| Nome | Descrição | Responsabilidades |
 |---|---|---|
-| Equipe de programação | Alunos da disciplina de Metodologias de Desenvolvimento de Software graduandos em Engenharia de Software da Universidade de Brasília - Faculdade do Gama | Desenvolvimento da aplicação web. |
-| Equipe de Gestão de Projeto | Alunos da disciplina de Gestão Projeto e Portifólio de Software graduandos em Engenharia de Software da Universidade de Brasília - Faculdade do Gama | Gestão do projeto e da equipe de desenvolvimento. |
+| Equipe de programação | Alunos da disciplina de Metodologias de Desenvolvimento de Software e Gestão e Produção de Portfólios, graduandos em Engenharia de Software da Universidade de Brasília - Faculdade do Gama.| Desenvolvimento da aplicação web.|
+| Equipe de Gestão de Projeto | Alunos da disciplina de Gestão de Projeto Portfólio de Software graduandos em Engenharia de Software da Universidade de Brasília - Faculdade do Gama. | Gestão do projeto e da equipe de desenvolvimento. |
 
 
 >### 3.3 Ambiente do Usuário
 
->O ambiente de uso será uma plataforma web onde o usuário poderá utilizar essa aplicação através de seus navegadores. Por essa aplicação os usuários poderão consultar todos os dados disponíveis por nossa equipe.
-Essa aplicação poderá ser usada em notebooks e/ou computadores desktop com acesso a internet e um navegador web.
+>O ambiente de uso será uma plataforma web a ser utilizada pelos usuários  por meio de seus navegadores. Pela aplicação, os usuários poderão consultar todos os dados disponíveis. A plataforma poderá ser utilizada em notebooks, celulares e/ou computadores desktop com acesso a internet e um navegador web.
 
 
 >### 3.4 Perfis dos Envolvidos
@@ -188,6 +168,18 @@ Essa aplicação poderá ser usada em notebooks e/ou computadores desktop com ac
 | Responsabilidades | Desenvolver, testar, elaborar a arquitetura do projeto e implementar |
 | Envolvimento | Alto |
 
+>>| Representantes |  |
+| ---- | -------------------------- |
+|| Adailson dos Santos - 13/0140724 |
+|| Daniel Teles - 12/0114411 |
+|| Gustavo Moreira - 11/0061250 |
+|| João Paulo Alves - 10/0013929 |
+|| Nicácio Arruda - 13/0015857 |
+| Descrição | Gerentes |
+| Tipo | Alunos da disciplina de Gestão e Produção de Portifolios graduandos em Engenharia de Software da Universidade de Brasília - Faculdade do Gama |
+| Responsabilidades | Desenvolver, testar e implementar. |
+| Envolvimento | Médio |
+
 
 >### 3.5 Perfis dos Usuários
 
@@ -195,41 +187,36 @@ Essa aplicação poderá ser usada em notebooks e/ou computadores desktop com ac
 
 >>| Representantes | Funcionários do Jardim Botânico  |
 | ---- | -------------------------- |
-| Descrição | Funcionários do Jardim Botânico responsáveis por agendamentos de visitas e eventos |
-| Tipo | Funcionário que possui acesso a parte restrita da aplicação e agenda as visitas que são solicitadas |
+| Descrição | Responsáveis por administrar agendamentos de visitas e eventos |
+| Tipo | Usuário que possui acesso à parte restrita da aplicação e à agenda de visitas e eventos que são solicitados |
 | Responsabilidade | Garantir que o agendamento seja feito |
 | Envolvimento | Alto |
 
 >>### 3.5.2 Usuários da Aplicação
 
->>| Representantes | Usuários da aplicação web |
+>>| Representantes | Visitante |
 | ---- | -------------------------- |
-| Descrição | Botânico e também que tenha vontade de aprender sobre o meio ambiente. |
-| Tipo | Usuários que possuem acesso à internet e acesso a um computador desktop e/ou notebooks. |
+| Descrição | Qualquer cidadão que tem curiosidade em conhecer o Jardim Botânico de Brasília e que se interesse em aprender sobre o meio ambiente. |
+| Tipo | Usuários que possuem acesso a um computador desktop e/ou notebooks e acesso à internet. |
 | Responsabilidade | O usuário não terá responsabilidade sobre a aplicação web. |
 | Envolvimento | Baixo |
 
 
 >### 3.6 Principais Necessidades da Parte do Usuário
-| Necessidade        | Prioridade | Solução atual                     | Solução proposta                                 |
-|--------------------|------------|-----------------------------------|--------------------------------------------------|
-| Compartilhar notas | Alta       | Outras formas de compartilhamento | Web-Site que permite o compartilhamento de notas |
-|                    |            |                                   |                                                  |
-|                    |            |                                   |                                                  |
+
 >*Tabela 9: Tabela das principais necessidades da parte do usuário*
 
->|Necessidade | Prioridade | Preocupações | Proposta de Solução |
-|---|---|---|---|
-| Conhecimento acerca do Jardim Botânico | Alta | Ninguém se interessar por esse assunto | Fazer um mapa e uma interface interativa e de fácil acesso para chamar atenção de todos. |
-| Conscientização e educação à respeito do meio ambiente | Alta | Falta de comprometimento e interesse com o meio ambiente | Mostrar os conteúdos educativos de uma forma atrativa. |
-| Agendamento de visitas e eventos | Alta | Não conseguir atender as pessoas que marcam visitas ou eventos no Jardim Botânico, ou o agendamento falhar. |Criar uma forma fácil e segura de agendamento, tanto para os visitantes quanto para o administrador dos agendamentos. |
+>|ID|Necessidade | Prioridade | Preocupações | Proposta de Solução |Solução Atual|
+|---|---|---|---|---||
+|P1N1| Gerenciar de forma eficaz os agendamentos do Jardim Botânico. | Alta | Perda de produtividade nas atividades executadas pelo Jardim Botânico de Brasília | Sistema de agendamento eletrônico com interfaces para o gerente e o usuário solicitante.|Ligações telefônicas e agendamento por papel ou planilha eletrônica.|
+|P1N2| Criar visibilidade dos atrativos do Jardim Botânico de Brasília com elementos de educação ambiental. | Média | Falta de conhecimento dos atrativos do Jardim Botânico de Brasília, o que ocasiona eventuais problemas para a equipe | Site informativo do Jardim Botânico de Brasília | Um sistema com mapas interativos e informações sobre as características do Jardim Botânico |
 
 
 >### 3.7 Alternativas e Concorrência
 
 
->>### 3.7.1 Jardim Botânico de Brasília
-A aplicação web do Jardim Botânico de Brasília, tem funções como mostrar as informações do lugar, informar os visitantes acerca do meio ambiente e conscintiza lós sobre isso. O diferencial da nossa aplicação é a interface e uma mapa bem interativo, mostrando para os visitantes as trilhas, vegetação e tudo mais, além da possibilidade do agendamento de visitas e eventos no local.
+>>### 3.7.1 Site atual do Jardim Botânico de Brasília
+A aplicação web do Jardim Botânico de Brasília apresenta caráter informativo, institucional e educativo. Entretanto, carente de efetividade no agendamento de eventos e visitas.  O principal diferencial da [NOME DA APLICAÇÃO] será um mapa interativo e um maior suporte para agendamentos de visitas e eventos.
 
 
 ## 4. Visão Geral do Produto
@@ -237,7 +224,8 @@ A aplicação web do Jardim Botânico de Brasília, tem funções como mostrar a
 
 >### 4.1 Perspectiva do Produto
 
->O produto é uma aplicação web auto contida, ou seja, não faz parte de uma aplicação maior. O ambiente necessário para utilização do produto é um computador desktop e/ou um notebook com acesso a internet e um navegador web como Chrome 51, Firefox 47 ou Edge XX ou suas versões mais atuais.
+>A aplicação visa auxiliar a gerência do parque, otimizando a organização de eventos e melhorando a interação do usuário com o parque pelo mapa interativo e pela parte dedicada à visibilidade dos espaços do JBB.
+O produto é uma aplicação web auto contida, ou seja, não faz parte de uma aplicação maior. O ambiente necessário para utilização do produto é um computador desktop e/ou um notebook com acesso a internet e um navegador web.
 
 
 >### 4.2 Resumo das Capacidades
@@ -246,30 +234,33 @@ A aplicação web do Jardim Botânico de Brasília, tem funções como mostrar a
 
 >| Benefício para o Cliente | Recursos de Suporte |
 |---|---|
-| Delimitar o espaço de visitação | Mapa interativo indicando os caminhos das trilhas |
+| Apresentar as áreas de visitação | Mapa interativo indicando os caminhos das trilhas |
 | Divulgação das áreas de visitação | Mapa mostrará ao usuário os locais do parque |
 | Conscientização dos usuários | Área destinada para educação ambiental |
 | Possuir acesso à informações facilitado | Área destinada para informações sobre o parque |
 | Facilitar agendamento e organização de visitas e eventos | Aplicação para marcar e organizar eventos e excursões |
+| Visibilidade em mídias sociais | Capacidade de compartilhar em redes sociais informações sobre o site |
+| Facilidade de interação entre o usuário e aplicação | Usuários poderão se comunicar com a aplicação |
 
 
 ## 5. Recursos do Produto
 
-* Mapas interativos: o usuário poderá visualizar e interagir, para obter mais informações, com mapas das trilhas, da vegetação, da hidrografia, do mosaico fitofisionômico e dos espaços que o Jardim Botânico dispõe.
+* **Mapas interativos**: o usuário poderá visualizar e interagir para obter mais informações, com mapas de localização das trilhas, da vegetação, da hidrografia, do mosaico fitofisionômico e dos espaços que o Jardim Botânico de Brasília dispõe.
 
-* Agendar visitas ou eventos: o usuário da aplicação poderá agendar visitas ou eventos no Jardim Botânico.
+* **Agendar visitas ou eventos**: o usuário da aplicação poderá agendar visitas ou eventos no Jardim Botânico.
+>* **Login de Visitantes**: para agendar visitas ou eventos ao parque.
 
-* Administração de visitas e eventos: funcionários do Jardim Botânico poderão acessar e administrar os pedidos de agendamento de visitas e eventos.
+* **Administração de visitas e eventos**: funcionários do Jardim Botânico poderão acessar e administrar os pedidos de agendamento de visitas e eventos.
 
-* Confirmação de agendamentos: os usuários que agendarem visitas ou eventos no Jardim Botânico irão receber um e-mail avisando se o pedido foi aceito, recusado ou se será necessário um outro contato com a administração do parque.
-
-* Login de funcionários: para acessar os dados de agendamento, os funcionários necessitarão logar na aplicação.
+* **Confirmação de agendamentos**: os usuários que agendarem visitas ou eventos no Jardim Botânico irão receber um e-mail avisando se o pedido foi aceito, recusado ou se será necessário um outro contato com a administração do parque.
+>* **Login de funcionários**: para acessar os dados de agendamento, os funcionários necessitarão logar na aplicação.
 
 
 ## 6. Restrições
 
-Por se tratar de uma aplicativo web, as restrições do produto em relação à sua portabilidade e aplicação são básicas: um aparelho com o navegador Chrome 51, Firefox 47 ou Edge XX ou suas versões mais atuais. Também é necessário o acesso a internet.
-Em relação ao design, o site deve ser de fácil acesso para que todos usuários, de várias idades, possam utilizar. Por se tratar de uma aplicação simples, não é necessária muita manutenção, e quando acontecem não devem ser demoradas. E mesmo assim devem ser feitas nos horários de menor trafego de visitantes no site.
+Por se tratar de uma aplicação web, as restrições do produto em relação à sua portabilidade e aplicação são básicas: um aparelho com o navegador Chrome 51, Firefox 47 ou Edge XX ou suas versões mais atuais. Também é necessário o acesso à internet.
+Em relação ao design, o site deve ser de fácil acesso para que todos os usuários, de variadas idades, possam utilizar. Por se tratar de uma aplicação simples, não exige manutenção frequente, mas quando necessária, deve ser feita nos horários de menor tráfego de visitantes no site e sem demora.
+
 
 
 ## 7. Intervalos de Qualidade
@@ -286,8 +277,7 @@ Em relação ao design, o site deve ser de fácil acesso para que todos usuário
 
 >### 7.3 Requisitos de Design
 
->A aplicação deve ter uma boa usabilidade para ter uma fácil interação com usuário, deve ser de fácil aprendizado e auto explicativa, ou seja, uma aplicação intuitiva.
-Além disso, a aplicação deve conter o menor número de bugs possível e, caso estes ocorra, deve ser passíveis de recuperação.
+>A aplicação precisa ter uma boa usabilidade para ter uma fácil interação com o usuário. Deve ser intuitiva, auto explicativa. Além disso, a aplicação deve conter o menor número de bugs possível e, caso estes ocorram, devem ser passíveis de recuperação.
 
 
 >### 7.4 Requisitos de Portabilidade
@@ -297,7 +287,7 @@ Além disso, a aplicação deve conter o menor número de bugs possível e, caso
 
 >### 7.5 Requisitos de Confiança
 
->A aplicação deve manter uma conexão estável para uma boa experiencia do cliente e também deve se comprometer em gerenciar e disponibilizar dados transparentes e confiáveis aos usuários, tais como as informações sobre a trilha, vegetação e tudo mais.
+>A aplicação deve manter uma conexão estável para uma boa experiência do cliente e também deve se comprometer em gerenciar e disponibilizar dados transparentes e confiáveis aos usuários, tais como as informações sobre a trilha e vegetação.
 
 
 >### 7.6 Requisitos de Privacidade
