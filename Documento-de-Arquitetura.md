@@ -148,7 +148,7 @@ A aplicação será codificada em camadas, ou seja, utilizará o modelo MVC (Mod
 >>### 5.2.3 Models
 
 >>Na Model se encontra todos os dados que foram abstraídos do mundo real e responsável por sua manipulação (inserção, edição e remoção), além de também ser encarregado das validações.
-O diagrama da Model, por ser uma representação dos dados abstraídos, é mesmo do banco de dados encontrado no tópico 5.2.1 deste documento.
+>>As ligações abaixo representam que uma classe utilizará de algum atributo outra, como o evento que nele terá o código do Id do usuário e os espaços do Jardim Botânico que irão utilizar.
 
 >>![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img922/4681/NtrYe8.png)
 
@@ -166,3 +166,5 @@ O diagrama da Model, por ser uma representação dos dados abstraídos, é mesmo
 ## 6. Refêrencias
 
 IBM Knowledge Center: Definindo a arquitetura de um projeto de software. Disponível em: <https://www.ibm.com/developerworks/community/blogs/fd26864d-cb41-49cf-b719-d89c6b072893/entry/net_definindo_a_arquitetura_de_um_projeto_de_software1?lang=en> Acessado em: 22/08/2016 às 18:00
+
+Fuentes, Vinícius B..Ruby on Rails: Colocando sua aplicação nos trilhos.1ª ed. São Paulo, Villa Mariana: Casa do codigo, 2012.
