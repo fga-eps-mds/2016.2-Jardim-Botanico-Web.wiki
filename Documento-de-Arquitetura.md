@@ -59,17 +59,16 @@ ___
 
 >### 1.2 Escopo
 
->O escopo tem o objetivo de descrever e apresentar tudo aquilo que está sendo abordado nesse documento, como apresentar as representações da arquitetura, visão do casos de uso, visão do sistema em todo (lógico) e os demais tópicos relacionados a aplicação [NOME DO PROJETO].
+>O escopo tem o objetivo de descrever e delimitar o que será abordado nesse projeto. Será utilizada uma arquitetura MVC, que possui o objetivo  de que camadas diferentes do software sejam acessadas e modificadas independente das outras. Estas camadas são a Model (possui a parte da persistência de dados), a View (apresenta dados para o usuário utilizando uma interface dinâmica) e a Controller (responsável pelo controle e comunicação entre as duas outras interfaces).
 
 
 >### 1.3 Visão Geral
 
->Este documento apresenta as diferentes visões do documento. Elas são introdução, representação da arquitetura, metas e restrições, casos de uso, visão de arquitetura (lógica) e referências.
+>Este documento apresenta as diferentes visões do documento. Uma breve introdução ao problema, explicação sobre de arquitetura que será usado no projeto, os seus casos de uso e definições da  estrutura do projeto (desde a parte do banco de dados até a a parte visual).
 
 ## 2. Representação Arquitetural
 
-A aplicação será codificada em camadas, ou seja, utilizará o modelo MVC (Model-View-Controller). Desta forma, alterações feitas no layout não afetam a manipulação de dados, e estes poderão ser reorganizados sem alterar naquele.
-
+>A aplicação será codificada em camadas, ou seja, utilizará o modelo MVC (Model-View-Controller). Desta forma, alterações feitas na interface não afetam a manipulação de dados, e estes poderão ser reorganizados sem alterar a interface.
 
 >![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img923/1828/MWvDax.png)
 
@@ -98,12 +97,15 @@ A aplicação será codificada em camadas, ou seja, utilizará o modelo MVC (Mod
 
 >![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img923/7123/0snx5F.png)
 
->* Usuário cadastrado: Representa um usuário visitante que possui um cadastro no site onde ele passa a ter acesso ao agendamento de visitas, enviar fotos e ver e editar seu perfil, alem de poder visitar as demais áreas do site como: mapa interativo, espaços JBB e informações e estudos à respeito da hidrografia e educação ambiental.
->* Usuário: Representa um usuário visitante que não realizou nenhum tipo de cadastro com o site e tem acesso à página de cadastro, mapa interativo, espaços JBB e informações e estudos à respeito da hidrografia e educação ambiental.
->* Usuário Funcionário: Representa um usuário que tem acesso usuários que agendaram visitas, cancelar as visitas ou confirmar com o visitante.
+>* Representa um usuário visitante que não realizou nenhum tipo de cadastro com o site e tem acesso à página de cadastro, mapa interativo, espaços JBB e informações e estudos à respeito da hidrografia e educação ambiental.
+>* Usuário: Representa um usuário visitante que possui um cadastro na aplicação, o que permite a ele ter acesso ao agendamento de visitas e eventos, alem de poder visitar as demais áreas do site que o Usuário pode.
+>* Usuário Funcionário: Representa um usuário que tem acesso aos agendamentos de visitas e eventos, podendo recusar ou confirmar pedidos de agendamento.
+
 
 
 >### 4.2 Especificação de Caso de Uso
+
+>Os casos de uso relevantes para o projeto são:
 
 >* Acessar a área de educação ambiental:  Permite ao usuário acessar a área da aplicação com informações educacionais sobre o meio ambiente
 >* Ver o mapa das trilhas: Permite ao usuário ver e interagir com os mapas das trilhas do Jardim Botânico
