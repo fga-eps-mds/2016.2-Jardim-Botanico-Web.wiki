@@ -1,5 +1,5 @@
 ##Plano de Gerenciamento de Requisitos
-##Versão <1.4>
+##Versão <1.5>
 
 ###Histórico de Revisões
 | Data  | Versão | Descrição                       | Responsável    |
@@ -9,6 +9,7 @@
 | 30/08 | 1.2    | Definição dos requisitos da segunda release | João Paulo |
 | 31/08 | 1.3    | Definição e adição da árvore de rastreabilidade | João Paulo |
 | 31/08 | 1.4    | Gerenciamento de requisitos, mudanças e marcos | João Paulo |
+| 31/08 | 1.5    | Definição dos atributos de requisitos | João Paulo |
 
 
 Índice Analítico
@@ -42,7 +43,7 @@
 Esse documento tem por finalidade descrever o gerenciamento dos requisitos do projeto Jardim Botânico Web, estabelecendo os documentos, atributos, rastreabilidade dos requisitos e as respectivas responsabilidades, para o gerenciamento apropriado, afim de prever e agir previamente para reduzir impactos nas mudanças dos requisitos levantados.
 
 ####1.2 Visão Geral
-[Esta subseção descreve o que o restante do Plano de Gerenciamento de Requisitos contém e explica como o documento está organizado.]
+Estará organizado, este documento, de forma ao leitor obter informações sobre a organização da equipe de desenvolvimento, gerência e do cliente, bem como suas responsabilidades, bem como, as ferramentas utilizadas para elicitação e gerência de mudanças dos requisitos e a definição dos próprios requisitos dentro da abordagem de desenvolvimento de software. Define também a rastreabilidade, os atributos de requisitos e os marcos do ponto de vista da gerência de requisitos.
 
 ###2. Gerenciamento de Requisitos
 ####2.1 Organização e Responsabilidades
@@ -57,13 +58,16 @@ No que tange ao gerenciamento de documentos e aspectos relacionados aos requisit
 ####2.2 Ferramentas
 #####2.2.1 Ferramentas de elicitação
 Para a elicitação dos requisitos optou-se pelas seguintes ferramentas:
+
 * Entrevista: Técnica simples e direta que utiliza questões sem contexto para atingir entendimento do objetivo do projeto. Como resultado, obtém-se um início para o repositório de requisitos que será utilizado durante todo o projeto.
+
 * Brainstorm: Essa prática envolve geração de ideias e a redução das mesmas, que gera soluções criativas resultantes da combinação de múltiplas ideias que aparentemente não têm relação entre elas. Participam os principais envolvidos para que se obtenham pontos de vista de várias pessoas podendo desenvolver assim um acordo entre todos os que participam em prol do desenvolvimento de uma solução aceitável por todos.
 
 #####2.2.2 Ferramentas para gerenciamento
 Para o efetivo gerenciamento dos requisitos durante o desenvolvimento da primeira fase do projeto serão utilizadas as seguintes ferramentas:
 
 * Google drive para a documentação inicial dos requisitos elicitados.
+
 * Wiki do Github para a documentação, baseada em versionamento, para visibilidade dos envolvidos e para repositório dos requisitos elicitados ou modificados. 
 
 ###3. O Programa de Gerenciamento de Requisitos
@@ -114,11 +118,41 @@ Para o efetivo gerenciamento dos requisitos durante o desenvolvimento da primeir
 ![Árvore de Rastreabilidade](http://i.imgur.com/dJQSqr2.png)
 
 ####3.3 Atributos
-#####3.3.1 Atributos de <item de rastreabilidade>
-[Para cada item de rastreabilidade identificado, liste os atributos que você usará e explique brevemente o que significam. Por exemplo, poderão ser especificados os seguintes atributos para um item de rastreabilidade do “recurso”.]
-Status
-[Definido pela equipe de gerenciamento do projeto após a negociação e a revisão. Controla o andamento durante a definição da baseline do projeto.]
+#####3.3.1 Atributos de Requisitos Funcionais (Casos de Uso)
+Os atributos dos requisitos são as propriedades inerentes a estes. Capturam informações importantes que são utilizadas para uma melhor gerência de requisitos e de projeto.
+Os atributos definidos para o projeto Jardim Botânico Web são:
 
+| Atributo | Descrição |
+|----------|-----------|
+| Status | Indica o grau de completude do requisito. |
+| Prioridade | Declara a importância relativa do requisito para os envolvidos. |
+| Complexidade | Indica o nível de esforço necessário para a implementação do requisito. |
+
+Para os atributos descritos acima foram definidos os valores que cada um pode assumir:
+
+**Status**
+
+| Nível | Descrição |
+|-------|-----------|
+| Completo | Indica que o requisito foi realizado e implementado no sistema |
+| Em progresso | Indica que o requisito está em processo de implementação no sistema |
+| Não iniciado | Indica que o requisito foi identificado e espera o início de sua implementação|
+
+**Prioridade**
+
+| Nível | Descrição |
+|-------|-----------|
+| Alta | Indica que o requisito é de suma importância, agregando grande valor aos usuários |
+| Média | Indica que o requisito possui relativa importância, podendo ser implementado quando for de interesse do cliente |
+| Baixa | Indica que o requisito  possui pequena importância, representando uma funcionalidade opcional do sistema |
+
+**Complexidade**
+
+| Nível | Descrição |
+|-------|-----------|
+| Alta | Indica que o requisito possui alto nível de dificuldade, exigindo um grande nível de esforço para sua implementação |
+| Média | Indica que o requisito possui um relativo nível de dificuldade, exigindo um nível moderado de esforço para sua implementação |
+| Baixa | Indica que o requisito possui um baixo nível de dificuldade, exigindo um baixo nível de esforço para sua implementação |
 
 ####3.4 Gerenciamento de Mudanças de Requisitos e fluxos de trabalho
 
