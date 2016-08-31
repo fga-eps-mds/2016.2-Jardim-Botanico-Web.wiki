@@ -1,5 +1,5 @@
 ##Plano de Gerenciamento de Requisitos
-##Versão <1.5>
+###Versão <1.6>
 
 ###Histórico de Revisões
 | Data  | Versão | Descrição                       | Responsável    |
@@ -10,43 +10,44 @@
 | 31/08 | 1.3    | Definição e adição da árvore de rastreabilidade | João Paulo |
 | 31/08 | 1.4    | Gerenciamento de requisitos, mudanças e marcos | João Paulo |
 | 31/08 | 1.5    | Definição dos atributos de requisitos | João Paulo |
+| 31/08 | 1.6    | Configuração do sumário | João Paulo |
 
 
-Índice Analítico
-	
-	1.	Introdução	
-	1.1	Finalidade
-	1.2	Escopo
-	1.3	Definições, 	Acrônimos e Abreviações
-	1.4	Referências
-	1.5	Visão 	Geral
-	2.	Gerenciamento de Requisitos
-	2.1	Organização, 	Responsabilidades e Interfaces
-	2.2	Ferramentas, 	Ambiente e Infra-estrutura
-	3.	O Programa de Gerenciamento de Requisitos
-	3.1	Identificação 	de Requisitos
-	3.2	Rastreabilidade
-	3.2.1	Critérios de <item de rastreabilidade>
-	3.3	Atributos 5
-	3.3.1	Atributos de <item de rastreabilidade>
-	3.4	Relatórios e Medidas
-	3.5	Gerenciamento de Mudanças de Requisitos
-	3.5.1	Processamento e Aprovação de Solicitações de Mudança
-	3.5.2	Comitê de Controle de Mudança (CCB)
-	3.5.3	Baselines do Projeto
-	3.6	Fluxos de Trabalho e Atividades
-	4.	Marcos
-	5.	Treinamento 	e Recursos
+##Sumário
+#### [1. Introdução](#1-introdução-1)
+>##### [1.1 Finalidade](#finalidade)
+>##### [1.2 Visão Geral](#visaogeral)
+
+#### [2. Gerenciamento de Requisitos](#2-gerenciamento-de-requisitos-1)
+>##### [2.1 Organização e Responsabilidades](#organizacao)
+>##### [2.2 Ferramentas](#ferramentas)
+>###### [2.2.1 Ferramentas de elicitação](#elicitacao)
+>###### [2.2.2 Ferramentas para gerenciamento](#gerenciamento)
+
+#### [3. O Programa de Gerenciamento de Requisitos](#3-o-programa-de-gerenciamento-de-requisitos-1)
+>##### [3.1 Identificação de Requisitos](#identificacao)
+>###### [3.1.1 Descrição do Problema](#problema)
+>###### [3.1.2 Identificação das Necessidades](#necessidades)
+>###### [3.1.3 Definição das características](#caracteristicas)
+>###### [3.1.4 Definição dos casos de uso](#casosdeuso)
+>##### [3.2 Rastreabilidade](#rastreabilidade)
+>##### [3.3 Atributos](#atributos)
+>###### [3.3.1 Atributos de Requisitos Funcionais (Casos de Uso)](#atributosrf)
+>##### [3.4 Gerenciamento de Mudanças de Requisitos e fluxos de trabalho](#gerenciamentodemudancas)
+
+#### [4. Marcos](#4-marcos-1)
+
 
 ###1. Introdução
-####1.1 Finalidade
+
+####1.1 Finalidade<a name="finalidade"></a>
 Esse documento tem por finalidade descrever o gerenciamento dos requisitos do projeto Jardim Botânico Web, estabelecendo os documentos, atributos, rastreabilidade dos requisitos e as respectivas responsabilidades, para o gerenciamento apropriado, afim de prever e agir previamente para reduzir impactos nas mudanças dos requisitos levantados.
 
-####1.2 Visão Geral
+####1.2 Visão Geral<a name="visaogeral"></a>
 Estará organizado, este documento, de forma ao leitor obter informações sobre a organização da equipe de desenvolvimento, gerência e do cliente, bem como suas responsabilidades, bem como, as ferramentas utilizadas para elicitação e gerência de mudanças dos requisitos e a definição dos próprios requisitos dentro da abordagem de desenvolvimento de software. Define também a rastreabilidade, os atributos de requisitos e os marcos do ponto de vista da gerência de requisitos.
 
 ###2. Gerenciamento de Requisitos
-####2.1 Organização e Responsabilidades
+####2.1 Organização e Responsabilidades<a name="organizacao"></a>
 No que tange ao gerenciamento de documentos e aspectos relacionados aos requisitos temos três equipes e suas responsabilidades são descritas a seguir:
 
 * Equipe de gerência do projeto(GPP): Responsável por elicitar e manter os requisitos e atualizá-los se houverem mudanças no plano de gerenciamento de requisitos refletindo assim todos os documentos do projeto.
@@ -55,15 +56,15 @@ No que tange ao gerenciamento de documentos e aspectos relacionados aos requisit
 
 * Cliente(Jardim botânico de Brasília): Responsável por participar das reuniões de elicitação e validação fornecendo insumos para desenvolvimento do software.
 
-####2.2 Ferramentas
-#####2.2.1 Ferramentas de elicitação
+####2.2 Ferramentas<a name="ferramentas"></a>
+#####2.2.1 Ferramentas de elicitação<a name="elicitacao"></a>
 Para a elicitação dos requisitos optou-se pelas seguintes ferramentas:
 
 * Entrevista: Técnica simples e direta que utiliza questões sem contexto para atingir entendimento do objetivo do projeto. Como resultado, obtém-se um início para o repositório de requisitos que será utilizado durante todo o projeto.
 
 * Brainstorm: Essa prática envolve geração de ideias e a redução das mesmas, que gera soluções criativas resultantes da combinação de múltiplas ideias que aparentemente não têm relação entre elas. Participam os principais envolvidos para que se obtenham pontos de vista de várias pessoas podendo desenvolver assim um acordo entre todos os que participam em prol do desenvolvimento de uma solução aceitável por todos.
 
-#####2.2.2 Ferramentas para gerenciamento
+#####2.2.2 Ferramentas para gerenciamento<a name="gerenciamento"></a>
 Para o efetivo gerenciamento dos requisitos durante o desenvolvimento da primeira fase do projeto serão utilizadas as seguintes ferramentas:
 
 * Google drive para a documentação inicial dos requisitos elicitados.
@@ -71,21 +72,21 @@ Para o efetivo gerenciamento dos requisitos durante o desenvolvimento da primeir
 * Wiki do Github para a documentação, baseada em versionamento, para visibilidade dos envolvidos e para repositório dos requisitos elicitados ou modificados. 
 
 ###3. O Programa de Gerenciamento de Requisitos
-####3.1 Identificação de Requisitos	 	 	
-#####3.1.1 Descrição do Problema
+####3.1 Identificação de Requisitos<a name="identificacao"></a>	 	 	
+#####3.1.1 Descrição do Problema<a name="problema"></a>
 
 | ID | O problema de | afeta | cujo impacto é | Uma boa solução seria |
 |----|---------------|-------|----------------|-----------------------|
 | P1 | Falta de gerenciamento efetivo do JBB | o público em geral | Uma experiência pobre ao conhecer/visitar o Jardim Botânico |  Uma ferramenta de gerência que permita gerenciar os eventos e permitir visibilidade do Jardim Botânico de Brasília |
 
-#####3.1.2 Identificação das Necessidades
+#####3.1.2 Identificação das Necessidades<a name="necessidades"></a>
 
 | ID | Necessidade | Prioridade | Preocupações | Solução Atual | Soluções Propostas |
 |----|-------------|------------|--------------|---------------|--------------------|
 | P1N1 | Gerenciar eficientemente e eficazmente os agendamentos do Jardim Botânico. | Alta | Perda de produtividade nas atividades executadas pelo Jardim Botânico. | Ligações telefônicas e agendamento por papel ou planilha eletrônica. | Sistema de agendamento eletrônico com interfaces para o gerente e o usuário solicitante. |
 | P1N2 | Criar visibilidade dos atrativos do JBB com elementos de educação ambiental. | Média | Falta de conhecimento dos atrativos do JBB  que ocasiona eventuais problemas para a equipe. | Site informativo. | Um sistema com mapas interativos e informações sobre as características do JBB. |
 
-#####3.1.3 Definição das características
+#####3.1.3 Definição das características<a name="caracateristicas"></a>
 
 | ID | Características |
 |----|-----------------|
@@ -94,7 +95,7 @@ Para o efetivo gerenciamento dos requisitos durante o desenvolvimento da primeir
 | N2C3 | Divulgar atrativos naturais por meio de mapas |
 | N2C4 | Divulgar atrativos dos espaços do JBB |
 
-#####3.1.4 Definição dos casos de uso
+#####3.1.4 Definição dos casos de uso<a name="casosdeuso"></a>
 
 | ID | Casos de uso |
 |----|-----------------|
@@ -114,11 +115,11 @@ Para o efetivo gerenciamento dos requisitos durante o desenvolvimento da primeir
 | C3UC14| Interagir com mapa da vegetação |	
 | C4UC15| Interagir com mapa de espaços JBB |	
 	
-####3.2 Rastreabilidade
+####3.2 Rastreabilidade<a name="rastreabilidade"></a>
 ![Árvore de Rastreabilidade](http://i.imgur.com/dJQSqr2.png)
 
-####3.3 Atributos
-#####3.3.1 Atributos de Requisitos Funcionais (Casos de Uso)
+####3.3 Atributos<a name="atributos"></a>
+#####3.3.1 Atributos de Requisitos Funcionais (Casos de Uso)<a name="atributosrf"></a>
 Os atributos dos requisitos são as propriedades inerentes a estes. Capturam informações importantes que são utilizadas para uma melhor gerência de requisitos e de projeto.
 Os atributos definidos para o projeto Jardim Botânico Web são:
 
@@ -154,7 +155,7 @@ Para os atributos descritos acima foram definidos os valores que cada um pode as
 | Média | Indica que o requisito possui um relativo nível de dificuldade, exigindo um nível moderado de esforço para sua implementação |
 | Baixa | Indica que o requisito possui um baixo nível de dificuldade, exigindo um baixo nível de esforço para sua implementação |
 
-####3.4 Gerenciamento de Mudanças de Requisitos e fluxos de trabalho
+####3.4 Gerenciamento de Mudanças de Requisitos e fluxos de trabalho<a name="gerenciamentodemudancas"></a>
 
 Os requisitos elicitados serão documentados, em primeira instância, pela equipe de gerência de projeto logo após aplicação das técnicas de elicitação com o cliente. Após a documentação os requisitos serão comunicados à equipe de desenvolvimento que descreverá os níveis de requisitos até chegar no nível de desenvolvimento. Após a descrição das funcionalidades a equipe de gerência, juntamente ao cliente, validará as informações desenvolvidas e após isso os requisitos estarão prontos para serem desenvolvidos.
 
