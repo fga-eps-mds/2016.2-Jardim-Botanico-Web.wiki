@@ -25,9 +25,9 @@ ___
 ####   [9 C2UC9 - Recusar agendamento de evento](#9-c2uc9---recusar-agendamento-de-evento-1)
 ####   [10 C2UC10 - Cancelar agendamento de evento](#10-c2uc10---cancelar-agendamento-de-evento-1)
 
-####   [11 C1C2UC11 - Visualizar agendamentos](#11-c2uc11---visualizar-agendamentos-1)
+####   [11 C1C2UC11 - Visualizar agendamentos](#11-c1c2uc11---visualizar-agendamentos-1)
 
-####   [12 C3UC12 - Manter Usuário](#12-c3uc2---manter-usuário-1)
+####   [12 C3UC12 - Manter Usuário](#12-c3uc12---manter-usuário-1)
 ___
 
 ## 1. C1UC1 - Solicitar Visita
