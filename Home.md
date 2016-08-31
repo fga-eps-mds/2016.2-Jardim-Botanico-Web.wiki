@@ -20,5 +20,3 @@ Diego Barbosa da Mota França|14/0136355
 Isaque Alves de Lima|14/0144544
 João Henrique Egewarth|14/0145575
 Mariana de Souza Mendes|14/0154027
-
-- [Folha de Estilo](https://github.com/fga-gpp-mds/2016.2-Time06/wiki/Folha-de-Estilo)
