@@ -1,5 +1,5 @@
 ##Plano de Gerenciamento de Requisitos
-##Versão <1.2>
+##Versão <1.3>
 
 ###Histórico de Revisões
 | Data  | Versão | Descrição                       | Responsável    |
@@ -7,6 +7,7 @@
 | 27/08 | 1.0    | Criação da estrutura            | Adaílson |
 | 27/08 | 1.1    | Definição da rastreabilidade    | João Paulo |
 | 30/08 | 1.2    | Definição dos requisitos da segunda release | João Paulo |
+| 31/08 | 1.3    | Definição e adição da árvore de rastreabilidade | João Paulo |
 
 Índice Analítico
 	
