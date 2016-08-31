@@ -23,7 +23,7 @@
 
 [Plano de Gerenciamento de Recursos Humanos](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos)
 
-[Plano de Gerenciamento de Requisitos]()
+[Plano de Gerenciamento de Requisitos](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki/Plano-de-Gerenciamento-de-Requisitos)
 
 [Plano de Gerenciamento de Riscos](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki/Plano-de-Gerenciamento-de-Riscos)
 
