@@ -150,7 +150,7 @@ ___
 |**Pós-condições**|Cadastra o usuário com sucesso no banco de dados. O sistema exibirá a seguinte mensagem: “Cadastro efetuado com sucesso.”|
 
 
-## 12. C3UC12 - Manter Usuario
+## 12. C3UC12 - Manter Usuário
 
 |**Caso de Teste**|TC15 - Cadastrar o Usuário com informações invalidas.|
 |---|---||
