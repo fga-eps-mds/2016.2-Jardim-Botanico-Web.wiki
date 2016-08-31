@@ -1,7 +1,7 @@
 ### Gestão de Projeto
 [Termo de abertura de projeto](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki/Termo-de-abertura-de-projeto)
 
-[Registro das partes interessadas](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki)
+[Registro das partes interessadas](https://docs.google.com/spreadsheets/d/1PE1y7jFEKaU2Afxl0wP1WnwlFv18wOMNANJa18rT7cQ/edit?usp=sharing)
 
 [Cronograma](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki/Cronograma)
 
@@ -12,6 +12,10 @@
 [Plano de Gerenciamento de Aquisições](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%B5es)
 
 [Plano de Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o)
+
+[Plano de Gerenciamento de Escopo](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki/Plano-de-Gerenciamento-de-Escopo)
+
+[Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki/Plano-de-Gerenciamento-de-Qualidade)
 
 [Plano de Gerenciamento de Recursos Humanos](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos)
 
