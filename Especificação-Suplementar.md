@@ -1,0 +1,1 @@
+Espaço dedicado à Especificação Suplementar
