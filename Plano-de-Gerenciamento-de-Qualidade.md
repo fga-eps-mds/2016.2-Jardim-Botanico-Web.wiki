@@ -15,6 +15,7 @@ A qualidade do projeto é um ponto de extrema importância para seu sucesso. o m
 
 ###Metas
 Na definição das metas de medição, utilizou-se a ferramenta GQM.
+
 | Objeto: O que será analisado?                               | Analise                | Código                                                                                |   |
 |-------------------------------------------------------------|------------------------|---------------------------------------------------------------------------------------|---|
 | Propósito: por que o objeto vai ser analisado?              | Finalidade de          | Avaliação e controle da qualidade do código                                           |   |
