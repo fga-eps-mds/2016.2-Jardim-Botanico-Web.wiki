@@ -36,6 +36,13 @@ Q3. Os métodos possuem muitos parãmetros ?
 Q4. Os métodos apresentam muitos ciclos de repetição quando executados ?
 
 ####3.4 Especificar Metas
+Nesta fase as perguntas são respondidas e as metas são definidas a partir das respostas.
+R1. 
+R2.
+R3.
+R4.
+
+
 ####3.5 Preparação para coleta de dados
 ####3.6 Recolha, validação e análise de dados para tomada de decisões
 ####3.7 Analisar os dados para realização da meta e aprendizag
