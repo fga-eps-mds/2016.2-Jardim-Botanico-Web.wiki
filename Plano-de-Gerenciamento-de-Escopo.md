@@ -26,8 +26,9 @@ Alguns dos mais importantes fatores para o sucesso do projeto consistem na boa e
 É esperado que toda a equipe, composta por dez alunos das disciplinas de Gestão de Portfólios e Projetos de Software e Metodologias de Desenvolvimento de Software, esteja engajada no desenvolvimento do projeto até a sua conclusão ao fim do semestre.
 Também é desejado que o entendimento entre todas as partes interessadas se dê da melhor forma possível, a fim de entregar o produto da melhor forma.
 # 7.	Restrições
-Prazo - o produto deve ser entregue à cliente ao fim do semestre no dia 22/11
-Documentação - Todas as atividades e etapas do projeto deverão ser documentadas, revisadas e atualizadas conforme necessário
+* Prazo - o produto deve ser entregue à cliente ao fim do semestre no dia 22/11.
+* Documentação - Todas as atividades e etapas do projeto deverão ser documentadas, revisadas e atualizadas conforme necessário.
+
 # 8.	Descrição dos processos de gerenciamento de escopo
 Conforme descrito no PMBOK, o gerenciamento de escopo é um processo que faz o rastreamento do escopo do projeto durante a sua execução. É feito o monitoramento de mudanças que ocorrem a fim de mitigar o seu impacto no projeto como um todo. É desejável que o que foi previsto no escopo e o que está descrito no cronograma estejam devidamente alinhados e que reflitam o andamento real do projeto.
 
