@@ -1,5 +1,5 @@
 ##Termo de Abertura de Projeto
-##Versão <1.0>
+##Versão <1.2>
 
 ###Histórico de Versões 
 
@@ -7,7 +7,7 @@
 |-------|--------|---------------------------------|----------------|
 | 22/08 | 1.0    | inclusão dos tópicos principais | Nicácio Arruda |
 | 25/08 | 1.1    | Complementação de tópicos       | Nicácio Arruda |
-| 25/08 | 1.1    | Atualização das datas, entregáveis e tabela do tópico 7       | João Paulo |
+| 25/08 | 1.2    | Atualização das datas, entregáveis e tabela do tópico 7       | João Paulo |
 
 ##Sumário
 
