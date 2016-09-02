@@ -1,7 +1,7 @@
 ### Gestão de Projeto
 [Termo de abertura de projeto](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki/Termo-de-abertura-de-projeto)
 
-[Registro das partes interessadas](https://docs.google.com/spreadsheets/d/1PE1y7jFEKaU2Afxl0wP1WnwlFv18wOMNANJa18rT7cQ/edit?usp=sharing)
+[Registro das partes interessadas](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki/Registro-das-partes-interessadas)
 
 [Cronograma](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki/Cronograma)
 
@@ -47,4 +47,3 @@
 [Relatório de execução de testes](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki)
 
 [Folha de estilo](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki/Folha-de-Estilo)
-
