@@ -64,7 +64,7 @@ R5. Verificar duplicação de código
 
 
 
-###5 Recolha, validação e análise de dados para tomada de decisões
+###5 Recolha e análise de dados 
 
 ####5.1. Ferramentas de coleta
 O projeto será desenvolvido utilizando a linguagem Ruby on Rails, deste modo, faz-se necessário a busca e utilização de ferramentas adequadas para esta tecnologia. Nesse contexto, a equipe de Gerenciamento definiu que serão utilizadas as seguintes ferramentas:
@@ -82,15 +82,22 @@ SimpleCov = Realiza análise da cobertura de testes
 
 Flay = Realiza a análise da duplicação de código 
 
-####5.2 Analisar os dados para realização da meta e aprendizagem
+####5.2 Analise dos dados e refatoração 
 
-####5.3 Objeto da medição
+#####5.2.1 Procedimento de Refatoração
+A partir da análise do relatório fornecido pela ferramenta metric_fu, a equipe de Gestão do Projeto tomará decisão a respeito da necessidade de refatoração do código fonte. Neste contexto a equipe de desenvolvimento terá  um acompanhamento mais intenso pela equipe de Gestão, certificando que a qualidade do código esteja como o esperado.
+
+#####5.2.2 Periodicidade
+As medições serão coletadas ao fim das interações do projeto. O planejamento do projeto prevê 5 iterações, ou seja espera-se que hajam ao menos cinco aferições de qualidade. 
+
+
+6. Tomada de decisões para realização da meta e aprendizagem
+
+
+
+###7. Objeto da medição
 O objeto da medição é o código fonte do projeto Jardim Botânico Web, disponível pelo link
 
 https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web 
 
-####5.4 Periodicidade
-As medições serão coletadas ao fim das interações do projeto. O planejamento do projeto prevê 5 iterações, ou seja espera-se que hajam ao menos cinco aferições de qualidade. 
 
-####5.5 Procedimento de Refatoração
-A partir da análise do relatório fornecido pela ferramenta metric_fu, a equipe de Gestão do Projeto tomará decisão a respeito da necessidade de refatoração do código fonte. Neste contexto a equipe de desenvolvimento terá  um acompanhamento mais intenso pela equipe de Gestão, certificando que a qualidade do código esteja como o esperado.
