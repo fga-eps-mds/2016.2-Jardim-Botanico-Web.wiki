@@ -1,0 +1,46 @@
+### Histórico de Versões
+| Data  | Versão | Descrição                       | Responsável    |
+|-------|--------|---------------------------------|----------------|
+| 28/08 | 1.0    | Criação do documento | Daniel Teles |
+| 30/08 | 1.1    | Adição dos tópicos 2.1 e 2.2 | Daniel Teles |
+| 31/08 | 1.2    | Adição dos tópicos 3, 4 e 5 | Daniel Teles |
+
+# 1.	Propósito
+Este documento tem como finalidade descrever como a equipe irá lidar com os custos do projeto. Identificando os procedimentos e as estratégias utilizadas, bem como os resultados obtidos. A atividade de gerenciamento de custos engloba todo o processo de planejamento.
+# 2.	Processos de gerenciamento de custos
+De acordo com o Guia PMBOK, para que seja feito um plano de custos consistente, a equipe deve fazer uma boa estimativa de custos, assim como um bom orçamento. O processo de gerenciamento de custos da equipe será fundamentado nos três pilares do gerenciamento de custos, apontados pelo PMBOK, sendo eles:
+* Estimar custos
+* Definir orçamento
+* Controlar custos
+
+## 2.1	Estimar custos
+"É o processo de desenvolvimento de uma estimativa de custos dos recursos monetários necessários para terminar as atividades do projeto. O principal benefício deste processo é a definição dos custos exigidos para concluir os trabalhos do projeto."(2013). Guia PMBOK (5 ed., Vol., pág. 200). GlobalStandart.
+## 2.2	Custos com aquisições
+### 2.2.1	Notebooks
+Os notebooks utilizados no projeto foram adquiridos individualmente por cada membro da equipe, uma vez que o uso de cada um será pessoal. A escolha dos notebooks também foi pessoal, o que causou uma certa discrepância nos valores das máquinas. O custo total com o maquinário foi de R$ XXXXX, o que gerou uma média de R$ XXXXX por máquina.
+### 2.2.2 Internet
+O cálculo do custo com internet foi feito com base na duração do projeto e do plano de internet do local onde foram realizadas a maior parte das reuniões. A velocidade média da internet do espaço locado é de 30MB/s, o preço do pacote de internet é de R$ XX. Considerando que o projeto terá uma duração de 4 meses, o custo estimado com internet será de R$ XXX.
+### 2.2.3	Energia elétrica
+Para o cálculo do custo com energia elétrica, foi utilizada uma média de R$ XX/kWh. A partir disto, prevê-se um gasto de XXkW/mês, o que resultaria num total de XXX por mês, como a duração do projeto é de 4 meses, o gasto estimado com energia elétrica será de R$ XXX.
+### 2.2.4	Transporte
+### 2.2.5	Alimentação
+### 2.2.6	Locação de espaço
+## 2.3	Custos com recursos humanos
+O cálculo hora/aluno foi feito com base no Relatório de Gestão do ano de 2015 da UnB, onde é indicado o custo anual de R$ 11.029,00 para cada aluno. Levando em conta que cada crédito corresponde a 15 horas mensais, e que o curso requer 240 créditos para ser concluído, chegamos ao total de 720 horas anuais.
+1. Custo médio por aluno/hora[CaH]:
+2. ((custo anual por aluno2)))÷((Créditos da Engenharia de Software ÷ 5 anos) × 15 horas por crédito)
+* ((R$ 11.029,00) ÷ ((240 ÷ 5 ) × 15)) = R$ 15,30 /h
+
+Este valor serviu para estimarmos o custo da mão de obra, que foi feito multiplicando o número de horas tralhadas pelo custo por hora.
+# 3	Orçamento
+Definidos os riscos que tem o maior impacto, e como isso pode influenciar direta ou indiretamente na execução do projeto, foi estipulada uma reserva para possíveis imprevistos/mudanças. Essa reserva corresponde a 5% do valor estimado do projeto.
+
+A escolha de 5% do valor total do projeto se deu após uma análise dos custos e dos riscos, como mudanças tardias no RUP são caras, a reserva se dá para tentar mitigar um possível aumento no custo do projeto. Caso não ocorra nenhuma mudança e o valor final seja correspondente ao valor estimado, 5% é um valor irrisório a ser pago, levando em consideração o benefício que isso pode trazer.
+|---------------------------------|----------------|
+| Custo com aquisições ||
+| Custo com recursos humanos ||
+| Custo total ||
+
+# 4	Interpretação dos custos
+	Durante a realização do projeto são coletadas a horas de cada membro da equipe, descrevendo as atividades e a duração das mesmas. Isso permite que ao fim de cada iteração a equipe possa apurar o seu desempenho e a harmonia com o cronograma.
+# 5	Resultados
