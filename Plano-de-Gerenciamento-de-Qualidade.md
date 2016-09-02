@@ -47,7 +47,7 @@ R4.
 ####3.6 Recolha, validação e análise de dados para tomada de decisões
 ####3.7 Analisar os dados para realização da meta e aprendizag
 
-###Ferramentas de Medição
+###4. Ferramentas de Medição
 
 O projeto será desenvolvido utilizando a linguagem Ruby on Rails, deste modo, faz-se necessário a busca e utilização de ferramentas adequadas para esta tecnologia. Nesse contexto, a equipe de Gerenciamento definiu que serão utilizadas as seguintes ferramentas:
 
@@ -68,13 +68,13 @@ AMLOC = Realiza a contagem e análise do número de linhas de cada método
 
 Detalhamento dos Aspectos da Medição
 
-###Objeto da medição
+###5. Objeto da medição
 O objeto da medição é o código fonte do projeto Jardim Botânico Web, disponível pelo link
 
 https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web 
 
-###Periodicidade
+###6. Periodicidade
 As medições serão coletadas ao fim das interações do projeto. O planejamento do projeto prevê 5 iterações, ou seja espera-se que hajam ao menos cinco aferições de qualidade. 
 
-###Procedimento de Refatoração
+###7. Procedimento de Refatoração
 A partir da análise do relatório fornecido pela ferramenta metric_fu, a equipe de Gestão do Projeto tomará decisão a respeito da necessidade de refatoração do código fonte. Neste contexto a equipe de desenvolvimento terá  um acompanhamento mais intenso pela equipe de Gestão, certificando que a qualidade do código esteja como o esperado.
