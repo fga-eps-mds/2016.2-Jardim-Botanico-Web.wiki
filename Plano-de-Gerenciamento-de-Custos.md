@@ -38,6 +38,7 @@ Este valor serviu para estimarmos o custo da mão de obra, que foi feito multipl
 Definidos os riscos que tem o maior impacto, e como isso pode influenciar direta ou indiretamente na execução do projeto, foi estipulada uma reserva para possíveis imprevistos/mudanças. Essa reserva corresponde a 5% do valor estimado do projeto.
 
 A escolha de 5% do valor total do projeto se deu após uma análise dos custos e dos riscos, como mudanças tardias no RUP são caras, a reserva se dá para tentar mitigar um possível aumento no custo do projeto. Caso não ocorra nenhuma mudança e o valor final seja correspondente ao valor estimado, 5% é um valor irrisório a ser pago, levando em consideração o benefício que isso pode trazer.
+
 |||
 |---------------------------------|----------------|
 | Custo com aquisições ||
