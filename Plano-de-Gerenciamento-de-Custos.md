@@ -27,7 +27,9 @@ Para o cálculo do custo com energia elétrica, foi utilizada uma média de R$ X
 ### 2.2.6	Locação de espaço
 ## 2.3	Custos com recursos humanos
 O cálculo hora/aluno foi feito com base no Relatório de Gestão do ano de 2015 da UnB, onde é indicado o custo anual de R$ 11.029,00 para cada aluno. Levando em conta que cada crédito corresponde a 15 horas mensais, e que o curso requer 240 créditos para ser concluído, chegamos ao total de 720 horas anuais.
+
 1. Custo médio por aluno/hora[CaH]:
+
 2. ((custo anual por aluno2)))÷((Créditos da Engenharia de Software ÷ 5 anos) × 15 horas por crédito)
 * ((R$ 11.029,00) ÷ ((240 ÷ 5 ) × 15)) = R$ 15,30 /h
 
@@ -42,5 +44,5 @@ A escolha de 5% do valor total do projeto se deu após uma análise dos custos e
 | Custo total ||
 
 # 4	Interpretação dos custos
-	Durante a realização do projeto são coletadas a horas de cada membro da equipe, descrevendo as atividades e a duração das mesmas. Isso permite que ao fim de cada iteração a equipe possa apurar o seu desempenho e a harmonia com o cronograma.
+Durante a realização do projeto são coletadas a horas de cada membro da equipe, descrevendo as atividades e a duração das mesmas. Isso permite que ao fim de cada iteração a equipe possa apurar o seu desempenho e a harmonia com o cronograma.
 # 5	Resultados
