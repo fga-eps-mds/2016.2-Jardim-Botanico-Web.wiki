@@ -10,9 +10,6 @@
 | 01/09 | 1.1    | inclusão/modificação do tópico metas| Nicácio Arruda |
 | 02/09 | 1.2    | Reorganização da estrutura do documento, complementação de tópicos| Nicácio Arruda|
 
-Sumário
-
-
 
 
 ###1. Introdução
@@ -91,7 +88,7 @@ A partir da análise do relatório fornecido pela ferramenta metric_fu, a equipe
 As medições serão coletadas ao fim das interações do projeto. O planejamento do projeto prevê 5 iterações, ou seja espera-se que hajam ao menos cinco aferições de qualidade. 
 
 
-6. Tomada de decisões para realização da meta e aprendizagem
+###6. Tomada de decisões para realização da meta e aprendizagem
 
 
 
