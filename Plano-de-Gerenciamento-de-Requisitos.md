@@ -113,7 +113,8 @@ Para o efetivo gerenciamento dos requisitos durante o desenvolvimento da primeir
 | C3UC12| Interagir com mapa de trilhas |	
 | C3UC13| Interagir com mapa de hidrografia |	
 | C3UC14| Interagir com mapa da vegetação |	
-| C4UC15| Interagir com mapa de espaços JBB |	
+| C4UC15| Interagir com mapa de espaços JBB |
+| C1C2UC16| Manter usuário |	
 	
 ####3.2 Rastreabilidade<a name="rastreabilidade"></a>
 ![Árvore de Rastreabilidade](http://i.imgur.com/dJQSqr2.png)
