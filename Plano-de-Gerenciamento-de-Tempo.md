@@ -10,7 +10,7 @@ Para a definição das atividades foi utilizado o UP como referência, portanto,
 ### 3.	Papeis e Responsabilidades
 Para cada atividade há um membro responsável para a execução da tarefa e outro membro que garante a execução da mesma. Em alguns casos, há mais de um membro responsável pela a execução da atividade.  
 ### 4.	Cronograma
-
+![](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki/Cronograma)
 ### 5.	Gráfico de Gantt
 
 ### 6.	Controle de Mudanças
