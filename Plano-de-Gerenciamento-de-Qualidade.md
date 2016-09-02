@@ -30,7 +30,10 @@ Abrange definição de métricas direcionadas a métas, coleta  de dados, análi
 | Ambiente: ambiente que se faz a análise                     | No sequinte contexto   | Projeto Jardim Botânico web                                                           |   |
 
 ####3.3 Gerar Perguntas
-
+Q1. Os métodos possuem a quantidade de linhas ideal ?
+Q2. As classes possuem muitos métodos ?
+Q3. Os métodos possuem muitos parãmetros ?
+Q4. Os métodos apresentam muitos ciclos de repetição quando executados ?
 
 ####3.4 Especificar Metas
 ####3.5 Preparação para coleta de dados
