@@ -1,13 +1,13 @@
 ##Plano de Gerenciamento de Aquisições
 
-##Versão <1.0>
+##Versão <1.1>
 
 ###Histórico de Versões
 
 | Data  | Versão | Descrição                       | Responsável    |
 |-------|--------|---------------------------------|----------------|
 | 27/08 | 1.0    | inclusão dos tópicos principais | Nicácio Arruda |
-| 01/09 | 1.0    | inclusão/modificação do tópico metas| Nicácio Arruda |
+| 01/09 | 1.1    | inclusão/modificação do tópico metas| Nicácio Arruda |
 
 
 ###Objetivos
