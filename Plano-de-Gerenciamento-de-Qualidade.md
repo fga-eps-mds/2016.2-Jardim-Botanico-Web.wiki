@@ -55,8 +55,12 @@ R4. Verificar a cobertura de testes do código
 
 R5. Verificar duplicação de código
 
-###4 Preparação para coleta de dados
+###4 Preparação da equipe de desenvolvimento para coleta de dados
+A equipe de Gestão irá preparar a equipe de desenvolvimento para que todos os envolvidos no projeto tenham total conhecimento das métricas e medições que serão aplicadas no projeto. Para atingir esse objetivo, será ministrado um treinamento, este treinamento tem como objetivo:
 
+* Esclarecer dúvidas a respeito das métricas
+* Informar aos integrandes a respeito do processo de coleta
+* Preparar tecnicamente a equipe de desenvolvimento para que atinjam as metas
 
 
 
