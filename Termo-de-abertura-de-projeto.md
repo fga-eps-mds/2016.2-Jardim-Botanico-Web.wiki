@@ -7,6 +7,7 @@
 |-------|--------|---------------------------------|----------------|
 | 22/08 | 1.0    | inclusão dos tópicos principais | Nicácio Arruda |
 | 25/08 | 1.1    | Complementação de tópicos       | Nicácio Arruda |
+| 25/08 | 1.1    | Atualização das datas, entregáveis e tabela do tópico 7       | João Paulo |
 
 ##Sumário
 
@@ -72,7 +73,7 @@ O principal objetivo do projeto é divulgar o JBB e realizar a conscientização
 
 ####5. Prazo 
 #####5.1 Linha do tempo
-O projeto inciou-se no dia 11/09/2016 e está divido em dois pontos de controle:
+O projeto inciou-se no dia 11/08/2016 e está divido em dois pontos de controle:
 
 * Release 1: O primeiro ponto de controle esta previsto para os dias 24/09/2016 e 25/09/2016. 
 * Release 2: O segundo ponto de controle esta previsto para os dias 29/11/2016 e 01/12/2016
@@ -80,12 +81,24 @@ O projeto inciou-se no dia 11/09/2016 e está divido em dois pontos de controle:
 
 #####5.2 Entregáveis do produto
 * Release 1: Projeto parcialmente implementado, arquitetura definida, cobertura de testes satisfatória, documentação parcialmente elaborada e implementação das seguintes funcionalidades:
-* 1
-* 2
+* **C1UC1**	Solicitar visita
+* **C1UC2**	Cancelar solicitação visita
+* **C1UC3**	Confirmar agendamento de visita
+* **C1UC4**	Recusar agendamento de visita
+* **C1UC5**	Cancelar agendamento de visita
+* **C2UC6**	Solicitar evento
+* **C2UC7**	Cancelar solicitação de evento
+* **C2UC8**	Confirmar agendamento de evento
+* **C2UC9**	Recusar agendamento de evento
+* **C2UC10**	Cancelar agendamento de evento
+* **C1C2UC11**	Visualizar agendamentos
+
 
 * Release 2: Projeto completamente finalizado, cobertura de testes acima de 90% do código, documentação completamente elaborada e implementação das seguintes funcionalidades:
-* 1
-* 2
+* **C3UC12**	Interagir com mapa de trilhas
+* **C3UC13**	Interagir com mapa de hidrografia
+* **C3UC14**	Interagir com mapa da vegetação
+* **C4UC15**	Interagir com mapa de espaços JBB
 
 ####6. Estimativa de custo
 
@@ -99,8 +112,8 @@ O projeto inciou-se no dia 11/09/2016 e está divido em dois pontos de controle:
 #####7.1 Papéis e responsabilidades
 | Nome                        | Descrição                                                                                                                                                | Responsabilidades                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |   |
 |-----------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---|
-| Equipe de programação       | Alunos da disciplina de Metodologias de Desenvolvimento de Software graduandos em Engenharia de Software da Universidade de Brasília - Faculdade do Gama | Desenvolvimento da aplicação web, além da realização de testes. Elaboração de documentos/artefatos do projeto Cumprimento das atividades planejadas Entrega do resultado/produto final                                                                                                                                                                                                                                                                                                                        |   |
-| Equipe de Gestão de Projeto | Alunos da disciplina de Metodologias de Desenvolvimento de Software graduandos em Engenharia de Software da Universidade de Brasília - Faculdade do Gama | Gerenciamento da equipe de desenvolvimento Identificação das necessidades Definição dos objetivos Estudos de viabilidade  Busca de alternativas  Identificação de restrições, premissas e riscos  Definição do escopo do projeto e atividades  Elaboração de documentos/artefatos  Cumprimento das atividades planejadas  Monitoramento e controle das atividades  Adaptação dos planos às mudanças  Entrega de produtos intermediários Verificação da qualidade do projetoEntrega do resultado/produto final |   |
+| Equipe de desenvolvimento       | Alunos da disciplina de Metodologias de Desenvolvimento de Software graduandos em Engenharia de Software da Universidade de Brasília - Faculdade do Gama | Desenvolvimento da aplicação web, além da realização de testes. Elaboração de documentos/artefatos do projeto Cumprimento das atividades planejadas Entrega do resultado/produto final                                                                                                                                                                                                                                                                                                                        |   |
+| Equipe de Gestão de Projeto | Alunos da disciplina de Gestão de portfólios e projetos graduandos em Engenharia de Software da Universidade de Brasília - Faculdade do Gama | Gerenciamento da equipe de desenvolvimento Identificação das necessidades Definição dos objetivos Estudos de viabilidade  Busca de alternativas  Identificação de restrições, premissas e riscos  Definição do escopo do projeto e atividades  Elaboração de documentos/artefatos  Cumprimento das atividades planejadas  Monitoramento e controle das atividades  Adaptação dos planos às mudanças  Entrega de produtos intermediários Verificação da qualidade do projetoEntrega do resultado/produto final |   |
 
 
 #####7.2 Stakeholders
