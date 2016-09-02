@@ -7,10 +7,21 @@
 | Data  | Versão | Descrição                       | Responsável    |
 |-------|--------|---------------------------------|----------------|
 | 27/08 | 1.0    | inclusão dos tópicos principais | Nicácio Arruda |
+| 01/09 | 1.0    | inclusão/modificação do tópico metas| Nicácio Arruda |
 
 
 ###Objetivos
 A qualidade do projeto é um ponto de extrema importância para seu sucesso. o monitoramento deste atributo deve ser realizado com extremo rigor. Por este motivo a equipe de Gerenciamento de Projeto deve elaborar um planejamento de todas as operações de medição e análise da qualidade. 
+
+###Metas
+Na definição das metas de medição, utilizou-se a ferramenta GQM.
+| Objeto: O que será analisado?                               | Analise                | Código                                                                                |   |
+|-------------------------------------------------------------|------------------------|---------------------------------------------------------------------------------------|---|
+| Propósito: por que o objeto vai ser analisado?              | Finalidade de          | Avaliação e controle da qualidade do código                                           |   |
+| Qualidade do foco: propriedade do objeto que será analisado | No que diz respeito ao | Coesão e acoplamento, utilização de boas práticas de programação e número de defeitos |   |
+| Ponto de vista: quem vai utilizar os dados coletada         | Do ponto de vista do   | Equipe de gestão do projeto                                                           |   |
+| Ambiente: ambiente que se faz a análise                     | No sequinte contexto   | Projeto Jardim Botânico web                                                           |   |
+
 
 ###Ferramentas de Medição
 
