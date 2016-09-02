@@ -1,6 +1,6 @@
 ##Plano de Gerenciamento de Qualidade
 
-##Versão <1.1>
+##Versão <1.2>
 
 ###Histórico de Versões
 
@@ -8,7 +8,7 @@
 |-------|--------|---------------------------------|----------------|
 | 27/08 | 1.0    | inclusão dos tópicos principais | Nicácio Arruda |
 | 01/09 | 1.1    | inclusão/modificação do tópico metas| Nicácio Arruda |
-
+| 02/09 | 1.2    | Reorganização da estrutura do documento, complementação de tópicos| Nicácio Arruda|
 Sumário
 
 ###1. Introdução
@@ -45,23 +45,32 @@ R4. Verificar a cobertura de testes do código
 R5. Verificar duplicação de código
 
 ####3.5 Preparação para coleta de dados
+
+
+
+
+
 ####3.6 Recolha, validação e análise de dados para tomada de decisões
 
 #####3.6.1. Ferramentas de coleta
 O projeto será desenvolvido utilizando a linguagem Ruby on Rails, deste modo, faz-se necessário a busca e utilização de ferramentas adequadas para esta tecnologia. Nesse contexto, a equipe de Gerenciamento definiu que serão utilizadas as seguintes ferramentas:
 
 ######1 - Metric_Fu
-O metric_Fu é uma ferramenta que auxilia a realização da análise estática do código. Ela é amplamente difundida na comunidade Ruby on Rails e possui os seguintes recursos:
+O metric_Fu é uma ferramenta que auxilia a realização da análise estática do código. Ela é amplamente difundida na comunidade Ruby on Rails e é repleta de recursos. Dentro os recursos existentes serão utilizados:
 
 FLOG = Avalia a complexidade do código
 
-ACC = Avaliação de acoplamento entre as classes
+Saikuro = Ferramenta de análise de complexidade ciclomática.
 
-Saikuro = Ferramenta de análise de complexidade ciclomática
+ACC = Avaliação de acoplamento entre as classes
 
 NOM = Realiza a contagem e análise do número de métodos contido em cada classe
 
 AMLOC = Realiza a contagem e análise do número de linhas de cada método
+ 
+SimpleCov = Realiza análise da cobertura de testes
+
+Flay = Realiza a análise da duplicação de código 
 
 ####3.6.2 Analisar os dados para realização da meta e aprendizagem
 
