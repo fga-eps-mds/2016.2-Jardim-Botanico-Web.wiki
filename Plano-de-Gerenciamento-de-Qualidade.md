@@ -32,26 +32,25 @@ Abrange definição de métricas direcionadas a métas, coleta  de dados, análi
 ####3.3 Gerar Perguntas
 Q1. Os métodos possuem a quantidade de linhas ideal ?
 Q2. As classes possuem muitos métodos ?
-Q3. Os métodos possuem muitos parãmetros ?
-Q4. Os métodos apresentam muitos ciclos de repetição quando executados ?
+Q3. Os métodos apresentam muitos ciclos de repetição quando executados ?
+Q4. O código entregue está testado ?
+Q5. Existe código duplicado ?
 
 ####3.4 Especificar Metas
 Nesta fase as perguntas são respondidas e as metas são definidas a partir das respostas.
-R1. 
-R2.
-R3.
-R4.
-
+R1. Verificar a média de linhas de código por método
+R2. Verificar o número de métodos por classe
+R3. Verificar a complexidade ciclomática de cada método
+R4. Verificar a cobertura de testes do código
+R5. Verificar duplicação de código
 
 ####3.5 Preparação para coleta de dados
 ####3.6 Recolha, validação e análise de dados para tomada de decisões
-####3.7 Analisar os dados para realização da meta e aprendizag
 
-###4. Ferramentas de Medição
-
+#####3.6.1. Ferramentas de Medição
 O projeto será desenvolvido utilizando a linguagem Ruby on Rails, deste modo, faz-se necessário a busca e utilização de ferramentas adequadas para esta tecnologia. Nesse contexto, a equipe de Gerenciamento definiu que serão utilizadas as seguintes ferramentas:
 
-####1 - Metric_Fu
+######1 - Metric_Fu
 O metric_Fu é uma ferramenta que auxilia a realização da análise estática do código. Ela é amplamente difundida na comunidade Ruby on Rails e possui os seguintes recursos:
 
 FLOG = Avalia a complexidade do código
@@ -62,9 +61,10 @@ Saikuro = Ferramenta de análise de complexidade ciclomática
 
 NOM = Realiza a contagem e análise do número de métodos contido em cada classe
 
-ANPM = Realiza a contagem e análise do número de parâmetros por método
-
 AMLOC = Realiza a contagem e análise do número de linhas de cada método
+
+####3.6.2 Analisar os dados para realização da meta e aprendizagem
+
 
 Detalhamento dos Aspectos da Medição
 
