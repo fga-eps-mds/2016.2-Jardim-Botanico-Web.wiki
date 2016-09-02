@@ -15,21 +15,21 @@
 #### [2. Visão Geral do Produto e Projeto](#2-visão-geral-do-produto-e-projeto-1)
 #### [3. Oportunidade de Negócio](#3-oportunidade-de-negócio-1)
 #### [4. Escopo](#4-escopo-1)
->##### [4.1. Objetivos](#4.1-objetivos-1)
->##### [4.2. Restrições do Projeto](#4.2-restrições-de-projeto-1)
+>##### [4.1. Objetivos](#41-objetivos-1)
+>##### [4.2. Restrições do Projeto](#42-restrições-de-projeto-1)
 
 #### [5. Prazo](#5-prazo-1)
->##### [5.1. Linha do Tempo](#5.1-linha-do-tempo-1)
->##### [5.2. Entregáveis do Produto](#5.2-entregáveis-do-produto-1)
+>##### [5.1. Linha do Tempo](#51-linha-do-tempo-1)
+>##### [5.2. Entregáveis do Produto](#52-entregáveis-do-produto-1)
 
 #### [6. Estimativa de Custo](#6-estimativa-de-custo-1)
->##### [6.1. Recursos Humanos](#6.1-recursos-humanos-1)
->##### [6.2. Equipamentos e Serviços](#6.2-equipamentos-e-serviços-1)
+>##### [6.1. Recursos Humanos](#61-recursos-humanos-1)
+>##### [6.2. Equipamentos e Serviços](#62-equipamentos-e-serviços-1)
 >##### [6.3. Estimativa](#6.3-estimativa-1)
 
 #### [7. Organização do Projeto](#7-organização-do-projeto-1)
->##### [7.1. Papéis e Responsabilidades](#7.1-papéis-e-responsabilidades-1)
->##### [7.2. StakeHolders](#7.2-stakeholders-1)
+>##### [7.1. Papéis e Responsabilidades](#71-papéis-e-responsabilidades-1)
+>##### [7.2. StakeHolders](#72-stakeholders-1)
 
 #### [8. Ferramentas Utilizadas](#8-ferramentas-utilizadas-1)
 
