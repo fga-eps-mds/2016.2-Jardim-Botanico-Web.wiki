@@ -31,13 +31,14 @@ O cálculo hora/aluno foi feito com base no Relatório de Gestão do ano de 2015
 1. Custo médio por aluno/hora[CaH]:
 
 2. ((custo anual por aluno2)))÷((Créditos da Engenharia de Software ÷ 5 anos) × 15 horas por crédito)
-* ((R$ 11.029,00) ÷ ((240 ÷ 5 ) × 15)) = R$ 15,30 /h
+** ((R$ 11.029,00) ÷ ((240 ÷ 5 ) × 15)) = R$ 15,30 /h
 
 Este valor serviu para estimarmos o custo da mão de obra, que foi feito multiplicando o número de horas tralhadas pelo custo por hora.
 # 3	Orçamento
 Definidos os riscos que tem o maior impacto, e como isso pode influenciar direta ou indiretamente na execução do projeto, foi estipulada uma reserva para possíveis imprevistos/mudanças. Essa reserva corresponde a 5% do valor estimado do projeto.
 
 A escolha de 5% do valor total do projeto se deu após uma análise dos custos e dos riscos, como mudanças tardias no RUP são caras, a reserva se dá para tentar mitigar um possível aumento no custo do projeto. Caso não ocorra nenhuma mudança e o valor final seja correspondente ao valor estimado, 5% é um valor irrisório a ser pago, levando em consideração o benefício que isso pode trazer.
+|||
 |---------------------------------|----------------|
 | Custo com aquisições ||
 | Custo com recursos humanos ||
