@@ -80,7 +80,8 @@ O projeto inciou-se no dia 11/08/2016 e está divido em dois pontos de controle:
 
 
 #####5.2 Entregáveis do produto
-* Release 1: Projeto parcialmente implementado, arquitetura definida, cobertura de testes satisfatória, documentação parcialmente elaborada e implementação das seguintes funcionalidades:
+Release 1: Projeto parcialmente implementado, arquitetura definida, cobertura de testes satisfatória, documentação parcialmente elaborada e implementação das seguintes funcionalidades:
+
 * **C1UC1**	Solicitar visita
 * **C1UC2**	Cancelar solicitação visita
 * **C1UC3**	Confirmar agendamento de visita
@@ -92,9 +93,10 @@ O projeto inciou-se no dia 11/08/2016 e está divido em dois pontos de controle:
 * **C2UC9**	Recusar agendamento de evento
 * **C2UC10**	Cancelar agendamento de evento
 * **C1C2UC11**	Visualizar agendamentos
+* **C1C2UC16**	Manter usuário
 
+Release 2: Projeto completamente finalizado, cobertura de testes acima de 90% do código, documentação completamente elaborada e implementação das seguintes funcionalidades:
 
-* Release 2: Projeto completamente finalizado, cobertura de testes acima de 90% do código, documentação completamente elaborada e implementação das seguintes funcionalidades:
 * **C3UC12**	Interagir com mapa de trilhas
 * **C3UC13**	Interagir com mapa de hidrografia
 * **C3UC14**	Interagir com mapa da vegetação
