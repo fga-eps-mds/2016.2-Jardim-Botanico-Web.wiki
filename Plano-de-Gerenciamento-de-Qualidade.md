@@ -32,11 +32,11 @@ Abrange definição de métricas direcionadas a métas, coleta  de dados, análi
 
 ####3.3 Gerar Perguntas
 
-Q1. Os métodos possuem a quantidade de linhas ideal ?
+Q1. Os métodos apresentam muitos ciclos de repetição quando executados ?
 
 Q2. As classes possuem muitos métodos ?
 
-Q3. Os métodos apresentam muitos ciclos de repetição quando executados ?
+Q3. Os métodos possuem a quantidade de linhas ideal ?
 
 Q4. O código entregue está testado ?
 
@@ -45,11 +45,12 @@ Q5. Existe código duplicado ?
 ####3.4 Especificar Metas
 Nesta fase as perguntas são respondidas e as metas são definidas a partir das respostas.
 
-R1. Verificar a média de linhas de código por método
+R1. Verificar a complexidade ciclomática de cada método
+
 
 R2. Verificar o número de métodos por classe
 
-R3. Verificar a complexidade ciclomática de cada método
+R3. Verificar a média de linhas de código por método
 
 R4. Verificar a cobertura de testes do código
 
@@ -63,12 +64,12 @@ A equipe de Gestão irá preparar a equipe de desenvolvimento para que todos os 
 * Preparar tecnicamente a equipe de desenvolvimento para que atinjam as metas
 
 
-
-
 ###5 Recolha e análise de dados 
 
 ####5.1. Ferramentas de coleta
 O projeto será desenvolvido utilizando a linguagem Ruby on Rails, deste modo, faz-se necessário a busca e utilização de ferramentas adequadas para esta tecnologia. Nesse contexto, a equipe de Gerenciamento definiu que serão utilizadas as seguintes ferramentas:
+
+
 
 #####1 - Metric_Fu
 O metric_Fu é uma ferramenta que auxilia a realização da análise estática do código. Ela é amplamente difundida na comunidade Ruby on Rails e é repleta de recursos. Dentro os recursos existentes serão utilizados:
@@ -85,10 +86,19 @@ Flay = Realiza a análise da duplicação de código
 
 ####5.2 Analise dos dados e refatoração 
 
-#####5.2.1 Procedimento de Refatoração
+#####5.2.1 Indicadores
+Os indicadores são valores que temos como referência para análise dos resultados obtidos com relação as métricas. 
+
+* Indicador para Complexidade Ciclomática:
+* Indicador para o Número de métodos em cada classe: 
+
+
+
+
+#####5.2.2 Procedimento de Refatoração
 A partir da análise do relatório fornecido pela ferramenta metric_fu, a equipe de Gestão do Projeto tomará decisão a respeito da necessidade de refatoração do código fonte. Neste contexto a equipe de desenvolvimento terá  um acompanhamento mais intenso pela equipe de Gestão, certificando que a qualidade do código esteja como o esperado.
 
-#####5.2.2 Periodicidade
+#####5.2.3 Periodicidade
 As medições serão coletadas ao fim das interações do projeto. O planejamento do projeto prevê 5 iterações, ou seja espera-se que hajam ao menos cinco aferições de qualidade. 
 
 
