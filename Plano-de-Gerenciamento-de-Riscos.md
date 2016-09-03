@@ -66,6 +66,15 @@ Probabilidade:
 | Médio         | 10     |
 | Alto          | 15     |
 
+Probabilidade x Risco:
+
+| Probabilidade x Risco |        Impacto       |
+|-----------------------|-------|---------|------|
+| Probabilidade         | Baixo | Médio   | Alto |
+| Baixo                 | 25    | 50      | 75   |
+| Médio                 | 50    | 100     | 150  |
+| Alto                  | 75    | 150     | 225  |
+
 Prioridade:
 
 | Prioridade | Intervalo | Ação      |
