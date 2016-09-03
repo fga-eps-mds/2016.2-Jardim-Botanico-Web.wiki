@@ -27,6 +27,7 @@ Levando-se em conta a literatura do PMBOK, este planejamento busca decidir como 
 | Falta de conhecimento das tecnologias utilizadas no projeto | Custo elevado para a realização de treinamentos                                   |
 | Falta de usabilidade e interface amigável do produto        | Insatisfação do cliente, por serem requisitos não funcionais esperados pelo mesmo |
 | Roubo das aquisições do projeto                             | Custo com a compra de novos equipamentos                                          |
+| Implantação erronea da arquitetura | Alto custo para refatorar o sistema |
 | Entrega do produto antecipadamente                          | Satisfação do cliente e possibilidade de melhorias no produto                     |
 | Aprovação do público                                        | Possibilidade da manutenção e evolução do software                                |
 
@@ -68,7 +69,7 @@ Probabilidade:
 
 Probabilidade x Risco:
 
-| Probabilidade x Risco |        Impacto       |
+| Probabilidade x Risco |       | Impacto |      |
 |-----------------------|-------|---------|------|
 | Probabilidade         | Baixo | Médio   | Alto |
 | Baixo                 | 25    | 50      | 75   |
@@ -96,3 +97,4 @@ Prioridade:
 | Falta de conhecimento das tecnologias utilizadas no projeto | Alto - 15  | Baixa - 5     | Média      | Realizar treinamentos                                           |
 | Falta de usabilidade e interface amigável do produto        | Médio - 10 | Baixa - 5     | Média      | Realizar treinamentos sobre front-end e interação com o usuário |
 | Roubo das aquisições do projeto                             | Baixo - 5  | Baixa - 5     | Baixa      | Aceitar e comprar novos equipamentos                            |
+| Implantação erronea da arquitetura | Médio - 10 | Média - 10 | Média | Monitorar o desenvolvimento do projeto |
