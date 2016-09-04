@@ -473,11 +473,15 @@ O caso de uso se inicia quando o usuário acessa a área para se cadastrar na ap
 >* **9** - Cadastro finalizado.
 
 * **Fluxo Alternativo**
+
 >* **FA01** - O usuário cancela a operação.
+
 >> - O usuário cancela a operação.
 >> - O sistema retorna mensagem de cancelamento [M04].
 >> - O usuário volta à pagina inicial.
+
 >* **FA02** - Após o cadastro, o usuário pode alterar os dados cadastrados.
+
 >> - O usuário entra em sua conta.
 >> - O usuário acessa o perfil.
 >> - O usuário escolhe alterar os dados.
@@ -486,7 +490,9 @@ O caso de uso se inicia quando o usuário acessa a área para se cadastrar na ap
 >> - O usuário salva as alterações.
 >> - O sistema atualiza as alterações [M02].
 >> - Alteração finalizada.
+
 >* **FA03** - Após o cadastro, o usuário pode deletar sua conta.
+
 >> - O usuário acessa o site.
 >> - O usuário entra em sua conta.
 >> - O usuário acessa o perfil.
@@ -503,15 +509,21 @@ O caso de uso se inicia quando o usuário acessa a área para se cadastrar na ap
 >> - Visualização terminada.
 
 * **Fluxo de Exceção**
+
 >* **FA01** - O usuário não preenche todos os campos de cadastro.
+
 >> - O sistema apresenta uma mensagem ao usuário [M05].
 >> - O sistema destacará os campos que não foram preenchidos.
 >> - O caso retorna ao passo 4 do FB.
+
 >* **FA02** - O usuário não preenche todos os campos da forma correta.
+
 >> - O sistema não realiza a operação.
 >> - O sistema apresenta mensagem de erro [M07].
 >> - O sistema pede para inserir novamente os dados.
+
 >* **FA03** - O usuário não preenche todos os campos obrigatórios.
+
 >> - O sistema não realiza a operação.
 >> - O sistema apresenta mensagem de erro [M08].
 >> - O sistema pede para inserir novamente os dados.
