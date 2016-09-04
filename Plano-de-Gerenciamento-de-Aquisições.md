@@ -1,6 +1,6 @@
 ### Histórico de Versões
 | Data  | Versão | Descrição | Responsável |
-|-------|--------------------|-------------|
+|-------|--------|-----------|-------------|
 | 26/08 | 1.0 | Inclusão dos tópicos principais | Nicácio Arruda |
 | 01/09 | 1.1 | Reestruturação do documento , reformulação dos tópicos 1 e 2. |Daniel Teles|
 | 01/09 |1.2 | Criação dos tópicos de planejamento, condução, controle e encerramento das aquisições. | Daniel Teles |
