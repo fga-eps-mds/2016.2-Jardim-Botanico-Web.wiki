@@ -14,6 +14,7 @@ Após o merge de cada funcionalidade deverá ser respeitado o prazo de 5 dias pa
 1. Todos os commits devem ser feitos em inglês.
 2. Todos os commits deverão ser atômicos, ou seja, contemplar o mínimo possível de código, um método por exemplo.
 3. Todos os commits devem seguir o seguinte padrão:
+
 >git commit
 
 Onde após o comando será aberto o editor de texto utilizado pelo usuário e ele deve colocar o seguinte padrão:
