@@ -145,7 +145,6 @@ O sistema exibe uma mensagem afirmando que o evento foi confirmado com sucesso [
 * **Regras de Negócio**
 	Não se aplica.
 
-
 ## 4. C1UC4 - Recusar agendamento de visita
 * **Descrição**
 Permite ao funcionário recusar pedidos de agendamento de visitas feitos por usuários cadastrados.
@@ -238,10 +237,6 @@ Estar logado na aplicação web.
 >* **2** -  O usuário preenche os campos.
 >* **3** -  O usuário seleciona a opção de enviar o pedido de agendamento [FE01] [FE02].
 >* **4** -  O caso de uso é encerrado.
-
->* **1** -  
->* **FA01** -
->> - 
 
 * **Fluxo Alternativo**
 >* **FA01** - O usuário cancela o procedimento:
