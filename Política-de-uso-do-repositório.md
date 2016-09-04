@@ -18,6 +18,9 @@ Após o merge de cada funcionalidade deverá ser respeitado o prazo de 5 dias pa
 
 Onde após o comando será aberto o editor de texto utilizado pelo usuário e ele deve colocar o seguinte padrão:
 
-![](http://imgur.com/Nx1i1Km)
+![Exemplo](http://imgur.com/Nx1i1Km)
 
 Com um título para o commit, geralmente o nome da funcionalidade/caso de uso sendo desenvolvido e uma breve descrição para o que foi feito naquele commit.
+
+# 3.  Issues
+É desejável que toda a equipe utilize issues para indicar onde está trabalhando. sendo esta uma prática opcional, mas fortemente recomendada. A issue deverá ter o nome da funcionalidade em desenvolvimento ou do problema a ser resolvido, e deverá obrigatoriamente estar assinada para algum membro da equipe. A issue deverá ter uma label para indicar o seu estado e após a sua conclusão deverá ser fechada.
