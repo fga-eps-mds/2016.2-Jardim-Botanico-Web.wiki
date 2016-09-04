@@ -501,7 +501,9 @@ O caso de uso se inicia quando o usuário acessa a área para se cadastrar na ap
 >> - O usuário confirma.
 >> - O sistema deleta a conta do usuário [M03].
 >> - Deleção confirmada.
- >* **FA04** - Após o cadastro, o usuário pode visualizar os dados cadastrados.
+
+>* **FA04** - Após o cadastro, o usuário pode visualizar os dados cadastrados.
+
 >> - O usuário acessa o site.
 >> - O usuário entra em sua conta.
 >> - O usuário acessa o perfil.
