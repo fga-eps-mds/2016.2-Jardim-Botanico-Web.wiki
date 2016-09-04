@@ -11,7 +11,7 @@ O repositório do JBB-Web será dividido em duas branches principais e *n* branc
 Após o merge de cada funcionalidade deverá ser respeitado o prazo de 5 dias para a exclusão daquela branch.
 
 # 2.  Política de commits
-1. Todos os commits devem ser feitos em inglês.
+1. Todos os commits devem ser feitos em inglês e com letra maiúscula no início.
 2. Todos os commits deverão ser atômicos, ou seja, contemplar o mínimo possível de código, um método por exemplo.
 3. Todos os commits devem seguir o seguinte padrão:
 
@@ -24,4 +24,4 @@ Onde após o comando será aberto o editor de texto utilizado pelo usuário e el
 Com um título para o commit, geralmente o nome da funcionalidade/caso de uso sendo desenvolvido e uma breve descrição para o que foi feito naquele commit.
 
 # 3.  Issues
-É desejável que toda a equipe utilize issues para indicar onde está trabalhando. sendo esta uma prática opcional, mas fortemente recomendada. A issue deverá ter o nome da funcionalidade em desenvolvimento ou do problema a ser resolvido, e deverá obrigatoriamente estar assinada para algum membro da equipe. A issue deverá ter uma label para indicar o seu estado e após a sua conclusão deverá ser fechada.
+É desejável que toda a equipe utilize issues para indicar onde está trabalhando. sendo esta uma prática opcional, mas fortemente recomendada. A issue deverá ter o nome da funcionalidade em desenvolvimento ou do problema a ser resolvido, e deverá obrigatoriamente estar assinada para algum membro da equipe. A issue deverá ter uma label para indicar o seu estado e após a sua conclusão deverá ser fechada.n
