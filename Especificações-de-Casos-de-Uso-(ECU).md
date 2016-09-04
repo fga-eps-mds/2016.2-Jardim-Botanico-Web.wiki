@@ -221,3 +221,93 @@ O sistema exibe uma mensagem afirmando que o evento foi cancelado com sucesso [M
 
 * **Regras de Negócio**
 	Não se aplica.
+
+## 6. C2UC6 - Solicitar Evento
+* **Descrição**
+	Permite ao usuário solicitar o agendamento de um evento no Jardim Botânico.
+
+* **Atores**
+Usuário Cadastrado
+
+* **Precondições**
+Estar logado na aplicação web.
+
+* **Fluxo Básico(FB)**
+	O caso de uso se inicia quando o usuário seleciona a funcionalidade Agendar um Evento:
+>* **1** -  O sistema apresenta os campos de entrada para as informações sobre o evento a ser realizado. [FA01]
+>* **2** -  O usuário preenche os campos.
+>* **3** -  O usuário seleciona a opção de enviar o pedido de agendamento [FE01] [FE02].
+>* **4** -  O caso de uso é encerrado.
+
+>* **1** -  
+>* **FA01** -
+>> - 
+
+* **Fluxo Alternativo**
+>* **FA01** - O usuário cancela o procedimento:
+>> - O usuário seleciona a opção de cancelar o procedimento.
+>> - O sistema retorna para a área de agendamentos da aplicação web.
+>> - O caso de uso é encerrado.
+
+* **Fluxo de Exceção**
+>* **FA01** - O usuário não insere todos os dados obrigatórios.
+>> - O sistema apresenta uma mensagem ao usuário [ME02].
+>> - O sistema destacará os campos que não foram preenchidos.
+>> - O caso de uso retorna ao passo 2 do FB.
+>* **FA02** - O usuário seleciona um dia e horário onde não é possível realizar um evento.
+>> - O sistema apresenta uma mensagem ao usuário [ME03].
+>> - O caso de uso retorna ao ao passo 2 do FB.
+
+* **Pós Condições**
+O sistema apresenta uma mensagem ao usuário confirmando que o pedido de agendamento foi efetuado com sucesso e que a resposta virá no e-mail cadastrado [ME01].
+
+* **Mensagem**
+>* **ME01** - “O pedido de agendamento foi efetuado com sucesso! A resposta ao seu pedido será enviada ao e-mail cadastrado no seu perfil.”
+>* **ME02** - “Preencha todos os campos marcados como obrigatórios.”
+>* **ME03** - “O dia e horário escolhidos não estão disponíveis para a realização de um evento. Por favor, selecione outro dia e horário.”
+
+* **Regras de Negócio**
+Não se aplica.
+
+## 7. C2UC7 - Cancelar solicitação de evento
+* **Descrição**
+	Permite ao usuário cancelar um evento previamente agendada no Jardim Botânico.
+
+* **Atores**
+Usuário Cadastrado
+
+* **Precondições**
+Usuário estar logado na aplicação web.
+
+
+* **Fluxo Básico(FB)**
+	O caso de uso se inicia quando o usuário seleciona a funcionalidade Cancelar Solicitação de Visita:
+>* **1** -  O sistema apresenta todos os eventos solicitados pelo usuário para datas futuras [FE01].
+>* **2** -  O usuário seleciona a solicitação de evento que deseja cancelar [FA01].
+>* **3** -  O sistema apresenta uma mensagem perguntando se o usuário realmente deseja cancelar a solicitação de evento [ME01].
+>* **4** -  O usuário confirma o cancelamento [FA01].
+>* **5** -  Caso de uso encerrado.
+ 
+
+* **Fluxo Alternativo**
+>* **FA01** - O usuário cancela o procedimento:
+>> - O usuário seleciona a opção de cancelar o procedimento
+>> - O sistema retorna para a área de agendamentos da aplicação web.
+>> - O caso de uso é encerrado.
+
+* **Fluxo de Exceção**
+>* **FA01** - O usuário não possui solicitações de eventos para datas futuras:
+>> - O sistema apresenta uma mensagem informando que o usuário não possui eventos solicitados para datas futuras [ME03].
+>> - O usuário confirma a leitura da mensagem.
+>> - O sistema retorna para a área de agendamentos da aplicação web.
+
+* **Pós Condições**
+O sistema apresenta uma mensagem confirmando que o cancelamento foi realizado com sucesso [ME02].
+
+* **Mensagem**
+>* **ME01** - “Você realmente deseja cancelar esta solicitação de visita?”
+>* **ME02** - “O cancelamento da solicitação de visita foi efetuado com sucesso!”
+>* **ME03** - “Você não possui solicitações de visitas, em datas futuras, no nosso sistema.”
+
+* **Regras de Negócio**
+	Não se aplica.
