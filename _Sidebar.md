@@ -38,7 +38,7 @@
 
 [Diagrama de casos de uso](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki/Diagrama-de-Casos-de-Uso)
 
-[Especificação de casos de uso](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki)
+[Especificação de casos de uso](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki/Especifica%C3%A7%C3%B5es-de-Casos-de-Uso-(ECU))
 
 [Especificação de casos de teste](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki/Especifica%C3%A7%C3%B5es-de-Casos-de-Teste-(ECT))
 
