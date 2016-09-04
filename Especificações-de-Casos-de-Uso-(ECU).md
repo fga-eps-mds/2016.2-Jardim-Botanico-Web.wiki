@@ -145,3 +145,79 @@ O sistema exibe uma mensagem afirmando que o evento foi confirmado com sucesso [
 * **Regras de Negócio**
 	Não se aplica.
 
+
+## 4. C1UC4 - Recusar agendamento de visita
+* **Descrição**
+Permite ao funcionário recusar pedidos de agendamento de visitas feitos por usuários cadastrados.
+
+* **Atores**
+Funcionário
+
+* **Precondições**
+Estar logado na aplicação web
+
+
+* **Fluxo Básico(FB)**
+	O caso de uso se inicia quando o funcionário seleciona a funcionalidade Analisar Pedido de Agendamento de Visita.
+>* **1** -  O sistema apresenta as informações sobre o pedido de agendamento.
+>* **2** -  O funcionário seleciona a opção de recusar o pedido de agendamento [FA01].
+>* **3** -  O sistema apresenta uma mensagem perguntando se o funcionário realmente deseja recusar o pedido de agendamento [FA01].
+>* **4** -  O funcionário confirma a recusa do agendamento.
+>* **5** -  O caso de uso é encerrado.
+
+
+* **Fluxo Alternativo**
+>* **FA01** - O funcionário cancela o procedimento:
+>> - O funcionário seleciona a opção de cancelar o procedimento
+>> - O sistema retorna para a área de administração de agendamentos da aplicação web.
+>> - O caso de uso encerrado é encerrado.
+
+* **Fluxo de Exceção**
+Não se aplica.
+
+* **Pós Condições**
+O sistema exibe uma mensagem afirmando que o evento foi recusado com sucesso [ME01].
+
+* **Mensagem**
+>* **ME01** - “Agendamento recusado com sucesso!”
+
+* **Regras de Negócio**
+	Não se aplica.
+
+
+## 5. C1UC5 - Cancelar Agendamento de Visita
+* **Descrição**
+Permite ao funcionário cancelar pedidos de agendamento de visitas já confirmados feitos por usuários cadastrados.
+
+* **Atores**
+Funcionário
+
+* **Precondições**
+Estar logado na aplicação web
+
+* **Fluxo Básico(FB)**
+	O caso de uso se inicia quando o funcionário seleciona a funcionalidade Cancelar Pedido de Agendamento de Visita.
+>* **1** -  O sistema apresenta as informações sobre o pedido de agendamento.
+>* **2** -  O funcionário seleciona a opção de cancelar o agendamento [FA01].
+>* **3** -  O sistema apresenta uma mensagem perguntando se o agendamento realmente deve ser cancelado [ME01].
+>* **4** -  O funcionário confirma o cancelamento do agendamento [FA01].
+>* **5** -  O caso de uso é encerrado.
+
+
+* **Fluxo Alternativo**
+>* **FA01** - O funcionário cancela o procedimento:
+>> - O funcionário seleciona a opção de cancelar o procedimento
+>> - O sistema retorna para a área de administração de agendamentos da aplicação web.
+>> - O caso de uso encerrado é encerrado.
+
+* **Fluxo de Exceção**
+Não se aplica.
+
+* **Pós Condições**
+O sistema exibe uma mensagem afirmando que o evento foi cancelado com sucesso [ME02].
+
+* **Mensagem**
+>* **ME01** - “O agendamento foi cancelado com sucesso!”
+
+* **Regras de Negócio**
+	Não se aplica.
