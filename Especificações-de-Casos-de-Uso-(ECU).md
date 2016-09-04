@@ -311,3 +311,227 @@ O sistema apresenta uma mensagem confirmando que o cancelamento foi realizado co
 
 * **Regras de Negócio**
 	Não se aplica.
+
+## 8. C2UC8 - Confirmar agendamento de evento
+* **Descrição**
+Permite ao funcionário confirmar pedidos de agendamento de eventos feitos por usuários cadastrados.
+
+* **Atores**
+Funcionário
+
+* **Precondições**
+Estar logado na aplicação web.
+
+* **Fluxo Básico(FB)**
+	O caso de uso se inicia quando o funcionário seleciona a funcionalidade Analisar Pedido de Agendamento de Evento.
+>* **1** -  O sistema apresenta as informações sobre o pedido de agendamento.
+>* **2** -  O funcionário seleciona a opção de confirmar o pedido de agendamento [FA01].
+>* **3** -  O caso de uso é encerrado.
+
+* **Fluxo Alternativo**
+>* **FA01** - O funcionário cancela o procedimento:
+>> -O funcionário seleciona a opção de cancelar o procedimento
+>> -O sistema retorna para a área de administração de agendamentos da aplicação web.
+>> -O caso de uso encerrado é encerrado.
+
+* **Fluxo de Exceção**
+Não se aplica.
+
+* **Pós Condições**
+O sistema exibe uma mensagem afirmando que o evento foi confirmado com sucesso [ME01].
+
+* **Mensagem**
+>* **ME01** - “Agendamento confirmado com sucesso!”
+
+* **Regras de Negócio**
+	Não se aplica.
+
+
+## 9. C2UC9 - Recusar agendamento de evento
+* **Descrição**
+Permite ao funcionário recusar pedidos de agendamento de eventos feitos por usuários cadastrados.
+
+* **Atores**
+Funcionário
+
+* **Precondições**
+Estar logado na aplicação web.
+
+* **Fluxo Básico(FB)**
+	O caso de uso se inicia quando o funcionário seleciona a funcionalidade Analisar Pedido de Agendamento de Evento.
+>* **1** -  O sistema apresenta as informações sobre o pedido de agendamento.
+>* **2** - O funcionário seleciona a opção de recusar o pedido de agendamento [FA01].
+>* **3** - O sistema apresenta uma mensagem perguntando se o funcionário realmente deseja recusar o pedido de agendamento [FA01].
+>* **4** - O funcionário confirma a recusa do agendamento.
+>* **5** - O caso de uso é encerrado.
+
+* **Fluxo Alternativo**
+>* **FA01** -O funcionário cancela o procedimento:
+>> - O funcionário seleciona a opção de cancelar o procedimento.
+>> - O sistema retorna para a área de administração de agendamentos da aplicação web.
+>> - O caso de uso encerrado é encerrado.
+
+* **Fluxo de Exceção**
+Não se aplica.
+
+* **Pós Condições**
+O sistema exibe uma mensagem afirmando que o evento foi recusado com sucesso [ME01].
+
+* **Mensagem**
+>* **ME01** - “Agendamento recusado com sucesso!”
+
+* **Regras de Negócio**
+	Não se aplica.
+
+## 10. C2UC10 - Cancelar agendamento de evento
+* **Descrição**
+Permite ao funcionário cancelar pedidos de agendamento de eventos já confirmados feitos por usuários cadastrados.
+
+* **Atores**
+Funcionário
+
+* **Precondições**
+Estar logado na aplicação web.
+
+* **Fluxo Básico(FB)**
+	O caso de uso se inicia quando o funcionário seleciona a funcionalidade Cancelar Pedido de Agendamento de Evento.
+>* **1** - O sistema apresenta as informações sobre o pedido de agendamento.
+>* **2** - O funcionário seleciona a opção de cancelar o agendamento [FA01].
+>* **3** - O sistema apresenta uma mensagem perguntando se o agendamento realmente deve ser cancelado [ME01].
+>* **4** - O funcionário confirma o cancelamento do agendamento [FA01].
+>* **5** - O caso de uso é encerrado.
+
+* **Fluxo Alternativo**
+>* **FA01** - O funcionário cancela o procedimento:
+>> - O funcionário seleciona a opção de cancelar o procedimento
+>> - O sistema retorna para a área de administração de agendamentos da aplicação web.
+>> - O caso de uso encerrado é encerrado.
+
+* **Fluxo de Exceção**
+Não se aplica.
+
+* **Pós Condições**
+O sistema exibe uma mensagem afirmando que o evento foi cancelado com sucesso [ME02].
+
+* **Mensagem**
+>* **ME01** - “O agendamento foi cancelado com sucesso!”
+
+* **Regras de Negócio**
+	Não se aplica.
+
+## 11. C1C2UC11 - Visualizar agendamentos
+* **Descrição:**
+Permite ao funcionário visualizar os agendamentos de visitas ou eventos solicitados, confirmados, recusados e cancelados.
+
+* **Atores:**
+Funcionário
+
+* **Precondições:**
+Estar logado na aplicação web
+
+* **Fluxo Básico(FB)**
+	O caso de uso se inicia quando o funcionário seleciona a funcionalidade Visualizar Agendamentos.
+>* **1** - O sistema apresenta as opções de filtragens dos agendamentos.
+>* **2** - O sistema apresenta os agendamentos de acordo com o filtro selecionado pelo funcionário [FA01] [FA02].
+>* **3** - O caso de uso é encerrado.
+
+* **Fluxo Alternativo**
+>* **FA01** - O funcionário seleciona uma nova opção de filtragem dos agendamentos
+>> - O fluxo retorna ao passo 2 do FB.
+>* **FA02** - A busca por agendamentos que se encaixem no filtro fornecido retorna nada
+>> - Uma mensagem é exibida avisando que a busca não retornou resultados [ME01].
+
+
+* **Fluxo de Exceção**
+	Não se aplica.
+
+* **Pós Condições**
+	Não se aplica.
+
+* **Mensagem**
+>* **ME01** - “A busca utilizando o filtro fornecido não retornou resultados.”
+
+* **Regras de Negócio**
+	Não se aplica.
+
+
+## 12. C3UC12 - Manter Usuario
+* **Descrição**
+	Permite ao usuário criar, visualizar, alterar e remover um cadastro feito.
+
+* **Atores**
+Usuário.
+
+* **Precondições**
+	Não possui precondições.
+
+* **Fluxo Básico(FB)**
+O caso de uso se inicia quando o usuário acessa a área para se cadastrar na aplicação web.
+>* **1** - O usuário acessa o site.
+>* **2** - O usuário acessa a área de cadastro do site [FA02] [FA03] [FA04].
+>* **3** - O sistema apresenta os campos de cadastro para o usuário (nome, e-mail, CPF, telefone, data de nascimento, gênero).
+>* **4** - O usuário preenche os dados relativos ao cadastro [FA01].
+>* **5** - O usuário confirma seu cadastro [FE01] [FE02]
+>* **6** - O sistema manda um e-mail de confirmação para o usuário.
+>* **7** - O usuário acessa seu e-mail e confirma seu cadastro.
+>* **8** - O sistema confirma o cadastro do usuário [M01].
+>* **9** - Cadastro finalizado.
+
+* **Fluxo Alternativo**
+>* **FA01** - O usuário cancela a operação.
+>> - O usuário cancela a operação.
+>> - O sistema retorna mensagem de cancelamento [M04].
+>> - O usuário volta à pagina inicial.
+>* **FA02** - Após o cadastro, o usuário pode alterar os dados cadastrados.
+>> - O usuário entra em sua conta.
+>> - O usuário acessa o perfil.
+>> - O usuário escolhe alterar os dados.
+>> - O sistema apresenta os dados para serem alterados.
+>> - O usuário altera os dados [FA01] [FE02].
+>> - O usuário salva as alterações.
+>> - O sistema atualiza as alterações [M02].
+>> - Alteração finalizada.
+>* **FA03** - Após o cadastro, o usuário pode deletar sua conta.
+>> - O usuário acessa o site.
+>> - O usuário entra em sua conta.
+>> - O usuário acessa o perfil.
+>> - O usuário escolhe deletar sua conta.
+>> - O sistema pede confirmação para deletar a conta [FA01].
+>> - O usuário confirma.
+>> - O sistema deleta a conta do usuário [M03].
+>> - Deleção confirmada.
+ >* **FA04** - Após o cadastro, o usuário pode visualizar os dados cadastrados.
+>> - O usuário acessa o site.
+>> - O usuário entra em sua conta.
+>> - O usuário acessa o perfil.
+>> - O usuário escolhe visualizar os dados os dados.
+>> - Visualização terminada.
+
+* **Fluxo de Exceção**
+>* **FA01** - O usuário não preenche todos os campos de cadastro.
+>> - O sistema apresenta uma mensagem ao usuário [M05].
+>> - O sistema destacará os campos que não foram preenchidos.
+>> - O caso retorna ao passo 4 do FB.
+>* **FA02** - O usuário não preenche todos os campos da forma correta.
+>> - O sistema não realiza a operação.
+>> - O sistema apresenta mensagem de erro [M07].
+>> - O sistema pede para inserir novamente os dados.
+>* **FA03** - O usuário não preenche todos os campos obrigatórios.
+>> - O sistema não realiza a operação.
+>> - O sistema apresenta mensagem de erro [M08].
+>> - O sistema pede para inserir novamente os dados.
+
+* **Pós Condições**
+	Não se aplica.
+
+* **Mensagem**
+>* **ME01** - “Cadastro realizado com sucesso.”
+>* **ME02** - “Alterações dos dados realizados com sucesso.”
+>* **ME03** - “Conta deletada com sucesso.”
+>* **ME04** - “Operação cancelada com sucesso.”
+>* **ME05** - “Preencha todos os campos de cadastro.”
+>* **ME06** - “Informações fornecidas são incoerentes.”
+>* **ME07** - “Informe todos os campos obrigatórios.”
+
+* **Regras de Negócio**
+	Não se aplica a regra de negócio.
