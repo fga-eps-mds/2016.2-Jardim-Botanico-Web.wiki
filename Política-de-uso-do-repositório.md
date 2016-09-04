@@ -18,7 +18,7 @@ Após o merge de cada funcionalidade deverá ser respeitado o prazo de 5 dias pa
 
 Onde após o comando será aberto o editor de texto utilizado pelo usuário e ele deve colocar o seguinte padrão:
 
-![Exemplo](http://imgur.com/Nx1i1Km)
+[Exemplo](http://imgur.com/Nx1i1Km)
 
 Com um título para o commit, geralmente o nome da funcionalidade/caso de uso sendo desenvolvido e uma breve descrição para o que foi feito naquele commit.
 
