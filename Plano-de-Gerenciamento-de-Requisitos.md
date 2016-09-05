@@ -116,7 +116,7 @@ Para o efetivo gerenciamento dos requisitos durante o desenvolvimento da primeir
 | C4UC15| Interagir com mapa de espaços JBB |
 | C1C2UC16| Manter usuário |	
 	
-####3.2 Rastreabilidade<a name="rastreabilidade"></a>
+####3.2 Árvore de Rastreabilidade<a name="rastreabilidade"></a>
 ![Árvore de Rastreabilidade](http://i.imgur.com/YE3VVSv.png)
 
 ####3.3 Atributos<a name="atributos"></a>
