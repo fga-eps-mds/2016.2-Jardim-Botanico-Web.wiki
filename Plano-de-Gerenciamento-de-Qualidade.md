@@ -73,7 +73,7 @@ O projeto será desenvolvido utilizando a linguagem Ruby on Rails, deste modo, f
 
 
 
-#####1 - Metric_Fu
+####1 - Metric_Fu
 O metric_Fu é uma ferramenta que auxilia a realização da análise estática do código. Ela é amplamente difundida na comunidade Ruby on Rails e é repleta de recursos. Dentro os recursos existentes serão utilizados:
 
 Saikuro = Ferramenta de análise de complexidade ciclomática.
@@ -86,17 +86,34 @@ SimpleCov = Realiza análise da cobertura de testes
 
 Flay = Realiza a análise da duplicação de código 
 
+####2 - CodeClimate
+Ferramenta de análise estática de código bastante utilizada pelos desenvolvedores rubyonrails. O codeClimate analisa vários aspectos do projeto, e classifica o projeto segundo um indice. Dentre os recursos disponíveis destacam-se
+* Análise de complexidade 
+* Branches
+* Complexidade por método
+* Duplicação de código
+* Quantidade de modificações no arquivo
+* Quantidade de linhas de código
+* Checagem de segurança
+* Possui integração com o Travis
+
+A cada commit, o CodeClimate oferece um feedback a respeito da situação atual, informando se o indice subiu ou desceu.
+
+
+
+
+
 ####5.2 Analise dos dados e refatoração 
 
-#####5.2.1 Indicadores
+####5.2.1 Indicadores
 Os indicadores são valores que temos como referência para análise dos resultados obtidos com relação as métricas. 
 
 * Indicador para Complexidade Ciclomática:
 O valor máximo permitido para a complexidade ciclomática será de 15. Serão aceitos os valores de acordo com a seguinte classificação de qualidade:
 
-* Aceitável:  entre 12 ... 15
-* Mediano: entre 08 ... 11
-* Excelente abaixo de 08
+> Aceitável:  entre 12 ... 15
+> Mediano: entre 08 ... 11
+> Excelente abaixo de 08
 
 * Indicador para o Número de métodos em cada classe: 
 Esse indicador não possuirá um número definido, mas serão utilizados comparações entre as classes do projeto, visando identificar classes com muitos métodos, gerando baixa coesão. Após serem identificadas, serão submetidas a refatoração; 
@@ -105,13 +122,20 @@ Esse indicador não possuirá um número definido, mas serão utilizados compara
 Esse indicador não possuirá um número definido, mas serão utilizados comparações entre os métodos do projeto, visando identificar métodos com muitas linhas, gerando baixa coesão. Após serem identificadas, serão submetidas a refatoração; 
 
 * Indicador para a cobertura de testes: 
-O codeclimate, ferramenta escolhida para essa funcionalidade, analisa o código e verifica a cobertura de testes, fornecendo um número que representa o percentual da cobertura. A cobertura de testes mínima será 90%, a classificação de qualidade adotada será:
+O CodeClimate, ferramenta escolhida para essa funcionalidade, analisa o código e verifica a cobertura de testes, fornecendo um número que representa o percentual da cobertura. A cobertura de testes mínima será 90%, a classificação de qualidade adotada será:
 
-* Aceitável:  90%
-* Mediano: entre 91% ... 95%
-* Excelente: entre 95% ... 100%
+> Aceitável: 90%
+> Mediano: entre 91% ... 95%
+> Excelente: entre 95% ... 100%
 
-#####5.2.3 Periodicidade
+* Indicador para o CodeClimate:
+O indice do CodeClimate esbelece 4 para uma nota máxima para a qualidade, e zero para o pior caso. Neste contexto a classificação de qualidade adota será: 
+
+> Aceitável: Acima de 2%
+> Mediano: entre 2.5% ... 3%
+> Excelente: entre 3.5% ... 4%
+
+####5.2.3 Periodicidade
 As medições serão coletadas ao fim das interações do projeto. O planejamento do projeto prevê 5 iterações, ou seja espera-se que hajam ao menos cinco aferições de qualidade. 
 
 
