@@ -117,7 +117,7 @@ Para o efetivo gerenciamento dos requisitos durante o desenvolvimento da primeir
 | C1C2UC16| Manter usuário |	
 	
 ####3.2 Rastreabilidade<a name="rastreabilidade"></a>
-![Árvore de Rastreabilidade](http://i.imgur.com/dJQSqr2.png)
+![Árvore de Rastreabilidade](http://i.imgur.com/YE3VVSv.png)
 
 ####3.3 Atributos<a name="atributos"></a>
 #####3.3.1 Atributos de Requisitos Funcionais (Casos de Uso)<a name="atributosrf"></a>
