@@ -112,7 +112,9 @@ Os indicadores são valores que temos como referência para análise dos resulta
 O valor máximo permitido para a complexidade ciclomática será de 15. Serão aceitos os valores de acordo com a seguinte classificação de qualidade:
 
 > Aceitável:  entre 12 ... 15
+
 > Mediano: entre 08 ... 11
+
 > Excelente abaixo de 08
 
 * Indicador para o Número de métodos em cada classe: 
@@ -125,14 +127,18 @@ Esse indicador não possuirá um número definido, mas serão utilizados compara
 O CodeClimate, ferramenta escolhida para essa funcionalidade, analisa o código e verifica a cobertura de testes, fornecendo um número que representa o percentual da cobertura. A cobertura de testes mínima será 90%, a classificação de qualidade adotada será:
 
 > Aceitável: 90%
+
 > Mediano: entre 91% ... 95%
+
 > Excelente: entre 95% ... 100%
 
 * Indicador para o CodeClimate:
 O indice do CodeClimate esbelece 4 para uma nota máxima para a qualidade, e zero para o pior caso. Neste contexto a classificação de qualidade adota será: 
 
 > Aceitável: Acima de 2%
+
 > Mediano: entre 2.5% ... 3%
+
 > Excelente: entre 3.5% ... 4%
 
 ####5.2.3 Periodicidade
