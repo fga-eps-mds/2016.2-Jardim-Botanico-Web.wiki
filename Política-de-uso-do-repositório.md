@@ -24,4 +24,4 @@ Onde após o comando será aberto o editor de texto utilizado pelo usuário e el
 Com um título para o commit, geralmente o nome da funcionalidade/caso de uso sendo desenvolvido e uma breve descrição para o que foi feito naquele commit.
 
 # 3.  Issues
-É desejável que toda a equipe utilize issues para indicar onde está trabalhando. sendo esta uma prática opcional, mas fortemente recomendada. A issue deverá ter o nome da funcionalidade em desenvolvimento ou do problema a ser resolvido, e deverá obrigatoriamente estar assinada para algum membro da equipe. A issue deverá ter uma label para indicar o seu estado e após a sua conclusão deverá ser fechada.n
+É desejável que toda a equipe utilize issues para indicar onde está trabalhando. sendo esta uma prática opcional, mas fortemente recomendada. A issue deverá ter o nome da funcionalidade em desenvolvimento ou do problema a ser resolvido, e deverá obrigatoriamente estar assinada para algum membro da equipe. A issue deverá ter uma label para indicar o seu estado e após a sua conclusão deverá ser fechada.
