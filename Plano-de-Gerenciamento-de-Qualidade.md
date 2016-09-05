@@ -90,20 +90,35 @@ Flay = Realiza a análise da duplicação de código
 Os indicadores são valores que temos como referência para análise dos resultados obtidos com relação as métricas. 
 
 * Indicador para Complexidade Ciclomática:
+O valor máximo permitido para a complexidade ciclomática será de 15. Serão aceitos os valores de acordo com a seguinte classificação de qualidade:
+
+* Aceitável:  entre 12 ... 15
+* Mediano: entre 08 ... 11
+* Excelente abaixo de 08
+
 * Indicador para o Número de métodos em cada classe: 
+Esse indicador não possuirá um número definido, mas serão utilizados comparações entre as classes do projeto, visando identificar classes com muitos métodos, gerando baixa coesão. Após serem identificadas, serão submetidas a refatoração; 
 
+* Indicador para o Número de linhas em cada Método: 
+Esse indicador não possuirá um número definido, mas serão utilizados comparações entre os métodos do projeto, visando identificar métodos com muitas linhas, gerando baixa coesão. Após serem identificadas, serão submetidas a refatoração; 
 
+* Indicador para a cobertura de testes: 
+O codeclimate, ferramenta escolhida para essa funcionalidade, analisa o código e verifica a cobertura de testes, fornecendo um número que representa o percentual da cobertura. A cobertura de testes mínima será 90%, a classificação de qualidade adotada será:
 
-
-#####5.2.2 Procedimento de Refatoração
-A partir da análise do relatório fornecido pela ferramenta metric_fu, a equipe de Gestão do Projeto tomará decisão a respeito da necessidade de refatoração do código fonte. Neste contexto a equipe de desenvolvimento terá  um acompanhamento mais intenso pela equipe de Gestão, certificando que a qualidade do código esteja como o esperado.
+* Aceitável:  90%
+* Mediano: entre 91% ... 95%
+* Excelente: entre 95% ... 100%
 
 #####5.2.3 Periodicidade
 As medições serão coletadas ao fim das interações do projeto. O planejamento do projeto prevê 5 iterações, ou seja espera-se que hajam ao menos cinco aferições de qualidade. 
 
 
-###6. Tomada de decisões para realização da meta e aprendizagem
+###6. Tomada de decisões 
+####6.1 Procedimento de Refatoração
+A partir da análise do relatório fornecido pela ferramenta metric_fu, a equipe de Gestão do Projeto tomará decisão a respeito da necessidade de refatoração do código fonte. Neste contexto a equipe de desenvolvimento terá  um acompanhamento mais intenso pela equipe de Gestão, certificando que a qualidade do código esteja como o esperado.
 
+####6.2 Processo de aprendizado
+A equipe de gestão estará sempre atenta a quaisquer dificuldades enfrentadas pela equipe de desenvolvimento quanto ao cumprimento das metas em cada métrica. Ao verificar que uma meta não está sendo cumprida, a equipe de gestão proverá treinamentos, e tudo o que for necessário para que todas as metas sejam satisfeitas.
 
 
 ###7. Objeto da medição
