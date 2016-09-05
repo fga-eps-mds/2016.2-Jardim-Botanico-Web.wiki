@@ -9,6 +9,7 @@
 | 27/08 | 1.0    | inclusão dos tópicos principais | Nicácio Arruda |
 | 01/09 | 1.1    | inclusão/modificação do tópico metas| Nicácio Arruda |
 | 02/09 | 1.2    | Reorganização da estrutura do documento, complementação de tópicos| Nicácio Arruda|
+| 05/09 | 1.3    | Finalização do documento| Nicácio Arruda|
 
 
 
