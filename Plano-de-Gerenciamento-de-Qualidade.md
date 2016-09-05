@@ -11,9 +11,10 @@
 | 02/09 | 1.2    | Reorganização da estrutura do documento, complementação de tópicos| Nicácio Arruda|
 | 05/09 | 1.3    | Finalização do documento| Nicácio Arruda|
 
-
-
 ###1. Introdução
+Este documento descreve as métricas que serão utilizadas no processo de desenvolvimento do projeto Jardim Botânico Web, bem como, as ferramentas utilizadas e as metas estabelecidas para o processo de medição
+
+
 ###2. Objetivos
 A qualidade do projeto é um ponto de extrema importância para seu sucesso. o monitoramento deste atributo deve ser realizado com extremo rigor. Por este motivo a equipe de Gerenciamento de Projeto deve elaborar um planejamento de todas as operações de medição e análise da qualidade. 
 
