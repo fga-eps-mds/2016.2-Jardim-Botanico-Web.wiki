@@ -1,2 +1,2 @@
 Work breakdown structure
-![EAP](http://i.imgur.com/chXALBH.png)
+![EAP](http://i.imgur.com/LVrWdOv.png)
