@@ -7,7 +7,7 @@
 
 [Estimativa de tempo](https://docs.google.com/spreadsheets/d/1UBm1fm8FxMY31g6sUFqz2VXwPL0rXshFy74LrpXPj7U/edit?usp=sharing)
 
-[EAP](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki/WBS---Jardim-Bot%C3%A2nico-Web)
+[EAP](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Estrutura-Anal%C3%ADtica-de-Projeto---Jardim-Bot%C3%A2nico-Web)
 
 [Atas de reunião](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki/Atas-de-Reuni%C3%A3o)
 
