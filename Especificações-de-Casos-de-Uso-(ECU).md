@@ -450,7 +450,7 @@ Estar logado na aplicação web
 	Não se aplica.
 
 
-## 12. C3UC12 - Manter Usuario
+## 12. C3UC12 - Manter Usuário
 * **Descrição**
 	Permite ao usuário criar, visualizar, alterar e remover um cadastro feito.
 
