@@ -73,15 +73,15 @@ O projeto será desenvolvido utilizando a linguagem Ruby on Rails, deste modo, f
 ####1 - Metric_Fu
 O metric_Fu é uma ferramenta que auxilia a realização da análise estática do código. Ela é amplamente difundida na comunidade Ruby on Rails e é repleta de recursos. Dentro os recursos existentes serão utilizados:
 
-* _Saikuro _= Ferramenta de análise de complexidade ciclomática.
+* _Saikuro_= Ferramenta de análise de complexidade ciclomática.
 
-* _NOM _= Realiza a contagem e análise do número de métodos contido em cada classe.
+* _NOM_= Realiza a contagem e análise do número de métodos contido em cada classe.
 
-* _AMLOC _= Realiza a contagem e análise do número de linhas de cada método.
+* _AMLOC_= Realiza a contagem e análise do número de linhas de cada método.
  
-* _SimpleCov _= Realiza análise da cobertura de testes.
+* _SimpleCov_= Realiza análise da cobertura de testes.
 
-* _Flay _= Realiza a análise da duplicação de código.
+* _Flay_= Realiza a análise da duplicação de código.
 
 ####2 - CodeClimate
 Ferramenta de análise estática de código bastante utilizada pelos desenvolvedores rubyonrails. O codeClimate analisa vários aspectos do projeto, e classifica o projeto segundo um indice. Dentre os recursos disponíveis destacam-se
