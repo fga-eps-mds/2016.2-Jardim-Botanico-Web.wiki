@@ -75,13 +75,13 @@ O metric_Fu é uma ferramenta que auxilia a realização da análise estática d
 
 * _Saikuro _= Ferramenta de análise de complexidade ciclomática.
 
-_NOM _= Realiza a contagem e análise do número de métodos contido em cada classe.
+* _NOM _= Realiza a contagem e análise do número de métodos contido em cada classe.
 
-_AMLOC _= Realiza a contagem e análise do número de linhas de cada método.
+* _AMLOC _= Realiza a contagem e análise do número de linhas de cada método.
  
-_SimpleCov _= Realiza análise da cobertura de testes.
+* _SimpleCov _= Realiza análise da cobertura de testes.
 
-_Flay _= Realiza a análise da duplicação de código.
+* _Flay _= Realiza a análise da duplicação de código.
 
 ####2 - CodeClimate
 Ferramenta de análise estática de código bastante utilizada pelos desenvolvedores rubyonrails. O codeClimate analisa vários aspectos do projeto, e classifica o projeto segundo um indice. Dentre os recursos disponíveis destacam-se
