@@ -28,9 +28,9 @@ Abrange definição de métricas direcionadas a metas, coleta  de dados, anális
 | Objeto: O que será analisado?                               | Análise                | Código                                                                                |   |
 |-------------------------------------------------------------|------------------------|---------------------------------------------------------------------------------------|---|
 | Propósito: Por que o objeto vai ser analisado?              | Finalidade de          | Avaliação e controle da qualidade do código                                           |   |
-| Qualidade do foco: propriedade do objeto que será analisado | No que diz respeito ao | Coesão e acoplamento, utilização de boas práticas de programação e número de defeitos |   |
-| Ponto de vista: quem vai utilizar os dados coletada         | Do ponto de vista do   | Equipe de gestão do projeto                                                           |   |
-| Ambiente: ambiente que se faz a análise                     | No sequinte contexto   | Projeto Jardim Botânico web                                                           |   |
+| Qualidade do foco: Propriedade do objeto que será analisado | No que diz respeito a | Coesão e acoplamento, utilização de boas práticas de programação e número de defeitos |   |
+| Ponto de vista: Quem vai utilizar os dados coletados?         | Do ponto de vista da   | Equipe de gestão do projeto                                                           |   |
+| Ambiente: Ambiente que se faz a análise                     | No sequinte contexto   | Projeto Jardim Botânico web                                                           |   |
 
 ####3.3 Gerar Perguntas
 
@@ -49,7 +49,6 @@ Nesta fase as perguntas são respondidas e as metas são definidas a partir das 
 
 R1. Verificar a complexidade ciclomática de cada método
 
-
 R2. Verificar o número de métodos por classe
 
 R3. Verificar a média de linhas de código por método
@@ -59,32 +58,30 @@ R4. Verificar a cobertura de testes do código
 R5. Verificar duplicação de código
 
 ###4 Preparação da equipe de desenvolvimento para coleta de dados
-A equipe de Gestão irá preparar a equipe de desenvolvimento para que todos os envolvidos no projeto tenham total conhecimento das métricas e medições que serão aplicadas no projeto. Para atingir esse objetivo, será ministrado um treinamento, este treinamento tem como objetivo:
+A equipe de Gestão irá preparar a equipe de desenvolvimento para que todos os envolvidos no projeto tenham total conhecimento das métricas e medições que serão aplicadas no projeto. Para atingir esse objetivo, será ministrado um treinamento, que tem como objetivo:
 
-* Esclarecer dúvidas a respeito das métricas
-* Informar aos integrandes a respeito do processo de coleta
-* Preparar tecnicamente a equipe de desenvolvimento para que atinjam as metas
+* Esclarecer dúvidas a respeito das métricas.
+* Informar aos integrantes a respeito do processo de coleta.
+* Preparar tecnicamente a equipe de desenvolvimento para que as metas sejam atingidas.
 
-
-###5 Recolha e análise de dados 
+###5 Coleta e análise de dados 
 
 ####5.1. Ferramentas de coleta
 O projeto será desenvolvido utilizando a linguagem Ruby on Rails, deste modo, faz-se necessário a busca e utilização de ferramentas adequadas para esta tecnologia. Nesse contexto, a equipe de Gerenciamento definiu que serão utilizadas as seguintes ferramentas:
 
 
-
 ####1 - Metric_Fu
 O metric_Fu é uma ferramenta que auxilia a realização da análise estática do código. Ela é amplamente difundida na comunidade Ruby on Rails e é repleta de recursos. Dentro os recursos existentes serão utilizados:
 
-Saikuro = Ferramenta de análise de complexidade ciclomática.
+* _Saikuro _= Ferramenta de análise de complexidade ciclomática.
 
-NOM = Realiza a contagem e análise do número de métodos contido em cada classe
+_NOM _= Realiza a contagem e análise do número de métodos contido em cada classe.
 
-AMLOC = Realiza a contagem e análise do número de linhas de cada método
+_AMLOC _= Realiza a contagem e análise do número de linhas de cada método.
  
-SimpleCov = Realiza análise da cobertura de testes
+_SimpleCov _= Realiza análise da cobertura de testes.
 
-Flay = Realiza a análise da duplicação de código 
+_Flay _= Realiza a análise da duplicação de código.
 
 ####2 - CodeClimate
 Ferramenta de análise estática de código bastante utilizada pelos desenvolvedores rubyonrails. O codeClimate analisa vários aspectos do projeto, e classifica o projeto segundo um indice. Dentre os recursos disponíveis destacam-se
