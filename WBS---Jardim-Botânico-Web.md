@@ -1,1 +1,1 @@
-![EAP](http://i.imgur.com/8SAaZal.png)
+![EAP](http://i.imgur.com/chXALBH.png)
