@@ -4,6 +4,7 @@
 | 28/08 | 1.0    | Criação do documento | Daniel Teles |
 | 30/08 | 1.1    | Adição dos tópicos 2.1 e 2.2 | Daniel Teles |
 | 31/08 | 1.2    | Adição dos tópicos 3, 4 e 5 | Daniel Teles |
+| 05/08 | 1.3    | Revisão do tópico 2 | Daniel Teles |
 
 # 1.	Propósito
 Este documento tem como finalidade descrever como a equipe irá lidar com os custos do projeto. Identificando os procedimentos e as estratégias utilizadas, bem como os resultados obtidos. A atividade de gerenciamento de custos engloba todo o processo de planejamento.
@@ -18,13 +19,9 @@ De acordo com o Guia PMBOK, para que seja feito um plano de custos consistente, 
 ## 2.2	Custos com aquisições
 ### 2.2.1	Notebooks
 Os notebooks utilizados no projeto foram adquiridos individualmente por cada membro da equipe, uma vez que o uso de cada um será pessoal. A escolha dos notebooks também foi pessoal, o que causou uma certa discrepância nos valores das máquinas. O custo total com o maquinário foi de R$ XXXXX, o que gerou uma média de R$ XXXXX por máquina.
-### 2.2.2 Internet
-O cálculo do custo com internet foi feito com base na duração do projeto e do plano de internet do local onde foram realizadas a maior parte das reuniões. A velocidade média da internet do espaço locado é de 30MB/s, o preço do pacote de internet é de R$ XX. Considerando que o projeto terá uma duração de 4 meses, o custo estimado com internet será de R$ XXX.
-### 2.2.3	Energia elétrica
-Para o cálculo do custo com energia elétrica, foi utilizada uma média de R$ XX/kWh. A partir disto, prevê-se um gasto de XXkW/mês, o que resultaria num total de XXX por mês, como a duração do projeto é de 4 meses, o gasto estimado com energia elétrica será de R$ XXX.
-### 2.2.4	Transporte
+### 2.2.1	Transporte
 O custo com transporte foi estimado com base no preço da passagem no DF, levando em conta que os membros da equipe teriam que pegar entre 2 e 4 linhas para ir a cada reunião. Logo, R$ 4,00 × 4 linhas/dia × 16 reuniões.
-### 2.2.6	Locação de espaço
+### 2.2.2	Locação de espaço
 As reuniões em sua grande maioria irão acontecer em uma sala de reuniões localizada no condomínio onde um dos integrantes da equipe mora. Levando em conta o tamanho do espaço e a infra-estrutura que ele oferece, foi feita uma pesquisa e o preço médio de locação de uma sala de reuniões com o mesmo padrão é de em média R$ 650,00.
 ## 2.3	Custos com recursos humanos
 O cálculo hora/aluno foi feito com base no Relatório de Gestão do ano de 2015 da UnB, onde é indicado o custo anual de R$ 11.029,00 para cada aluno. Levando em conta que cada crédito corresponde a 15 horas mensais, e que o curso requer 240 créditos para ser concluído, chegamos ao total de 720 horas anuais.
@@ -44,10 +41,8 @@ A escolha de 5% do valor total do projeto se deu após uma análise dos custos e
 |----------------------|--------------|
 | Custo com aquisições | R$ 57.658,00 |
 | Custo com recursos humanos | R$ 24.480,00 |
-| Custo total | R$ 82.138,00|
+| Custo total | R$ 82.138,00
 
 # 4	Interpretação dos custos
 Durante a realização do projeto são coletadas a horas de cada membro da equipe, descrevendo as atividades e a duração das mesmas. Isso permite que ao fim de cada iteração a equipe possa apurar o seu desempenho e a harmonia com o cronograma.
-
-Ao fim da 2ª iteração observamos que o custo real estava muito alto e o valor agregado estava um pouco abaixo do valor planejado.
 # 5	Resultados
