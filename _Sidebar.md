@@ -32,18 +32,18 @@
 ***
 
 ### Desenvolvimento
-[Documento de visão](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki/Documento-de-Vis%C3%A3o)
+[Documento de Visão](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki/Documento-de-Vis%C3%A3o)
 
-[Documento de arquitetura](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki/Documento-de-Arquitetura)
+[Documento de Arquitetura](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki/Documento-de-Arquitetura)
 
-[Diagrama de casos de uso](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki/Diagrama-de-Casos-de-Uso)
+[Diagrama de Casos de Uso](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki/Diagrama-de-Casos-de-Uso)
 
-[Especificação de casos de uso](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki/Especifica%C3%A7%C3%B5es-de-Casos-de-Uso-(ECU))
+[Especificação de Casos de Uso](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki/Especifica%C3%A7%C3%B5es-de-Casos-de-Uso-(ECU))
 
-[Especificação de casos de teste](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki/Especifica%C3%A7%C3%B5es-de-Casos-de-Teste-(ECT))
+[Especificação de Casos de Teste](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki/Especifica%C3%A7%C3%B5es-de-Casos-de-Teste-(ECT))
 
 [Especificação Suplementar](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
 
-[Relatório de execução de testes](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki)
+[Relatório de Execução de Testes](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki)
 
-[Folha de estilo](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki/Folha-de-Estilo)
+[Folha de Estilo](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki/Folha-de-Estilo)
