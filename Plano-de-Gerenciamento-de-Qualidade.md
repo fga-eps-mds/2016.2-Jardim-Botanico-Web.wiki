@@ -1,33 +1,33 @@
 ##Plano de Gerenciamento de Qualidade
 
-##Versão <1.2>
+##Versão <1.3>
 
 ###Histórico de Versões
 
 | Data  | Versão | Descrição                       | Responsável    |
 |-------|--------|---------------------------------|----------------|
-| 27/08 | 1.0    | inclusão dos tópicos principais | Nicácio Arruda |
-| 01/09 | 1.1    | inclusão/modificação do tópico metas| Nicácio Arruda |
+| 27/08 | 1.0    | Inclusão dos tópicos principais | Nicácio Arruda |
+| 01/09 | 1.1    | Inclusão/modificação do tópico metas| Nicácio Arruda |
 | 02/09 | 1.2    | Reorganização da estrutura do documento, complementação de tópicos| Nicácio Arruda|
 | 05/09 | 1.3    | Finalização do documento| Nicácio Arruda|
 
 ###1. Introdução
-Este documento descreve as métricas que serão utilizadas no processo de desenvolvimento do projeto Jardim Botânico Web, bem como, as ferramentas utilizadas e as metas estabelecidas para o processo de medição
+Este documento descreve as métricas que serão utilizadas no processo de desenvolvimento do projeto Jardim Botânico Web, bem como, as ferramentas utilizadas e as metas estabelecidas para o processo de medição.
 
 
 ###2. Objetivos
-A qualidade do projeto é um ponto de extrema importância para seu sucesso. o monitoramento deste atributo deve ser realizado com extremo rigor. Por este motivo a equipe de Gerenciamento de Projeto deve elaborar um planejamento de todas as operações de medição e análise da qualidade. 
+A qualidade do projeto é um ponto de extrema importância para seu sucesso, o monitoramento deste atributo deve ser realizado com extremo rigor. Por esse motivo, a equipe de Gerenciamento de Projeto deve elaborar um planejamento de todas as operações de medição e análise da qualidade. 
 
 ###3. Metas
 ####3.1 Ferramenta
-Na definição das metas de medição, utilizou-se a ferramenta GQM. Esta ferramenta possui um modelo de medição em três níveis, Conceitual (Produtos, Processos), Operacional (Perguntas que direcionam o objeto de medição, e Quantitativo (Métricas propriamente ditas, medidas).
-Abrange definição de métricas direcionadas a métas, coleta  de dados, análise e interpretação e armazenamento das experiências para posteriormente serem utilizadas.
+Na definição das metas de medição, utilizou-se a ferramenta GQM. Essa ferramenta possui um modelo de medição em três níveis: Conceitual (Produtos, Processos), Operacional (Perguntas que direcionam o objeto de medição), e Quantitativo (Métricas propriamente ditas, medidas).
+Abrange definição de métricas direcionadas a metas, coleta  de dados, análise e interpretação e armazenamento das experiências para posteriormente serem utilizadas.
 
 ####3.2 Estabelecer Metas
 
-| Objeto: O que será analisado?                               | Analise                | Código                                                                                |   |
+| Objeto: O que será analisado?                               | Análise                | Código                                                                                |   |
 |-------------------------------------------------------------|------------------------|---------------------------------------------------------------------------------------|---|
-| Propósito: por que o objeto vai ser analisado?              | Finalidade de          | Avaliação e controle da qualidade do código                                           |   |
+| Propósito: Por que o objeto vai ser analisado?              | Finalidade de          | Avaliação e controle da qualidade do código                                           |   |
 | Qualidade do foco: propriedade do objeto que será analisado | No que diz respeito ao | Coesão e acoplamento, utilização de boas práticas de programação e número de defeitos |   |
 | Ponto de vista: quem vai utilizar os dados coletada         | Do ponto de vista do   | Equipe de gestão do projeto                                                           |   |
 | Ambiente: ambiente que se faz a análise                     | No sequinte contexto   | Projeto Jardim Botânico web                                                           |   |
