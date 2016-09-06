@@ -1,9 +1,10 @@
 ![](https://scontent.fbsb3-1.fna.fbcdn.net/v/t1.0-9/12088108_905510626194440_8421210906634398139_n.jpg?oh=28fe6ecf5b8d463c85a6ac760e56d40d&oe=583E3F90)
 
+# [Política de uso do repositório](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki/Pol%C3%ADtica-de-uso-do-repositório)
+
 ### Membros
 
 ####GPP
-
 Aluno | Matrícula
 --------- | ------:
 Adailson Pinho dos Santos|13/0140724
