@@ -81,7 +81,7 @@ A aplicação será codificada em camadas, ou seja, utilizará o modelo MVC (Mod
 ## 3. Metas e Restrições da Arquitetura
 
 >A aplicação web desenvolvida possui as seguintes restrições acerca da arquitetura:
->* Linguagem e Framework: a linguagem utilizada é o Ruby (versão 2.3.1) e o framework o Rails (versão 5.0.0.1).
+>* Linguagem e Framework: a linguagem utilizada é o Ruby (versão 2.3.0) e o framework o Rails (versão 5.0.0.1).
 >* Persistência de dados: o banco de dados utilizado é o MySQL (versão 14.14 Distribuição 5.5.50), que é relacional. Nele serão mantidos tanto os dados dos usuários como os dados utilizados por eles.
 >* Rede: a aplicação só pode ser utilizada se houver acesso a internet.
 >* Disponibilidade: deve-se evitar ao máximo que o sistema esteja fora do ar e que, quando quedas ocorrerem, durem o menor tempo possível.  Assim, a manutenção do sistema deve ser feita em horários que costumem ter menor fluxo de usuários.
