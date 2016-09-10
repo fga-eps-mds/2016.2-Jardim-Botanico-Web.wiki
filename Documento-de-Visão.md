@@ -72,7 +72,7 @@ ___
 
 
 ## 1. Introdução
-O presente documento tem por base a descrição do desenvolvimento de um projeto à serviço da sociedade, o [NOME DO PROJETO]. Serão explicitados os aspectos deste processo, seus pontos vitais e as técnicas utilizadas em sua execução, visando uma melhor definição do projeto de forma simplificada. O documento está organizado em 8 tópicos que visam uma melhor compreensão do leitor, sendo eles: introdução, posicionamento, descrição da parte interessada e do usuário, visão geral do produto, recursos do produto, restrições e intervalos de qualidade. Em todos os tópicos são abordados pontos cruciais para o desenvolvimento do projeto.
+O presente documento tem por base a descrição do desenvolvimento de um projeto à serviço da sociedade, o Jardim Botânico Web. Serão explicitados os aspectos deste processo, seus pontos vitais e as técnicas utilizadas em sua execução, visando uma melhor definição do projeto de forma simplificada. O documento está organizado em 8 tópicos que visam uma melhor compreensão do leitor, sendo eles: introdução, posicionamento, descrição da parte interessada e do usuário, visão geral do produto, recursos do produto, restrições e intervalos de qualidade. Em todos os tópicos são abordados pontos cruciais para o desenvolvimento do projeto.
 
 
 >### 1.1 Propósito
@@ -84,12 +84,12 @@ A finalidade do projeto é desenvolver uma aplicação web que atenda à socieda
 
 >### 1.2 Problema
 
->Não raro, questões ambientais e visitas a jardins botânicos são negligenciadas pela população. Em virtude da necessidade de um gerenciamento rápido e ágil das visitas e eventos do Jardim Botânico de Brasília, surgiu a proposta da aplicação [NOME DA APLICAÇÃO]. O objetivo é aumentar o interesse de visitantes ao JBB por meio da produção de uma plataforma que auxilie na gerência e na visibilidade do parque, além de estimular o senso crítico da população sobre a preservação ambiental
+>Não raro, questões ambientais e visitas a jardins botânicos são negligenciadas pela população. Em virtude da necessidade de um gerenciamento rápido e ágil das visitas e eventos do Jardim Botânico de Brasília, surgiu a proposta da aplicação Jardim Botânico Web. O objetivo é aumentar o interesse de visitantes ao JBB por meio da produção de uma plataforma que auxilie na gerência e na visibilidade do parque, além de estimular o senso crítico da população sobre a preservação ambiental
 
 
 >### 1.3 Escopo
 
->O site do Jardim Botânico de Brasília permite a visualização de todas as informações do espaço e também possui material de cunho educativo acerca do meio ambiente. O diferencial da [NOME DA APLICAÇÃO] está em sua interface mais interativa com o usuário, mapas com trilhas de localização e área para agendamento de visitas e eventos.
+>O site do Jardim Botânico de Brasília permite a visualização de todas as informações do espaço e também possui material de cunho educativo acerca do meio ambiente. O diferencial do Jardim Botânico Web está em sua interface mais interativa com o usuário, mapas com trilhas de localização e área para agendamento de visitas e eventos.
 
 
 ## 2. Posicionamento
@@ -117,7 +117,7 @@ Essa aplicação web busca auxiliar na visibilidade e no gerenciamento do Jardim
 >| Para | Jardim Botânico de Brasília |
 |------------|------------------------|
 | Que | necessita informar melhor a população sobre o seu funcionamento, suas atrações e seu caráter educativo. Também é necessária a organização eficiente de eventos e visitas para um maior proveito por parte do público |
-| O (nome do produto) | [DESCREVER O FUTURO NOME DO PRODUTO AQUI] |
+| O (nome do produto) | Jardim Botânico Web |
 | Que | é uma aplicação web |
 | Diferente do | atual site do Jardim Botânico de Brasília |
 | Nosso produto | apresenta mapas interativos que indicam as trilhas do Jardim Botânico de Brasília, suas informações locais, hidrográficas e fitofisionômicas, além de uma parte reservada para o agendamento de visitas e eventos |
@@ -140,7 +140,7 @@ Essa aplicação web busca auxiliar na visibilidade e no gerenciamento do Jardim
 >*Tabela 4: Tabela de resumo da parte envolvida*
 
 >| Nome | Descrição | Responsabilidades |
-|---|---|---|
+|-------|-----------|-------------------|
 | Equipe de programação | Alunos da disciplina de Metodologias de Desenvolvimento de Software e Gestão e Produção de Portfólios, graduandos em Engenharia de Software da Universidade de Brasília - Faculdade do Gama.| Desenvolvimento da aplicação web.|
 | Equipe de Gestão de Projeto | Alunos da disciplina de Gestão de Projeto Portfólio de Software graduandos em Engenharia de Software da Universidade de Brasília - Faculdade do Gama. | Gestão do projeto e da equipe de desenvolvimento. |
 
@@ -223,8 +223,8 @@ Essa aplicação web busca auxiliar na visibilidade e no gerenciamento do Jardim
 
 >*Tabela 9: Tabela das principais necessidades da parte do usuário*
 
->|ID|Necessidade | Prioridade | Preocupações | Proposta de Solução |Solução Atual|
-|---|---|---|---|---||
+>| ID | Necessidade | Prioridade | Preocupações | Proposta de Solução | Solução Atual |
+|-----|-------------|------------|--------------|---------------------|---------------|
 |P1N1| Gerenciar de forma eficaz os agendamentos do Jardim Botânico. | Alta | Perda de produtividade nas atividades executadas pelo Jardim Botânico de Brasília | Sistema de agendamento eletrônico com interfaces para o gerente e o usuário solicitante.|Ligações telefônicas e agendamento por papel ou planilha eletrônica.|
 |P1N2| Criar visibilidade dos atrativos do Jardim Botânico de Brasília com elementos de educação ambiental. | Média | Falta de conhecimento dos atrativos do Jardim Botânico de Brasília, o que ocasiona eventuais problemas para a equipe | Site informativo do Jardim Botânico de Brasília | Um sistema com mapas interativos e informações sobre as características do Jardim Botânico |
 
@@ -233,7 +233,7 @@ Essa aplicação web busca auxiliar na visibilidade e no gerenciamento do Jardim
 
 
 >>### 3.7.1 Site atual do Jardim Botânico de Brasília
-A aplicação web do Jardim Botânico de Brasília apresenta caráter informativo, institucional e educativo. Entretanto, carente de efetividade no agendamento de eventos e visitas.  O principal diferencial da [NOME DA APLICAÇÃO] será um mapa interativo e um maior suporte para agendamentos de visitas e eventos.
+A aplicação web do Jardim Botânico de Brasília apresenta caráter informativo, institucional e educativo. Entretanto, carente de efetividade no agendamento de eventos e visitas.  O principal diferencial do Jardim Botânico Web será um mapa interativo e um maior suporte para agendamentos de visitas e eventos.
 
 
 ## 4. Visão Geral do Produto
