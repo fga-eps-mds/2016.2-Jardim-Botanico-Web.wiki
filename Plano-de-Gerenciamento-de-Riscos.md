@@ -1,10 +1,12 @@
 ## Plano de Gerenciamento de Riscos
-## Versão <1.0>
+## Versão <1.2>
 ### Histórico de Versões
 
 | Data  | Versão | Descrição                          | Responsável     |
 |-------|--------|------------------------------------|-----------------|
 | 27/08 | 1.0    | Finalização e revisão do documento | Gustavo Moreira |
+| 03/09 | 1.1    | Revisão do documento | Gustavo Moreira |
+| 08/09 | 1.2    | Adição da EAR | Gustavo Moreira |
 
 ## 1. Introdução
 
