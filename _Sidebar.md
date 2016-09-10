@@ -27,7 +27,7 @@
 
 [Plano de Gerenciamento de Riscos](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki/Plano-de-Gerenciamento-de-Riscos)
 
-[Plano de Gerenciamento de Tempo]()
+[Plano de Gerenciamento de Tempo](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Plano-de-Gerenciamento-de-Tempo)
 
 ***
 
