@@ -59,7 +59,7 @@ ___
 
 >### 1.2 Escopo
 
->O escopo tem o objetivo de descrever e apresentar tudo aquilo que está sendo abordado nesse documento, como apresentar as representações da arquitetura, visão do casos de uso, visão do sistema em todo (lógico) e os demais tópicos relacionados a aplicação [NOME DO PROJETO].
+>O escopo tem o objetivo de descrever e apresentar tudo aquilo que está sendo abordado nesse documento, como apresentar as representações da arquitetura, visão do casos de uso, visão do sistema em todo (lógico) e os demais tópicos relacionados a aplicação Jardim Botânico Web.
 
 
 >### 1.3 Visão Geral
