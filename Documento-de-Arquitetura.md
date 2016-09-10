@@ -105,18 +105,25 @@ A aplicação será codificada em camadas, ou seja, utilizará o modelo MVC (Mod
 
 >### 4.2 Especificação de Caso de Uso
 
->* **Manter Usuário:** Permite ao usuário criar, visualizar, alterar e remover um cadastro feito.  
-* **Solicitar Visita:** Permite ao usuário solicitar o agendamento de uma visita ao Jardim Botânico.  
-* **Cancelar Visita:** Permite ao usuário cancelar uma visita previamente agendada ao Jardim Botânico.  
-* **Solicitar Evento:** Permite ao usuário solicitar o agendamento de um evento ao Jardim Botânico.  
-* **Cancelar Evento:** Permite ao usuário cancelar um evento previamente agendado no Jardim Botânico.  
-* **Confirmar Agendamento de Visita:** Permite ao funcionário confirmar pedidos de agendamento de visitas feitos por usuários cadastrados.  
-* **Confirmar Agendamento de Evento:** Permite ao funcionário confirmar pedidos de agendamento de eventos feitos por usuários cadastrados.  
-* **Recusar Agendamento de Visita:** Permite ao funcionário recusar pedidos de agendamento de visitas feitos por usuários cadastrados.  
-* **Recusar Agendamento de Evento:** Permite ao funcionário recusar pedidos de agendamento de eventos feitos por usuários cadastrados.  
-* **Cancelar Agendamento de Visita:** Permite ao funcionário cancelar pedidos de agendamento de visitas feitos por usuários cadastrados, depois que já foram confirmados.
-* **Cancelar agendamento de evento:** Permite ao funcionário cancelar pedidos de agendamento de eventos feitos por usuários cadastrados, depois que já foram confirmados.
-* **Visualizar agendamentos:** Permite ao funcionário visualizar agendamentos de visitas ou eventos já confirmados ou solicitados.
+>| ID | Casos de uso |
+|----|-----------------|
+| C1UC1 | Solicitar visita |
+| C1UC2 | Cancelar solicitação visita |
+| C1UC3 | Confirmar agendamento de visita	 |
+| C1UC4 | Recusar agendamento de visita |
+| C1UC5 | Cancelar agendamento de visita |
+| C2UC6| Solicitar evento |
+| C2UC7| Cancelar solicitação de evento |
+| C2UC8| Confirmar agendamento de evento |	
+| C2UC9| Recusar agendamento de evento |	
+| C2UC10| Cancelar agendamento de evento |	
+| C1C2UC11| Visualizar agendamentos |	
+| C3UC12| Interagir com mapa de trilhas |	
+| C3UC13| Interagir com mapa de hidrografia |	
+| C3UC14| Interagir com mapa da vegetação |	
+| C4UC15| Interagir com mapa de espaços JBB |
+| C1C2UC16| Manter usuário |	
+	
 
 
 ## 5. Visão Lógica
