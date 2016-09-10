@@ -27,7 +27,7 @@ ___
 
 ####   [11 C1C2UC11 - Visualizar agendamentos](#11-c1c2uc11---visualizar-agendamentos-1)
 
-####   [12 C3UC12 - Manter Usuário](#12-c3uc12---manter-usuário-1)
+####   [12 C1C2UC16 - Manter Usuário](#12-c3uc12---manter-usuário-1)
 ___
 
 ## 1. C1UC1 - Solicitar Visita
@@ -150,7 +150,7 @@ ___
 |**Pós-condições**|Cadastra o usuário com sucesso no banco de dados. O sistema exibirá a seguinte mensagem: “Cadastro efetuado com sucesso.”|
 
 
-## 12. C3UC12 - Manter Usuário
+## 12. C1C2UC16 - Manter Usuário
 
 |**Caso de Teste**|TC15 - Cadastrar o Usuário com informações invalidas.|
 |---|---||
