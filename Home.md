@@ -7,17 +7,17 @@
 ####GPP
 Aluno | Matrícula
 --------- | ------:
-Adailson Pinho dos Santos|13/0140724
-Daniel Lucas Assunção Teles|12/0114411
-Gustavo Moreira Nascimento Araujo|11/0061250
-João Paulo Alves Ferreira|10/0013929
-Nicácio Arruda Bezerra Neto|13/0015857
+Adailson Pinho dos Santos|13/0140724|adailson2@gmail.com|
+Daniel Lucas Assunção Teles|12/0114411|danieelteles@gmail.com|
+Gustavo Moreira Nascimento Araujo|11/0061250|gustavomn93@gmail.com|
+João Paulo Alves Ferreira|10/0013929|iamferreirajp@gmail.com|
+Nicácio Arruda Bezerra Neto|13/0015857|nicacionetobsb@gmail.com|
 
 ####MDS
 Aluno | Matrícula
 --------- | ------:
-Bernardo Henrique Rosa Lima|14/0131973
-Diego Barbosa da Mota França|14/0136355
-Isaque Alves de Lima|14/0144544
-João Henrique Egewarth|14/0145575
-Mariana de Souza Mendes|14/0154027
+Bernardo Henrique Rosa Lima|14/0131973|bernardohrl.trabalho@gmail.com|
+Diego Barbosa da Mota França|14/0136355|diegobmf@gmail.com|
+Isaque Alves de Lima|14/0144544|alvesisaque838.ia@gmail.com|
+João Henrique Egewarth|14/0145575|egewarth@gmail.com|
+Mariana de Souza Mendes|14/0154027|mare.s.mendes@gmail.com|
