@@ -6,7 +6,7 @@
 
 ####GPP
 Aluno | Matrícula | E-mail
---------- | ------ | -------:
+--------- | ------ | -------
 Adailson Pinho dos Santos|13/0140724|adailson2@gmail.com|
 Daniel Lucas Assunção Teles|12/0114411|danieelteles@gmail.com|
 Gustavo Moreira Nascimento Araujo|11/0061250|gustavomn93@gmail.com|
@@ -15,7 +15,7 @@ Nicácio Arruda Bezerra Neto|13/0015857|nicacionetobsb@gmail.com|
 
 ####MDS
 Aluno | Matrícula | E-mail
---------- | ------ | -------:
+--------- | ------ | -------
 Bernardo Henrique Rosa Lima|14/0131973|bernardohrl.trabalho@gmail.com|
 Diego Barbosa da Mota França|14/0136355|diegobmf@gmail.com|
 Isaque Alves de Lima|14/0144544|alvesisaque838.ia@gmail.com|
