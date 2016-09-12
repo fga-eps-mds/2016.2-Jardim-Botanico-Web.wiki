@@ -88,6 +88,8 @@ Prioridade:
 
 ## 6.  Monitoração e Controle dos Riscos
 
+Com base na plataforma, obtemos a seguinte tabela para o monitoramento e controle dos riscos, a qual pode ser consultada através do link do cronograma.
+
 | Riscos                                                      | Resposta                                                                                                                                                                                                                                                                                            | Causa                                                                                            | Probabilidade | Impacto      | Prioridade   |
 |-------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|---------------|--------------|--------------|
 | Desistência de membros da equipe                            | Divir atividades entre os membros restantes                                                                                                                                                                                                                                                         | Carga horária elevada do curso                                                                   | Frequente     | Significante | Ação urgente |
