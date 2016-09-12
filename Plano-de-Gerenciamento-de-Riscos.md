@@ -71,20 +71,13 @@ Probabilidade:
 
 Probabilidade x Risco:
 
-| Probabilidade x Risco |       | Impacto |      |
+| Probabilidade x Impacto |       | Impacto |      |
 |-----------------------|-------|---------|------|
 | Probabilidade         | Baixo | Médio   | Alto |
 | Baixo                 | 25    | 50      | 75   |
 | Médio                 | 50    | 100     | 150  |
 | Alto                  | 75    | 150     | 225  |
 
-Prioridade:
-
-| Prioridade | Intervalo | Ação      |
-|------------|-----------|-----------|
-| Baixo      | 0 - 10    | Aceitação |
-| Médio      | 10 - 20   | Atuação   |
-| Alto       | 20 - 30   | Prevenção |
 
 ## 6.  Monitoração e Controle dos Riscos
 
