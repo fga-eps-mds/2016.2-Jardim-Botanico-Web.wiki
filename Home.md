@@ -10,7 +10,7 @@ Aluno | Matrícula | E-mail |  Github
 Adailson Pinho dos Santos|13/0140724|adailson2@gmail.com|
 Daniel Lucas Assunção Teles|12/0114411|danieelteles@gmail.com|
 Gustavo Moreira Nascimento Araujo|11/0061250|gustavomn93@gmail.com|
-João Paulo Alves Ferreira|10/0013929|iamferreirajp@gmail.com|
+João Paulo Alves Ferreira|10/0013929|iamferreirajp@gmail.com|[@iamferreirajp](https://github.com/iamferreirajp)
 Nicácio Arruda Bezerra Neto|13/0015857|nicacionetobsb@gmail.com|
 
 ####MDS
