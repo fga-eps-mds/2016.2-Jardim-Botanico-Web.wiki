@@ -96,7 +96,7 @@ A aplicação será codificada em camadas, ou seja, utilizará o modelo MVC (Mod
 
 >### 4.1 Atores
 
->![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img923/7123/0snx5F.png)
+>![Imagem não carregada, por favor verifique sua conexão com a internet](https://imagizer.imageshack.us/v2/1063x601q90/922/rzKKoF.png)
 
 >* **Usuário do Jardim Botânico Web:** Representa um usuário visitante que possui um cadastro no site onde ele passa a ter acesso ao agendamento de visitas, enviar fotos e ver e editar seu perfil, alem de poder visitar as demais áreas do site como: mapa interativo, espaços JBB e informações e estudos à respeito da hidrografia e educação ambiental.
 >* **Usuário Cadastrado na Aplicação:** Representa um usuário visitante que não realizou nenhum tipo de cadastro com o site e tem acesso à página de cadastro, mapa interativo, espaços JBB e informações e estudos à respeito da hidrografia e educação ambiental.
@@ -138,11 +138,11 @@ A aplicação será codificada em camadas, ou seja, utilizará o modelo MVC (Mod
 >### 5.2 Pacote de Design Significativos do Ponto de Vista da Arquitetura
 
 
->>### 5.2.1 Data Base(Banco de Dados)
+>>### 5.2.1 Data Base (Banco de Dados)
 
 >>No projeto, utilizaremos o banco de dados MySql. O qual englobará dados dos usuários e informações sobre o local. Tais como: trilhas, hidrografia, vegetação, espaços especiais do parque e agendamento de visitas.
 
->>![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img924/6883/u7Znuf.png)
+>>![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img923/6389/ZfKRCs.png)
 
 
 >>### 5.2.2 Views
@@ -155,9 +155,14 @@ A aplicação será codificada em camadas, ou seja, utilizará o modelo MVC (Mod
 >>### 5.2.3 Models
 
 >>Na Model se encontra todos os dados que foram abstraídos do mundo real e responsável por sua manipulação (inserção, edição e remoção), além de também ser encarregado das validações.
->>As ligações abaixo representam que uma classe utilizará de algum atributo outra, como o evento que nele terá o código do Id do usuário e os espaços do Jardim Botânico que irão utilizar.
+>>As ligações abaixo representam que uma classe utilizará de algum atributo outra, como o evento que nele terá o código do Id do usuário e os espaços do Jardim Botânico que irão utilizar. <br />
+>>As ligações abaixo representam: <br />
++ Associação Simples: Entre “Hydrography” e “Trail” há uma relação de contribuição dos dados de da primeira com a última. <br />
++ Associação de Agregação: Entre “Trail” e “Visitation”  há uma relação de parte em um todo, em que a primeira é parte que compõe a segunda. <br />
++ Associação de Composição: Entre “User” e “Visitation” há relação de dependência, onde a segunda não pode existir sem a primeira.	
 
->>![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img921/1434/OZJymN.jpg)
+
+>>![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img923/3588/Q0w9k6.png)
 
 
 >>### 5.2.4 Controlers
@@ -165,7 +170,7 @@ A aplicação será codificada em camadas, ou seja, utilizará o modelo MVC (Mod
 >>A controller define os metodos que representam as funcionalidades da aplicação. Na arquitetura definida pelo ruby cada controller tem uma view correspondente. Cada controller manipula os dados antes dos mesmos serem enviados para a view ou para o banco de dados.
 
 
->>![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img924/998/MfnRVr.png)
+>>![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img921/2598/12s39T.png)
 
 
 
