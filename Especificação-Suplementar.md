@@ -11,7 +11,7 @@ ___
 ###   [1. Introdução ](#1-introdução-1)
 >####   [1.1 Finalidade ](#11-finalidade-1)
 >####   [1.2 Escopo ](#12-escopo-1)
->####   [1.3 Definições, Acrônimos e Abreviações	](#13-definições--acrônimos-e-abreviações-1)
+>####   [1.3 Definições, Acrônimos e Abreviações ](#13-definições--acrônimos-e-abreviações-1)
 >####   [1.4 Referências ](#14-referências-1)
 
 ###   [2. Funcionalidade ](#2-funcionalidade-1)
