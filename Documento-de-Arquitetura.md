@@ -11,6 +11,7 @@
 | 1.0.6 | 23/08/2016 | Intervalos de Confiança | Isaque Alves, João Henrique |
 | 1.0.7 | 23/08/2016 | Alteração Visão Logica e Casos de Uso | Bernardo Henrique, Diego França, Isaque Alves, João Henrique, Mariana Mendes |
 | 1.1.0 | 24/08/2016 | Adaptação dos Documentos para a Wiki | João Henrique |
+| 1.2.0 | 24/08/2016 | Atualização do Documento | Bernardo Henrique |
 
 
 
