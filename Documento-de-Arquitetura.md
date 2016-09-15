@@ -5,11 +5,11 @@
 | 1.0.0 | 20/08/2016 | Criação do Documento e Sumário | Isaque Alves, Mariana Mendes |
 | 1.0.1 | 22/08/2016| Introdução e Representação da Arquitetura | Mariana Mendes |
 | 1.0.2 | 22/08/2016 | Alteração na Introdução | Diego França |
-| 1.0.3 | 22/08/2016 | Metas e Restições da Arquitetura | Bernardo Henrique, Isaque Alves, João Henrique, Mariana Mendes |
+| 1.0.3 | 22/08/2016 | Metas e Restrições da Arquitetura | Bernardo Henrique, Isaque Alves, João Henrique, Mariana Mendes |
 | 1.0.4 | 22/08/2016 | Visão Geral de Casos de Uso | Isaque Alves, João Henrique |
 | 1.0.5 | 22/08/2016 | Visão Lógica | Mariana Mendes |
 | 1.0.6 | 23/08/2016 | Intervalos de Confiança | Isaque Alves, João Henrique |
-| 1.0.7 | 23/08/2016 | Alteração Visão Logica e Casos de Uso | Bernardo Henrique, Diego França, Isaque Alves, João Henrique, Mariana Mendes |
+| 1.0.7 | 23/08/2016 | Alteração Visão Lógica e Casos de Uso | Bernardo Henrique, Diego França, Isaque Alves, João Henrique, Mariana Mendes |
 | 1.1.0 | 24/08/2016 | Adaptação dos Documentos para a Wiki | João Henrique |
 | 1.2.0 | 24/08/2016 | Atualização do Documento | Bernardo Henrique |
 
@@ -55,26 +55,26 @@ ___
 
 >### 1.1 Finalidade
 
->Este documento tem como objetivo apresentar uma visão geral da arquitetura do software que está sendo desenvolvido nesse projeto. A finalidade é pegar e comunicar as decisões arquiteturais tomadas em relação ao software, tais como características da organização do sistema, da portabilidade, da confiabilidade e o desenho relacionado, ajudando assim a guiar os desenvolvedores a construir essa aplicação.
+>O presente documento tem como objetivo apresentar uma visão geral da arquitetura do software a ser desenvolvido neste projeto. A finalidade é expôr as decisões arquiteturais tomadas em relação ao software, tais como características da organização do sistema, da portabilidade, da confiabilidade e o desenho relacionado, guiando os desenvolvedores na construção da aplicação.
 
 
 >### 1.2 Escopo
 
->O escopo tem o objetivo de descrever e apresentar tudo aquilo que está sendo abordado nesse documento, como apresentar as representações da arquitetura, visão do casos de uso, visão do sistema em todo (lógico) e os demais tópicos relacionados a aplicação Jardim Botânico Web.
+>O escopo tem o objetivo de descrever e apresentar as representações da arquitetura, a visão dos casos de uso, a visão do sistema em todo (lógico) e os demais tópicos relacionados à aplicação Jardim Botânico Web.
 
 
 >### 1.3 Visão Geral
 
->Este documento apresenta as diferentes visões do documento. Elas são introdução, representação da arquitetura, metas e restrições, casos de uso, visão de arquitetura (lógica) e referências.
+>Este documento apresenta as diferentes visões do documento. São elas: introdução, representação da arquitetura, metas e restrições, casos de uso, visão de arquitetura (lógica) e referências.
 
 ## 2. Representação Arquitetural
 
-A aplicação será codificada em camadas, ou seja, utilizará o modelo MVC (Model-View-Controller). Desta forma, alterações feitas no layout não afetam a manipulação de dados, e estes poderão ser reorganizados sem alterar naquele.
+A aplicação será codificada em camadas, ou seja, utilizará o modelo MVC (Model-View-Controller). Desta forma, alterações feitas no layout não afetam a manipulação de dados e estes poderão ser reorganizados sem alterar aquele.
 
 
 >![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img923/1828/MWvDax.png)
 
->* Model: É responsável pelo armazenamento dos dados, assim como a  validação e manipulação deles.
+>* Model: É responsável pelo armazenamento dos dados, assim como sua validação e manipulação.
 >* View: A camada de interação com o usuário e também de exibição de dados.
 >* Controller: É responsável por receber todas as requisições do usuário. Seus métodos, chamados actions, são responsáveis pela página, controlando qual model usar e qual view será mostrado ao usuário.
 
@@ -84,9 +84,9 @@ A aplicação será codificada em camadas, ou seja, utilizará o modelo MVC (Mod
 >A aplicação web desenvolvida possui as seguintes restrições acerca da arquitetura:
 >* Linguagem e Framework: a linguagem utilizada é o Ruby (versão 2.3.0) e o framework o Rails (versão 5.0.0.1).
 >* Persistência de dados: o banco de dados utilizado é o MySQL (versão 14.14 Distribuição 5.5.50), que é relacional. Nele serão mantidos tanto os dados dos usuários como os dados utilizados por eles.
->* Rede: a aplicação só pode ser utilizada se houver acesso a internet.
->* Disponibilidade: deve-se evitar ao máximo que o sistema esteja fora do ar e que, quando quedas ocorrerem, durem o menor tempo possível.  Assim, a manutenção do sistema deve ser feita em horários que costumem ter menor fluxo de usuários.
->* Comunicação com o usuário: para a comunicação com o usuário a interface utilizada é simples e de fácil acesso ao usuário. Esta interface deve se comportar adequadamente em independente da forma de acesso: navegador, celulares ou tablet.
+>* Rede: a aplicação só pode ser utilizada se houver acesso à internet.
+>* Disponibilidade: deve-se evitar ao máximo que o sistema esteja fora do ar e garantir que, no caso de quedas, estas durem o menor tempo possível.  Assim, a manutenção do sistema deve ser feita em horários que costumam ter menor fluxo de usuários.
+>* Comunicação com o usuário: A interface utilizada é simples e de fácil acesso ao usuário. A mesma deve se comportar adequadamente independente da forma de acesso: navegador, celulares ou tablet.
 >* Organização: com o uso de um sistema de agendamento, os funcionários do Jardim Botânico podem administrar melhor visitas e eventos.
 
 
@@ -99,9 +99,9 @@ A aplicação será codificada em camadas, ou seja, utilizará o modelo MVC (Mod
 
 >![Imagem não carregada, por favor verifique sua conexão com a internet](https://imagizer.imageshack.us/v2/1063x601q90/922/rzKKoF.png)
 
->* **Usuário do Jardim Botânico Web:** Representa um usuário visitante que possui um cadastro no site onde ele passa a ter acesso ao agendamento de visitas, enviar fotos e ver e editar seu perfil, alem de poder visitar as demais áreas do site como: mapa interativo, espaços JBB e informações e estudos à respeito da hidrografia e educação ambiental.
->* **Usuário Cadastrado na Aplicação:** Representa um usuário visitante que não realizou nenhum tipo de cadastro com o site e tem acesso à página de cadastro, mapa interativo, espaços JBB e informações e estudos à respeito da hidrografia e educação ambiental.
->* **Funcionário do Jardim Botânico Web :** Representa um usuário que tem acesso usuários que agendaram visitas, cancelar as visitas ou confirmar com o visitante.
+>* **Usuário do Jardim Botânico Web:** Representa um usuário visitante que possui um cadastro no site que o permite ter acesso ao agendamento de visitas, enviar fotos, ver e editar seu perfil, além de poder visitar as demais áreas do site como: mapa interativo, espaços JBB e informações a respeito da hidrografia e educação ambiental.
+>* **Usuário Cadastrado na Aplicação:** Representa um usuário visitante que não realizou nenhum tipo de cadastro no site e que tem acesso à página de cadastro, ao mapa interativo, espaços JBB e informações a respeito da hidrografia e educação ambiental.
+>* **Funcionário do Jardim Botânico Web :** Representa um usuário que tem acesso aos usuários agendados e pode confirmar ou cancelar as visitas.
 
 
 >### 4.2 Especificação de Caso de Uso
@@ -136,30 +136,30 @@ A aplicação será codificada em camadas, ou seja, utilizará o modelo MVC (Mod
 >![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img922/352/azXqoV.png)
 
 
->### 5.2 Pacote de Design Significativos do Ponto de Vista da Arquitetura
+>### 5.2 Pacote de Design Significativo do Ponto de Vista da Arquitetura
 
 
 >>### 5.2.1 Data Base (Banco de Dados)
 
->>No projeto, utilizaremos o banco de dados MySql. O qual englobará dados dos usuários e informações sobre o local. Tais como: trilhas, hidrografia, vegetação, espaços especiais do parque e agendamento de visitas.
+>>No projeto, será utilizado o banco de dados MySql, o qual englobará dados dos usuários e informações sobre o local, tais como: trilhas, hidrografia, vegetação, espaços especiais do parque e agendamento de visitas.
 
 >>![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img923/6389/ZfKRCs.png)
 
 
 >>### 5.2.2 Views
 
->>A View é composta por 5 pastas, sendo cada uma delas responsável por uma área da interação com os usuários, alem de ser implementadas usando o framework Rails e JavaScript.
+>>A View é composta por 5 pastas, sendo cada uma delas responsável por uma área da interação com os usuários, além de serem implementadas usando o framework Rails e JavaScript.
 
 >>![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img924/9302/CZpGJr.png)
 
 
 >>### 5.2.3 Models
 
->>Na Model se encontra todos os dados que foram abstraídos do mundo real e responsável por sua manipulação (inserção, edição e remoção), além de também ser encarregado das validações.
+>>Na Model se encontram todos os dados que foram abstraídos do mundo real. Ela é responsável pela manipulação (inserção, edição e remoção), além de também ser encarregada pelas validações.
 >>As ligações abaixo representam que uma classe utilizará de algum atributo outra, como o evento que nele terá o código do Id do usuário e os espaços do Jardim Botânico que irão utilizar. <br />
 >>As ligações abaixo representam: <br />
-+ Associação Simples: Entre “Hydrography” e “Trail” há uma relação de contribuição dos dados de da primeira com a última. <br />
-+ Associação de Agregação: Entre “Trail” e “Visitation”  há uma relação de parte em um todo, em que a primeira é parte que compõe a segunda. <br />
++ Associação Simples: Entre “Hydrography” e “Trail” há uma relação de contribuição dos dados da primeira com a última. <br />
++ Associação de Agregação: Entre “Trail” e “Visitation”  há uma relação da parte em um todo, em que a primeira compõe a segunda. <br />
 + Associação de Composição: Entre “User” e “Visitation” há relação de dependência, onde a segunda não pode existir sem a primeira.	
 
 
@@ -168,7 +168,7 @@ A aplicação será codificada em camadas, ou seja, utilizará o modelo MVC (Mod
 
 >>### 5.2.4 Controlers
 
->>A controller define os metodos que representam as funcionalidades da aplicação. Na arquitetura definida pelo ruby cada controller tem uma view correspondente. Cada controller manipula os dados antes dos mesmos serem enviados para a view ou para o banco de dados.
+>>A controller define os métodos que representam as funcionalidades da aplicação. Na arquitetura definida pelo ruby cada controller tem uma view correspondente. Cada controller manipula os dados antes dos mesmos serem enviados para a view ou para o banco de dados.
 
 
 >>![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img921/2598/12s39T.png)
