@@ -156,7 +156,7 @@ A aplicação será codificada em camadas, ou seja, utilizará o modelo MVC (Mod
 >>### 5.2.3 Models
 
 >>Na Model se encontram todos os dados que foram abstraídos do mundo real. Ela é responsável pela manipulação (inserção, edição e remoção), além de também ser encarregada pelas validações.
->>As ligações abaixo representam que uma classe utilizará de algum atributo outra, como o evento que nele terá o código do Id do usuário e os espaços do Jardim Botânico que irão utilizar. <br />
+>>As ligações abaixo representam como uma classe pode utilizar o atributo de outra. Por exemplo, o evento terá o código do ID do usuário e os espaços do Jardim Botânico que irá utilizar. <br />
 >>As ligações abaixo representam: <br />
 + Associação Simples: Entre “Hydrography” e “Trail” há uma relação de contribuição dos dados da primeira com a última. <br />
 + Associação de Agregação: Entre “Trail” e “Visitation”  há uma relação da parte em um todo, em que a primeira compõe a segunda. <br />
