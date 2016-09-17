@@ -1,5 +1,5 @@
 ##Plano de Gerenciamento de Requisitos
-###Versão <1.6>
+###Versão <1.7>
 
 ###Histórico de Revisões
 | Data  | Versão | Descrição                       | Responsável    |
@@ -11,7 +11,7 @@
 | 31/08 | 1.4    | Gerenciamento de requisitos, mudanças e marcos | João Paulo |
 | 31/08 | 1.5    | Definição dos atributos de requisitos | João Paulo |
 | 31/08 | 1.6    | Configuração do sumário | João Paulo |
-
+| 17/09 | 1.7    | Adição das matrizes | João Paulo |
 
 ##Sumário
 #### [1. Introdução](#1-introdução-1)
@@ -131,6 +131,7 @@ Para o efetivo gerenciamento dos requisitos durante o desenvolvimento da primeir
 #####3.2.3 Matriz de rastreabilidade dos requisitos<a name="matrizrastreabilidade"></a>
 ![Matriz de rastreabilidade](http://i.imgur.com/MLrryz0.jpg)
 
+A planilha pode ser conferida em detalhes através do link [Matrizes de requisitos].(https://docs.google.com/spreadsheets/d/1pVrEt4H-Hff6P6yfzuY55twsUEHAr1WYElj2d4ngiZ0/edit#gid=0)
 ####3.3 Atributos<a name="atributos"></a>
 #####3.3.1 Atributos de Requisitos Funcionais (Casos de Uso)<a name="atributosrf"></a>
 Os atributos dos requisitos são as propriedades inerentes a estes. Capturam informações importantes que são utilizadas para uma melhor gerência de requisitos e de projeto.
