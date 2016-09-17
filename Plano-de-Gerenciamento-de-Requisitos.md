@@ -31,8 +31,12 @@
 >###### [3.1.3 Definição das características](#caracteristicas)
 >###### [3.1.4 Definição dos casos de uso](#casosdeuso)
 >##### [3.2 Rastreabilidade](#rastreabilidade)
+>###### [3.2.1 Árvore de rastreabilidade](#arvorerastreabilidade)
+>###### [3.2.2 Matriz de dependências](#dependenciareq)
+>###### [3.2.3 Matriz de rastreabilidade de requisitos](#matrizrastreabilidade)
 >##### [3.3 Atributos](#atributos)
 >###### [3.3.1 Atributos de Requisitos Funcionais (Casos de Uso)](#atributosrf)
+>###### [3.3.2 Matriz de atributos dos requisitos](#matrizatributos)
 >##### [3.4 Gerenciamento de Mudanças de Requisitos e fluxos de trabalho](#gerenciamentodemudancas)
 
 #### [4. Marcos](#4-marcos-1)
@@ -116,8 +120,16 @@ Para o efetivo gerenciamento dos requisitos durante o desenvolvimento da primeir
 | C4UC15| Interagir com mapa de espaços JBB |
 | C1C2UC16| Manter usuário |	
 	
-####3.2 Árvore de Rastreabilidade<a name="rastreabilidade"></a>
+####3.2 Rastreabilidade<a name="rastreabilidade"></a>
+
+#####3.2.1 Árvore de rastreabilidade<a name="arvorerastreabilidade"></a>
 ![Árvore de Rastreabilidade](http://i.imgur.com/YE3VVSv.png)
+
+#####3.2.2 Matriz de dependência dos requisitos<a name="dependenciareq"></a>
+![Matriz de dependência dos requisitos](http://i.imgur.com/HWNgMd7.png)
+
+#####3.2.3 Matriz de rastreabilidade dos requisitos<a name="matrizrastreabilidade"></a>
+![Matriz de rastreabilidade](http://i.imgur.com/MLrryz0.jpg)
 
 ####3.3 Atributos<a name="atributos"></a>
 #####3.3.1 Atributos de Requisitos Funcionais (Casos de Uso)<a name="atributosrf"></a>
@@ -154,7 +166,10 @@ Para os atributos descritos acima foram definidos os valores que cada um pode as
 |-------|-----------|
 | Alta | Indica que o requisito possui alto nível de dificuldade, exigindo um grande nível de esforço para sua implementação |
 | Média | Indica que o requisito possui um relativo nível de dificuldade, exigindo um nível moderado de esforço para sua implementação |
-| Baixa | Indica que o requisito possui um baixo nível de dificuldade, exigindo um baixo nível de esforço para sua implementação |
+| B[img]aixa | Indica que o requisito possui um baixo nível de dificuldade, exigindo um baixo nível de esforço para sua implementação |
+
+#####3.3.2 Matriz de atributos dos requisitos<a name="matrizatributos"></a>
+![Matriz de atributos dos requisitos](http://i.imgur.com/fFM3RPW.png)
 
 ####3.4 Gerenciamento de Mudanças de Requisitos e fluxos de trabalho<a name="gerenciamentodemudancas"></a>
 
