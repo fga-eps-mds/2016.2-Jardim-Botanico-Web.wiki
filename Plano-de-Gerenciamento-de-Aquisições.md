@@ -22,6 +22,7 @@ Para adquirir um bem ou serviço, é necessário que seja acordado entre a equip
 |-------------|--------|-------|------------|---------------|
 | Notebook | Macbook Pro Retina 13.1 polegadas | R$ 15.399,00 | Apple Brasil | Ferramenta sem a qual não seria possível documentar e/ou desenvolver o projeto. |
 | | DELL Inspirion 3421 14.0 polegadas | R$ 2.500,00 | DELL |
+| | Samsung Ativ Book 4 | R$ 2.000,00 | Samsung |
 | | Acer Aspire V5-471-6888 | R$ 1.300,00 | Acer |
 | | HP Elitebook 240 14.0 polegadas | R$ 1.700,00 | HP |
 | | Dell Inspiration 14 3000 | R$ 1.900,00 | DELL |
