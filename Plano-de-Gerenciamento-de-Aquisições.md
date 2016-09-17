@@ -32,4 +32,4 @@ Para adquirir um bem ou serviço, é necessário que seja acordado entre a equip
 | | Toshiba P155 | 1600 | Toshiba |
 | Transporte | Transporte público | R$ 16,00/dia | | Como a reunião será em um espaço locado, se faz necessário incluir os gastos com transporte. |
 | Locação de espaço | Sala de reuniões | R$ 650,00/dia | | É necessário um espaço que comporte toda a equipe e tenha uma infra-estrutura adequada para a reunião. O espaço conta com internet e energia elétrica, o custo de ambos está incluso no valor da diária. |
-| Custos: | Notebooks: R$ 44.698,00 | Transporte: R$ 2.560,00 | Espaço R$ 10.400,00 | TOTAL: R$ 57.658,00 |
+| Custos: | Notebooks: R$ 46.698,00 | Transporte: R$ 2.560,00 | Espaço R$ 10.400,00 | TOTAL: R$ 59.658,00 |
