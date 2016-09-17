@@ -143,7 +143,7 @@ A aplicação será codificada em camadas, ou seja, utilizará o modelo MVC (Mod
 
 >>No projeto, será utilizado o banco de dados MySql, o qual englobará dados dos usuários e informações sobre o local, tais como: trilhas, hidrografia, vegetação, espaços especiais do parque e agendamento de visitas.
 
->>![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img924/7659/QVtDhB.png)
+>>![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img923/4298/HXKzlW.png)
 
 
 >>### 5.2.2 Views
