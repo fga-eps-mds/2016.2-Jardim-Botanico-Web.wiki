@@ -10,7 +10,7 @@ Para a definição das atividades foi utilizado o UP como referência, portanto,
 ### 3.	Papeis e Responsabilidades
 Para cada atividade há um membro responsável para a execução da tarefa e outro membro que garante a execução da mesma. Em alguns casos, há mais de um membro responsável pela a execução da atividade.  
 ### 4.	Cronograma
-![](https://camo.githubusercontent.com/72ccc40b4a96c994f02ab685d385196853aa130e/68747470733a2f2f75706c6f61646465696d6167656e732e636f6d2e62722f696d616765732f3030302f3730332f3839382f6f726967696e616c2f43726f6e6f6772616d612e706e673f31343732343939363136)
+![](https://s21.postimg.io/hwcit8vp3/Cronograma.png)
 ### 5.	Gráfico de Gantt
 
 ### 6.	Controle de Mudanças
