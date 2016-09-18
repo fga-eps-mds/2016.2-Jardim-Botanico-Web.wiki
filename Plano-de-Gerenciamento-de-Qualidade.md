@@ -25,12 +25,12 @@ Abrange definição de métricas direcionadas a metas, coleta  de dados, anális
 
 ####3.2 Estabelecer Metas
 
-| Objeto: O que será analisado?                               | Análise                | Código                                                                                |   |
-|-------------------------------------------------------------|------------------------|---------------------------------------------------------------------------------------|---|
-| Propósito: Por que o objeto vai ser analisado?              | Finalidade de          | Avaliação e controle da qualidade do código                                           |   |
-| Qualidade do foco: Propriedade do objeto que será analisado | No que diz respeito a | Coesão e acoplamento, utilização de boas práticas de programação e número de defeitos |   |
-| Ponto de vista: Quem vai utilizar os dados coletados?         | Do ponto de vista da   | Equipe de gestão do projeto                                                           |   |
-| Ambiente: Ambiente que se faz a análise                     | No sequinte contexto   | Projeto Jardim Botânico web                                                           |   |
+| Analisar                  | Código                               |
+|---------------------------|--------------------------------------|
+| Com o propósito de        | Melhorar                             |
+| Com respeito a            | Manutenibilidade do código           |
+| Sobre o ponto de vista do | Equipe de Desenvolvimento de Sofware |
+| No contexto do            | Projeto Jardim Botânico Web          |                                                     |   |
 
 ####3.3 Gerar Perguntas
 
@@ -44,8 +44,8 @@ Q4. O código entregue está testado ?
 
 Q5. Existe código duplicado ?
 
+Q6. Os desenvolvedores estão seguindo os padrões e boas práticas recomendados pela comunidade RubyonRails ?
 ####3.4 Especificar Metas
-Nesta fase as perguntas são respondidas e as metas são definidas a partir das respostas.
 
 R1. Verificar a complexidade ciclomática de cada método
 
@@ -56,6 +56,8 @@ R3. Verificar a média de linhas de código por método
 R4. Verificar a cobertura de testes do código
 
 R5. Verificar duplicação de código
+
+R6. Verificar utilização de boas práticas e padronização.
 
 ###4 Preparação da equipe de desenvolvimento para coleta de dados
 A equipe de Gestão irá preparar a equipe de desenvolvimento para que todos os envolvidos no projeto tenham total conhecimento das métricas e medições que serão aplicadas no projeto. Para atingir esse objetivo, será ministrado um treinamento, que tem como objetivo:
@@ -73,15 +75,29 @@ O projeto será desenvolvido utilizando a linguagem Ruby on Rails, deste modo, f
 ####1 - Metric_Fu
 O metric_Fu é uma ferramenta que auxilia a realização da análise estática do código. Ela é amplamente difundida na comunidade Ruby on Rails e é repleta de recursos. Dentro os recursos existentes serão utilizados:
 
-* _Saikuro_= Ferramenta de análise de complexidade ciclomática.
+* _ACCM_= Ferramenta de análise de complexidade ciclomática.
+
+ferramenta:MetricFu - Saikuro
+
 
 * _NOM_= Realiza a contagem e análise do número de métodos contido em cada classe.
 
-* _AMLOC_= Realiza a contagem e análise do número de linhas de cada método.
- 
-* _SimpleCov_= Realiza análise da cobertura de testes.
+ferramenta:MetricFu - Stats
 
-* _Flay_= Realiza a análise da duplicação de código.
+
+* _AMLOC_= Realiza a contagem e análise do número de linhas de cada método.
+
+ferramenta:MetricFu - Saikuro
+
+
+* _Duplication_= Realiza a análise da duplicação de código.
+
+ferramenta:MetricFu - Flay
+
+
+* _Boas práticas e Padronização_ = Verifica a utilização de boas práticas em projetos rails, analisa se o código está de acordo com as especificações estabelecidas pela comuidade rails. 
+
+ferramenta:MetricFu - Rails best practices
 
 ####2 - CodeClimate
 Ferramenta de análise estática de código bastante utilizada pelos desenvolvedores rubyonrails. O codeClimate analisa vários aspectos do projeto, e classifica o projeto segundo um indice. Dentre os recursos disponíveis destacam-se
@@ -96,8 +112,10 @@ Ferramenta de análise estática de código bastante utilizada pelos desenvolved
 
 A cada commit, o CodeClimate oferece um feedback a respeito da situação atual, informando se o indice subiu ou desceu.
 
+####3 - Ferramentas de cobertura de testes
 
-
+* _Cobertura de Testes_= Avaliação da porcentagem de código testado
+Ferramenta:Rspec - SimpleCov
 
 
 ####5.2 Analise dos dados e refatoração 
