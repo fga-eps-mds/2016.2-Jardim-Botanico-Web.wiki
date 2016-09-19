@@ -45,4 +45,9 @@ A escolha de 5% do valor total do projeto se deu após uma análise dos custos e
 
 # 4	Interpretação dos custos
 Durante a realização do projeto são coletadas a horas de cada membro da equipe, descrevendo as atividades e a duração das mesmas. Isso permite que ao fim de cada iteração a equipe possa apurar o seu desempenho e a harmonia com o cronograma.
+
 # 5	Resultados
+
+[![Captura de Tela 2016-09-19 ?s 10.20.49.png](https://s9.postimg.org/ucrulp0fz/Captura_de_Tela_2016_09_19_s_10_20_49.png)](https://postimg.org/image/aux75r3i3/)
+
+[![Captura de Tela 2016-09-19 ?s 10.21.10.png](https://s13.postimg.org/6bzu84f8n/Captura_de_Tela_2016_09_19_s_10_21_10.png)](https://postimg.org/image/u2z7q8ffn/)
