@@ -4,9 +4,10 @@
 ###Histórico de Versões 
 | Data  | Versão | Descrição                       | Responsável    |
 |-------|--------|---------------------------------|----------------|
-| 22/08 | 1.0    | inclusão dos tópicos principais | Adaílson Santos |
-| 25/08 | 1.1    | Desenvolvimento  dos tópicos    | Adaílson Santos |
-| 26/08 | 1.2    | Refinação dos tópicos           | Adaílson Santos |
+| 22/08 | 1.0    | inclusão dos tópicos principais | Adailson Santos |
+| 25/08 | 1.1    | Desenvolvimento  dos tópicos    | Adailson Santos |
+| 26/08 | 1.2    | Refinação dos tópicos           | Adailson Santos |
+| 19/09 | 1.3    | Inserção subtópico no tópico 3  | Adailson Santos |
 
 ###Sumário
 
@@ -22,7 +23,7 @@
 
 >[3.3 Comunicação Externa](#33-comunicação-externa)
 
-
+>[3.4 Monitoramento e Controle](#34-monitoramento-e-controle)
 
 ###1. Objetivo
 
