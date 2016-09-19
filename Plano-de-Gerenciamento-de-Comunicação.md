@@ -59,3 +59,6 @@ As reuniões permitem trocas de informações entre as equipes, proporcionando m
 
 A Prof. da disciplina Carla Rocha faz parte do meio de comunicação externa, pois ela não está diretamente ligada ao nosso projeto e acompanha por meio da wiki da disciplina disponível no GitHub. 
 
+###3.4 Monitoramento e Controle
+
+Os integrantes devem ser pontuais e comunicativos nas reuniões, fazendo o uso das ferramentas e meios de comunicação definidos a priori. Será feito um Registro de Presença para monitorar a presença dos integrantes que está diretamente relacionada a participação dos membros no projeto.
