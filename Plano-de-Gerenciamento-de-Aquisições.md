@@ -10,7 +10,7 @@ Este documento possui como objetivo descrever o planejamento de todas as aquisi�
 # 2.	Descrição dos Processos de Aquisições
 As aquisições devem ser realizadas de forma coordenada e seguindo o planejamento. As despesas com computadores serão imputadas a cada dono, porém, as despesas com itens de uso coletivo serão distribuídas entre os integrantes das duas equipes.
 ## 2.1	Planejamento de aquisições
-Para adquirir um bem ou serviço, é necessário que seja acordado entre a equipe a necessidade da aquisição. Feito isso é dado início ao processo de documentação das aquisições do projeto, considerando é claro os custos, riscos e o valor agregado ao projeto com a aquisição.
+Para adquirir um bem ou serviço, é necessário que seja acordado entre a equipe a necessidade da aquisição. Feito isso é dado início ao processo de documentação das aquisições do projeto, considerando é claro, os custos, riscos e o valor agregado ao projeto com a aquisição.
 ## 2.2	Condução de aquisições
 É um processo de pesquisa, utilizado para a escolha do local de aquisição do bem ou serviço. Além de determinar se a aquisição é viável ou não, caso seja viável alguns membros da equipe são alocados para  realizar a aquisição.
 ## 2.3	Controle de aquisições
