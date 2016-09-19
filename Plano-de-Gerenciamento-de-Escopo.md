@@ -24,7 +24,7 @@ Após a conclusão do projeto o cliente espera um software que ajude a conscient
 Alguns dos mais importantes fatores para o sucesso do projeto consistem na boa execução do mesmo, no entendimento entre as partes interessadas e da conclusão dentro do prazo/custos estimados. Além disso o projeto deve agregar valor real para o cliente e deve ser continuado mesmo após o fim da disciplina.
 # 6.	Premissas
 É esperado que toda a equipe, composta por dez alunos das disciplinas de Gestão de Portfólios e Projetos de Software e Metodologias de Desenvolvimento de Software, esteja engajada no desenvolvimento do projeto até a sua conclusão ao fim do semestre.
-Também é desejado que o entendimento entre todas as partes interessadas se dê da melhor forma possível, a fim de entregar o produto da melhor forma.
+Também é desejado que o entendimento entre todas as partes interessadas se dê da melhor forma possível, a fim de entregar um produto viável.
 # 7.	Restrições
 * Prazo - o produto deve ser entregue à cliente ao fim do semestre no dia 22/11.
 * Documentação - Todas as atividades e etapas do projeto deverão ser documentadas, revisadas e atualizadas conforme necessário.
