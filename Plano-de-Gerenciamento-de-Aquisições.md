@@ -27,9 +27,9 @@ Para adquirir um bem ou serviço, é necessário que seja acordado entre a equip
 | | HP Elitebook 240 14.0 polegadas | R$ 1.700,00 | HP |
 | | Dell Inspiration 14 3000 | R$ 1.900,00 | DELL |
 | | Lenovo G40-70 | R$ 2.100,00 | Lenovo |
-| | Acer Aspire E-571 | R$ 1200,00 | Acer |
+| | Acer Aspire E-571 | R$ 1.200,00 | Acer |
 | | Macbook Pro Retina 15 polegadas | R$ 16.999,00 | Apple Brasil |
-| | Toshiba P155 | R$ 1600,00 | Toshiba |
+| | Toshiba P155 | R$ 1.600,00 | Toshiba |
 | Transporte | Transporte público | R$ 16,00/dia | | Como a reunião será em um espaço locado, se faz necessário incluir os gastos com transporte. |
 | Locação de espaço | Sala de reuniões | R$ 650,00/dia | | É necessário um espaço que comporte toda a equipe e tenha uma infra-estrutura adequada para a reunião. O espaço conta com internet e energia elétrica, o custo de ambos está incluso no valor da diária. |
 | Custos: | Notebooks: R$ 46.698,00 | Transporte: R$ 2.560,00 | Espaço R$ 10.400,00 | TOTAL: R$ 59.658,00 |
