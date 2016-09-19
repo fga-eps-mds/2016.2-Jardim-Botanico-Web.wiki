@@ -163,7 +163,7 @@ A aplicação será codificada em camadas, ou seja, utilizará o modelo MVC (Mod
 + Associação de Composição: Entre “User” e “Visitation” há relação de dependência, onde a segunda não pode existir sem a primeira.	
 
 
->>![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img923/3588/Q0w9k6.png)
+>>![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img923/5933/3xXpMw.png)
 
 
 >>### 5.2.4 Controlers
