@@ -50,10 +50,12 @@ Durante a realização do projeto são coletadas a horas de cada membro da equip
 # 5	Resultados
 
 ## 5.1 Valor Agregado da 2ª Iteração
-Com base no gráfico abaixo, podemos observar que o valor real do projeto, foi superior aos valores agregado e planejado. Logo, podemos chegar a conclusão de que o gasto estava sendo muito superior ao planejado, a partir deste fato foi observado a necessidade de um replanejamento para para alcançarmos um melhor gerenciamento da equipe. Alguns fatos nos levaram a um planejamento errôneo do custo, como o não conhecimento da produtividade individual de cada integrante da equipe.  
+Com base no gráfico abaixo, podemos observar que o valor real do projeto, foi superior aos valores agregado e planejado. Logo, podemos chegar a conclusão de que o gasto estava sendo superior ao planejado, a partir deste fato foi observado a necessidade de um replanejamento para para alcançarmos um melhor gerenciamento da equipe. 
 
-![Captura de Tela 2016-09-19 ?s 10.20.49.png](https://i.imgsafe.org/fedc72658d.png)
+Observando o valor agregado do projeto, temos que nem todas as tarefas foram completadas. Junto com interpretação do valor real, chegamos a conclusão de que até o final da iteração 2, estava sendo planejado e gasto um valor superior ao do agregado ao cliente, algo que confirma o planejamento errôneo das tarefas por iteração. Alguns fatos nos levaram a um planejamento errôneo do custo, como o não conhecimento da produtividade individual de cada integrante da equipe.  
+
+![Agregado segunda iteração](https://i.imgsafe.org/fedc72658d.png)
 
 ## 5.2 Valor Agregado da 3ª Iteração 
 
-![Captura de Tela 2016-09-19 ?s 10.21.10.png](https://i.imgsafe.org/feab55d533.png)
+![Agregado terceira iteração](https://i.imgsafe.org/fefa6f0040.png)
