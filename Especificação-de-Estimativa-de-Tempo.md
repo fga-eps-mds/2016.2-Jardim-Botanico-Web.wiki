@@ -10,13 +10,13 @@
   De acordo com a técnica _PERT (Program Evaluation and Review Technique)_, há três estimativas possíveis para tratar em cada atividade: Estimativa Otimista (O), Estimativa Pessimista (P) e Estimativa Mais Provável (MP). 
 Essas estimativas juntas pondera as incertezas e riscos envolvidos na atividade. Deve ser considerado que:
 
-– Estimativa Otimista - Quando a execução de atividade ocorre perfeitamente.
+– Estimativa Otimista - 
 – Pessimista - Quando a execução de atividade ocorre da pior maneira possível.
 – Mais Provável - Quando a execução da atividade ocorre normalmente, sem imprevistos.
 
 O cálculo para Estimativa Esperada (E) pode ser cálculado com a fórmula:
 
-E = (O + MP + P)/6
+E = (Ot + 4*MP + P)/6
 
 ## 3.	A Tabela
 ![](http://i63.tinypic.com/14947pj.png)
@@ -26,4 +26,5 @@ Nesta tabela, as fases, macro-atividades e atividades definidas no cronograma fo
 
 | Coluna | Conceito  | Fórmula                       | 
 |-------|--------|---------------------------------|----------------|
-| Duração Otimista | CONCEITO    | AX+C |
+| Duração Otimista(Ot) | Quando a execução de atividade ocorre perfeitamente.    | AX+C |
+| Duração Pessimista(P) | Quando a execução de atividade ocorre perfeitamente.    | AX+C |
