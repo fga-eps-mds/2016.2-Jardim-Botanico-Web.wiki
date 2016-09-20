@@ -1,4 +1,4 @@
-## Plano de Gerenciamento de Aquisições
+## Plano de Gerenciamento de Recursos Humanos
 ## Versão <1.1>
 ### Histórico de Versões
 
