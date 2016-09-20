@@ -11,8 +11,8 @@
 Essas estimativas juntas pondera as incertezas e riscos envolvidos na atividade. Deve ser considerado que:
 
 – Estimativa Otimista - 
-– Pessimista - Quando a execução de atividade ocorre da pior maneira possível.
-– Mais Provável - Quando a execução da atividade ocorre normalmente, sem imprevistos.
+– Pessimista - 
+– Mais Provável - 
 
 O cálculo para Estimativa Esperada (E) pode ser cálculado com a fórmula:
 
@@ -26,5 +26,8 @@ Nesta tabela, as fases, macro-atividades e atividades definidas no cronograma fo
 
 | Coluna | Conceito  | Fórmula                       | 
 |-------|--------|---------------------------------|----------------|
-| Duração Otimista(Ot) | Quando a execução de atividade ocorre perfeitamente.    | AX+C |
-| Duração Pessimista(P) | Quando a execução de atividade ocorre perfeitamente.    | AX+C |
+| Duração Otimista (Ot) | Quando a execução de atividade ocorre perfeitamente.    | AX+C |
+| Duração Pessimista (P) | Quando a execução de atividade ocorre da pior maneira possível.    | AX+C |
+| Duração Realista (MP) | Quando a execução da atividade ocorre normalmente, sem imprevistos.    | AX+C |
+
+
