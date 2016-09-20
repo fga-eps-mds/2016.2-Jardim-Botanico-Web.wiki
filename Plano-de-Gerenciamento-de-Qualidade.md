@@ -1,6 +1,6 @@
 ##Plano de Gerenciamento de Qualidade
 
-##Versão <1.3>
+##Versão <1.5>
 
 ###Histórico de Versões
 
@@ -10,6 +10,8 @@
 | 01/09 | 1.1    | Inclusão/modificação do tópico metas| Nicácio Arruda |
 | 02/09 | 1.2    | Reorganização da estrutura do documento, complementação de tópicos| Nicácio Arruda|
 | 05/09 | 1.3    | Finalização do documento| Nicácio Arruda|
+| 17/09 | 1.4    | Correção GQM| Nicácio Arruda|
+| 20/09 | 1.5    | Acréscimo tópico 8| Nicácio Arruda|
 
 ###1. Introdução
 Este documento descreve as métricas que serão utilizadas no processo de desenvolvimento do projeto Jardim Botânico Web, bem como, as ferramentas utilizadas e as metas estabelecidas para o processo de medição.
