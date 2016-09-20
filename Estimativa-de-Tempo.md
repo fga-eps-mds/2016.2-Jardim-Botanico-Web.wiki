@@ -1,0 +1,18 @@
+### Histórico de Versões
+| Data  | Versão | Descrição                       | Responsável    |
+|-------|--------|---------------------------------|----------------|
+| 20/09 | 1.0    | Criação do documento |Adailson Santos |
+
+
+# 1.	Propósito
+    Este documento tem como finalidade descrever como a equipe de gerência de projetos criou a tabela de estimativa de tempo, como funciona a tabela e quais foram os resultados obtidos a partir do desenvolvimento da mesma.
+
+# 2.	Estimativa de Tempo
+    De acordo com a técnica _PERT (Program Evaluation and Review Technique)_, há três estimativas possíveis para tratar em cada atividade: Estimativa Otimista (O), Estimativa Pessimista (P) e Estimativa Mais Provável (MP). Essas estimativas juntas pondera as incertezas e riscos envolvidos na atividade. Deve ser considerado que:
+–Estimativa Otimista - Quando a execução de atividade ocorre perfeitamente.
+– Pessimista - Quando a execução de atividade ocorre da pior maneira possível.
+– Mais Provável - Quando a execução da atividade ocorre normalmente, sem imprevistos.
+
+Logo, a duração esperada E pode ser calculada usando a fórmula:
+
+    E = (O + MP + P)/6
