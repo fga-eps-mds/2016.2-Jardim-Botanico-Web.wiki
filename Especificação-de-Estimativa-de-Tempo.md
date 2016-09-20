@@ -22,5 +22,8 @@ E = (O + MP + P)/6
 ![](http://i63.tinypic.com/14947pj.png)
 [Clique aqui](http://oi63.tinypic.com/14947pj.jpg) para visualizar melhor a imagem.
 
-Nesta tabela, as fases, macro-atiividades e atividades definidas no cronograma foram inseridas na tabela de tempo/custo, seguindo o modelo das fases do UP. A explicação de cada coluna é descrita na tabela abaixo:
+Nesta tabela, as fases, macro-atividades e atividades definidas no cronograma foram inseridas na tabela de tempo/custo, seguindo o modelo das fases do UP. A explicação de cada coluna é descrita na tabela abaixo:
 
+| Coluna | Conceito  | Fórmula                       | 
+|-------|--------|---------------------------------|----------------|
+| Duração Otimista | CONCEITO    | AX+C |
