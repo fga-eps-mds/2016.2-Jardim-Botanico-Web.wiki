@@ -6,7 +6,7 @@
 
 ## 1.	Propósito
   Este documento tem como finalidade descrever como a equipe de gerência de projetos criou a tabela de estimativa de tempo, como funciona a tabela e quais foram os resultados obtidos a partir do desenvolvimento da mesma.
-## 2.	Estimativa de Tempo
+## 2.	Estimativa de Custo e Tempo
   De acordo com a técnica _PERT (Program Evaluation and Review Technique)_, há três estimativas possíveis para tratar em cada atividade: Estimativa Otimista (O), Estimativa Pessimista (P) e Estimativa Mais Provável (MP). 
 Essas estimativas juntas pondera as incertezas e riscos envolvidos na atividade. Deve ser considerado que:
 
@@ -17,3 +17,6 @@ Essas estimativas juntas pondera as incertezas e riscos envolvidos na atividade.
 O cálculo para Estimativa Esperada (E) pode ser cálculado com a fórmula:
 
 E = (O + MP + P)/6
+
+## 3.	Tabela 
+
