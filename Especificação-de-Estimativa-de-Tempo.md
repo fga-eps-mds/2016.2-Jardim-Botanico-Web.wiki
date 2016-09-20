@@ -18,5 +18,9 @@ O cálculo para Estimativa Esperada (E) pode ser cálculado com a fórmula:
 
 E = (O + MP + P)/6
 
-## 3.	Tabela 
+## 3.	Tabela de Tempo e Custo
+
+[TABELA]
+
+Nesta tabela, as fases, macro-atiividades e atividades definidas no cronograma foram inseridas na tabela de tempo/custo, seguindo o modelo das fases do UP. A explicação de cada coluna é descrita na tabela abaixo:
 
