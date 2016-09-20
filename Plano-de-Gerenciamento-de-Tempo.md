@@ -2,15 +2,16 @@
 | Data  | Versão | Descrição                       | Responsável    |
 |-------|--------|---------------------------------|----------------|
 | 29/08 | 1.0    | Criação do documento | Adailson Santos |
+| 19/09 | 1.1    | Revisão do documento | Adailson Santos |
 
 ### 1.	Objetivo
 O Plano de Gerenciamento de Tempo tem a finalidade de descrever os processos e atividades que deverão ser executadas até o término do projeto. Garantindo que a Gerência de Tempo cumpra com os prazos definidos em um cronograma de atividades.
 ### 2.	Definição das Atividades
-Para a definição das atividades foi utilizado o UP como referência, portanto, o processo da primeira release é dividido em fases do UP, em cada fase tem interações e em cada interação tem pacotes de atividades contendo um conjunto de atividades a serem executadas.
+Para a definição das atividades será utilizado o UP como referência, portanto, o processo da primeira release é dividido em fases do UP, em cada fase tem interações e em cada interação tem pacotes de atividades contendo um conjunto de atividades a serem executadas.
 ### 3.	Papeis e Responsabilidades
-Para cada atividade há um membro responsável para a execução da tarefa e outro membro que garante a execução da mesma. Em alguns casos, há mais de um membro responsável pela a execução da atividade.  
+Para cada atividade há um membro responsável para a execução da tarefa. Em alguns casos, há mais de um membro responsável pela a execução da atividade. Sendo assim, os responsáveis são definidos na criação do cronograma e podem ser alterados na atividade de gerenciamento do cronograma.
 ### 4.	Cronograma
-![](https://s21.postimg.io/hwcit8vp3/Cronograma.png)
+![](http://oi65.tinypic.com/25rpatj.jpg)
 ### 5.	Gráfico de Gantt
 
 ### 6.	Controle de Mudanças
