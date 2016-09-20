@@ -173,4 +173,7 @@ O objeto da medição é o código fonte do projeto Jardim Botânico Web, dispon
 
 https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web 
 
+### 8. Armazenamento e consulta das Métricas Coletadas
+As métricas coletadas estarão organizadas por Iteração e estarão disponíveis por meio da página:
 
+[Métricas Coletadas](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Registro-de-M%C3%A9tricas-Coletadas)
