@@ -9,16 +9,20 @@ O Plano de Gerenciamento de Tempo tem a finalidade de descrever os processos e a
 ### 2.	Definição das Atividades
 Para a definição das atividades será utilizado o UP como referência, portanto, o processo da primeira release é dividido em fases do UP, em cada fase tem interações e em cada interação tem pacotes de atividades contendo um conjunto de atividades a serem executadas.
 ### 3.	Papeis e Responsabilidades
-Para cada atividade há um membro responsável para a execução da tarefa. Em alguns casos, há mais de um membro responsável pela a execução da atividade. Sendo assim, os responsáveis são definidos na criação do cronograma e podem ser alterados na atividade de gerenciamento do cronograma.
+Para cada atividade há um membro responsável para a execução da tarefa. Em alguns casos, há mais de um membro responsável pela a execução da atividade. Sendo assim, os responsáveis são definidos na criação do cronograma e podem ser alterados na atividade de gerenciamento do cronograma. Além disso, é seguido também o modelo das atividades do Guia PMBOK®. 
+
 ### 4.	Cronograma
-![](http://oi65.tinypic.com/25rpatj.jpg)
+O cronograma do projeto está disponível [neste link.](http://oi65.tinypic.com/25rpatj.jpg)
+
 ### 5.	Gráfico de Gantt
 
 ### 6.	Controle de Mudanças
-O cronograma teve que ser replanejado frequentemente no inicio do projeto, pois os requisitos e algumas definições de atividades estavam instáveis. Portanto, ao executar atividades relevantes para o projeto, o time e o desenvolvimento das tarefas tornaram-se mais estáveis com o passar dos dias.
+A cada reuinião presencial, que ocorrerá aos sábados, será discutido sobre mudanças ocorridas ao longo da semana, para que ocorra boas medidas de controle da situação.  
 
 ### 7.	Buffer do Tempo
-As atividades eram monitoradas ao longo do tempo utilizando o cronograma para o acompanhamento, se por ventura alguma ou mais atividades atrasam, as mesmas eram controladas adiando-as conforme o atraso sem afetar as atividade sucessoras. Portanto, era essencial a execussão das atividades 3 dias antes do que estava escrito no cronograma para obter uma revisão eficiente e evitar o atraso das tarefas.
+As atividades devem ser monitoradas ao longo do tempo utilizando o cronograma para o acompanhamento, se por ventura alguma ou mais atividades atrasarem, as mesmas serão controladas adiando-as conforme o atraso sem afetar as atividade dependentes. Portanto, cada atividade deve ser concluída dois dias antes da data definida no cronograma, promovendo uma revisão eficiente e evitando atrasos das tarefas.
 
 ### 8.	Frequência de avaliação do cronograma
+O cronograma poderá ser replanejado ao longo do projeto, caso os requisitos e definições de atividades estiverem instáveis. Porém, para evitar que isso aconteça, o cronograma deve ser gerenciado constatemente.
+
 O cronograma teve acompanhamento durante todo o processo, porém toda semana (aos sábados) ele era verificado e atualizado conforme as necessidade do projeto e da equipe. 
