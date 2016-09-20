@@ -22,5 +22,11 @@ Nesta tabela, as fases, macro-atividades e atividades definidas no cronograma fo
 | Duração Pessimista (P) | Quando a execução de atividade ocorre da pior maneira possível.    | Inserir o tempo estimado de maneira pessimista |
 | Duração Realista (MP) | Quando a execução da atividade ocorre normalmente, sem imprevistos.    | Inserir o tempo estimado de maneira realista |
 | Estimativa de Duração Final (E) | Estimativa esperada de acordo com o cálculo das estimativas    | Para cada célula de atividade dessa coluna é feito o devido cálculo: E = (Ot + 4*MP + P)/6 |
+| Duração Final Real | Duração da atividade que aconteceu realmente    | Inserir a duração da atividade de acordo com a Tabela de Horas |
+| Esforço Realizado | Percentual de execução da atividade    | Inserir a porcentagem de conclusão da atividade ao fim da iteração (obs: caso o percentual seja abaixo de 100% significa que a atividade entrará como débido para próxima iteração   |
+| Esforço Realizado | Percentual de execução da atividade    | Inserir a porcentagem de conclusão da atividade ao fim da iteração (obs: caso o percentual seja abaixo de 100% significa que a atividade entrará como débido para próxima iteração   |
+| Valor Agregado | Cálculo do valor em Reais(R$) do que foi agregado para o cliente    | É a multiplicação do Valor Planejado com o Esforço Realizado   |
+| Custo Real | Cálculo do valor em Reais(R$) do que foi gasto pela equipe    | Multiplica-se a Duração Final Real pelo Custo hora/aluno(15,30) e por 24   |
+| Valor Planejado | Cálculo do valor em Reais(R$) do que foi planejado    | Multiplica-se a Estimativa de Duração Final pelo Custo hora/aluno(15,30) e por 24   |
 
 
