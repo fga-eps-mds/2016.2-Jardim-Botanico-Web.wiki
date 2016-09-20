@@ -24,10 +24,11 @@ E = (Ot + 4*MP + P)/6
 
 Nesta tabela, as fases, macro-atividades e atividades definidas no cronograma foram inseridas na tabela de tempo/custo, seguindo o modelo das fases do UP. A explicação de cada coluna é descrita na tabela abaixo:
 
-| Coluna | Conceito  | Fórmula                       | 
+| Coluna | Conceito  | Inserção                       | 
 |-------|--------|---------------------------------|----------------|
-| Duração Otimista (Ot) | Quando a execução de atividade ocorre perfeitamente.    | AX+C |
-| Duração Pessimista (P) | Quando a execução de atividade ocorre da pior maneira possível.    | AX+C |
-| Duração Realista (MP) | Quando a execução da atividade ocorre normalmente, sem imprevistos.    | AX+C |
+| Duração Otimista (Ot) | Quando a execução de atividade ocorre perfeitamente.    | Inserir o tempo estimado de maneira otimista |
+| Duração Pessimista (P) | Quando a execução de atividade ocorre da pior maneira possível.    | Inserir o tempo estimado de maneira pessimista |
+| Duração Realista (MP) | Quando a execução da atividade ocorre normalmente, sem imprevistos.    | Inserir o tempo estimado de maneira realista |
+| Estimativa de Duração Final (E) | Estimativa esperada de acordo com o cálculo das estimativas    | Inserir o tempo estimado de maneira realista |
 
 
