@@ -181,4 +181,4 @@ Quando as mudanças ocorrerem, a equipe de gerência terá por obrigação comun
 ###4. Marcos
 O Plano de Gerenciamento de Requisitos deve ser revisado sempre ao fim de cada iteração, visto que as mudanças que podem ocorrer devem ser atualizadas em todos os documentos, este plano deve estar de acordo com todas as fontes de informação do projeto.
 
-Estão previstas mais 3 (três) revisões a partir da data atual (31/08/2016) ao fim das iterações três, quatro e cinco, quando ocorrerá a primeira entrega do projeto.
+Estão previstas mais 2 (duas) revisões a partir da data atual (31/08/2016) ao fim das iterações três e quatro, quando ocorrerá a primeira entrega do projeto.
