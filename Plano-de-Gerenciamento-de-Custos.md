@@ -48,11 +48,11 @@ A escolha de 5% do valor total do projeto se deu após uma análise dos custos e
 # 4	Interpretação dos custos
 Durante a realização do projeto são coletadas a horas de cada membro da equipe, descrevendo as atividades e a duração das mesmas. Isso permite que ao fim de cada iteração a equipe possa apurar o seu desempenho e a harmonia com o cronograma.
 
-# 3.	Estimativa de Custo e Tempo
+# 5.	Estimativa de Custo e Tempo
   De acordo com a técnica _PERT (Program Evaluation and Review Technique)_, há três estimativas possíveis para tratar em cada atividade: Estimativa Otimista (O), Estimativa Pessimista (P) e Estimativa Mais Provável (MP). 
 Essas estimativas juntas pondera as incertezas e riscos envolvidos na atividade. 
 
-## 3.1.	A Tabela
+## 5.1.	A Tabela
 ![](http://i63.tinypic.com/14947pj.png)
 [Clique aqui](http://oi63.tinypic.com/14947pj.jpg) para visualizar melhor a imagem.
 
@@ -71,9 +71,9 @@ Nesta tabela, as fases, macro-atividades e atividades definidas no cronograma fo
 | Custo Real | Cálculo do valor em Reais(R$) do que foi gasto pela equipe    | Multiplica-se a Duração Final Real pelo Custo hora/aluno(15,30) e por 24   |
 | Valor Planejado | Cálculo do valor em Reais(R$) do que foi planejado    | Multiplica-se a Estimativa de Duração Final pelo Custo hora/aluno(15,30) e por 24   |
 
-# 4	Resultados
+# 6	Resultados
 
-## 5.1 Valor Agregado da 2ª Iteração
+## 6.1 Valor Agregado da 2ª Iteração
 
 Com base no gráfico abaixo, podemos observar que o valor real do projeto, foi superior aos valores agregado e planejado. Logo, podemos chegar a conclusão de que o gasto estava sendo superior ao planejado, a partir deste fato foi observado a necessidade de um replanejamento para para alcançarmos um melhor gerenciamento da equipe. 
 
@@ -81,7 +81,7 @@ Observando o valor agregado do projeto, temos que nem todas as tarefas foram com
 
 ![Agregado segunda iteração](https://i.imgsafe.org/fedc72658d.png)
 
-## 5.2 Valor Agregado da 3ª Iteração 
+## 6.2 Valor Agregado da 3ª Iteração 
 
 Com base no gráfico dos valores agregados até a terceira iteração, é possível observar que o custo real acabou sendo um pouco menor que o planejado, mostrando uma evolução no planejamento do valor planejado do projeto. Porém o valor agregado continuou bem abaixo ao planejado, confirmando a não completude das atividades, ressaltando também que na iteração 3, as atividades de codificação foram iniciadas, com base na aquisição do conhecimento inicial e o começo de desenvolvimento em uma nova linguagem, foi demandado um tempo maior para a finalização dos casos de uso.    
 
