@@ -27,7 +27,7 @@
 
 [Plano de Gerenciamento de Tempo](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Plano-de-Gerenciamento-de-Tempo)
 
-[Registro das Métricas Coletadas](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Registro-de-Métricas-Coletadas)
+[Registro de Métricas Coletadas](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Registro-de-Métricas-Coletadas)
 
 ***
 
