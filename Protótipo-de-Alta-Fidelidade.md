@@ -24,6 +24,9 @@
 ![Imagem não carregada, por favor verifique sua conexão com a internet]
 (https://uploaddeimagens.com.br/images/000/724/347/original/Evento.jpg?1474428356)
 
+####Visualizar evento/visita:
+![Imagem não carregada, por favor verifique sua conexão com a internet]
+https://uploaddeimagens.com.br/images/000/724/356/original/Capturadetelade2016-09-2100-29-59.jpg?1474428735
 
 
 
