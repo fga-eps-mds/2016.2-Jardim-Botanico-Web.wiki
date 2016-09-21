@@ -49,3 +49,7 @@
 [Protótipo de Alta Fidelidade] (https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Prot%C3%B3tipo-de-Alta-Fidelidade)
 
 [Folha de Estilo](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki/Folha-de-Estilo)
+
+### Apresentações
+[Release 1](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki/)
+[Release 2](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki/)
