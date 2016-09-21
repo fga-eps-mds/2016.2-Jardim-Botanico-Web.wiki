@@ -3,7 +3,7 @@
 
 [Registro das partes interessadas](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki/Registro-das-partes-interessadas)
 
-[Cronograma](https://uploaddeimagens.com.br/images/000/724/586/full/Cronograma_%284%29.png?1474468109)
+[Cronograma](https://uploaddeimagens.com.br/images/000/724/586/original/Cronograma_%284%29.png?1474468109)
 
 [Estimativa de tempo](https://docs.google.com/spreadsheets/d/1UBm1fm8FxMY31g6sUFqz2VXwPL0rXshFy74LrpXPj7U/edit?usp=sharing)
 
