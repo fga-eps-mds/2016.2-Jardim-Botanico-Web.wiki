@@ -3,6 +3,7 @@
 |-------|--------|---------------------------------|----------------|
 | 29/08 | 1.0    | Criação do documento | Adailson Santos |
 | 19/09 | 1.1    | Revisão do documento | Adailson Santos |
+| 21/09 | 1.1    | Alteração de link para o cronograma | Adailson Santos |
 
 ### 1.	Objetivo
 O Plano de Gerenciamento de Tempo tem a finalidade de descrever os processos e atividades que deverão ser executadas até o término do projeto. Garantindo que a Gerência de Tempo cumpra com os prazos definidos em um cronograma de atividades.
@@ -12,8 +13,7 @@ Para a definição das atividades será utilizado o UP como referência, portant
 Para cada atividade há um membro responsável para a execução da tarefa. Em alguns casos, há mais de um membro responsável pela a execução da atividade. Sendo assim, os responsáveis são definidos na criação do cronograma e podem ser alterados na atividade de gerenciamento do cronograma. Além disso, é seguido também o modelo das atividades do Guia PMBOK®. 
 
 ### 4.	Cronograma
-O cronograma do projeto está disponível [neste link.](http://oi65.tinypic.com/25rpatj.jpg)
-
+O cronograma do projeto está disponível [neste link.](https://drive.google.com/open?id=0ByRyboh_mn4reGFSd2JmdzdQems)
 ### 5.	Gráfico de Gantt
 
 ### 6.	Controle de Mudanças
