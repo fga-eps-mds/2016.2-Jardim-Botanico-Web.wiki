@@ -45,11 +45,6 @@ Através da visualização da tabela nota-se que dentre todos os dados disponív
 Essa ferramenta analisa o código e verifica se as boas práticas de programação na linguagem Ruby com Framework Rails estão sendo utilizados.
 Com base na tabela obtida nota-se que existem pequenas alterações que devem ser feitas em alguns arquivos do projeto, para que o projeto esteja em total harmonia com as boas práticas de programação. Nesse contexto a equipe de Desenvolvimento do projeto irá concentrar seus esforços para adequar o código às boas práticas.
 
-### Cobertura de Testes 
-![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Coverage.png)
-##### Ferramenta = Rspec e SimpleCov
-
-Com base nos indicadores definidos no Plano de Gerenciamento de Qualidade, a cobertura de testes satisfatória é de 90%, com base na análise fornecida pela ferramenta, nota-se que a cobertura está abaixo de 90%, neste contexto as Equipes de Gerenciamento do Projeto e Desenvolvimento do Projeto devem trabalhar juntas para melhorar o índice de cobertura de testes.
 
 
 
@@ -90,3 +85,16 @@ Com base nos indicadores definidos no Plano de Gerenciamento de Qualidade, a cob
 ##### Ferramenta = Metric_Fu
 ##### Recurso = Flay 
 
+### Número de métodos por classe - Stats
+
+![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/stats.png)
+
+##### Ferramenta = Metric_Fu
+##### Recurso = Stats 
+
+
+### Cobertura de Testes 
+![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Coverage.png)
+##### Ferramenta = Rspec e SimpleCov
+
+Com base nos indicadores definidos no Plano de Gerenciamento de Qualidade, a cobertura de testes satisfatória é de 90%, com base na análise fornecida pela ferramenta, nota-se que a cobertura está abaixo de 90%, neste contexto as Equipes de Gerenciamento do Projeto e Desenvolvimento do Projeto devem trabalhar juntas para melhorar o índice de cobertura de testes.
