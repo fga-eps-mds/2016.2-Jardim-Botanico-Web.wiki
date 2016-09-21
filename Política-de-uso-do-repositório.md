@@ -4,7 +4,7 @@
 O repositório do JBB-Web será dividido em duas branches principais e *n* branches para funcionalidades em desenvolvimento.
 * A branch *master* será a principal branch do repositório, além de ser a branch que contém a versão estável do projeto. Apenas a equipe de gestão terá permissão para modificá-la.
 
-* A branch *development* será a branch de desenvolvimento, onde o trabalho de toda a equipe será unificado. Caso a branch esteja estável e gere uma build funcional a equipe de desenvolvimento deve submeter um pull request para a branch *master* para que a equipe de gestão possa validar e realizar o merge.
+* A branch *development* será a branch de desenvolvimento, onde o trabalho de toda a equipe será unificado. Caso a branch esteja estável e gere uma build funcional a equipe de desenvolvimento deve comunicar a equipe de gestão para que seja feito o merge ou submeter um pull request para a branch *master* para que a equipe de gestão possa validar e realizar o merge.
 
 * As outras branches deverão ser criadas para o desenvolvimento de uma funcionalidade *x* e devem ter o mesmo nome da funcionalidade em questão. Após a conclusão(código estável e devidamente testado) da funcionalidade deverá ser feito o merge na branch *development*.
 
