@@ -1,6 +1,6 @@
 
 ##Introdução:
-Nosso protótipo de alta fidelidade foi feito de modo iterativo para que todos pudessem ter uma ideia do que está por vir. Para usá-lo é bastante simples, basta fazer o download desse arquivo: https://drive.google.com/drive/folders/0BxaOppyCXyQLMXV4SWtGSE5QRXc e abrir o arquivo index.html e pronto!
+Nosso protótipo de alta fidelidade foi feito de modo iterativo para que todos pudessem ter uma ideia do que está por vir. Para usá-lo é bastante simples, basta fazer o download desse arquivo: https://drive.google.com/drive/folders/0BxaOppyCXyQLMXV4SWtGSE5QRXc, abrir o arquivo index.html e pronto!
 
 ##Imagens:
 
