@@ -42,7 +42,8 @@ Através da visualização da tabela nota-se que dentre todos os dados disponív
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/RBP2.png)
 ##### Ferramenta = Metric_Fu
 ##### Recurso = Rails Best Pratices 
-
+Essa ferramenta analisa o código e verifica se as boas práticas de programação na linguagem Ruby com Framework Rails estão sendo utilizados.
+Com base na tabela obtida nota-se que existem pequenas alterações que devem ser feitas em alguns arquivos do projeto, para que o projeto esteja em total harmonia com as boas práticas de programação. Nesse contexto a equipe de Desenvolvimento do projeto irá concentrar seus esforços para adequar o código às boas práticas.
 
 ### Cobertura de Testes 
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Coverage.png)
