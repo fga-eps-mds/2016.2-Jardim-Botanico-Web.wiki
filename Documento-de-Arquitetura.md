@@ -87,7 +87,7 @@ A aplicação será codificada em camadas e utilizará o modelo MVC (Model-View-
 >* Rede: a aplicação só poderá ser utilizada se houver acesso à internet.
 >* Disponibilidade: deverá ser evitado ao máximo que o sistema esteja fora do ar e garantir que, no caso de quedas, estas durem o menor tempo possível. Assim, a manutenção do sistema deverá ser feita em horários que costumam ter menor fluxo de usuários.
 >* Comunicação com o usuário: A interface utilizada deverá ser simples e de fácil acesso ao usuário. A mesma deverá se comportar adequadamente independente da forma de acesso: através de um computador, celular ou tablet.
->* Organização: a aplicação deverá disponibilizar um sistema de agendamento, através do qual os funcionários do Jardim Botânico poderão administrar visitas e eventos agendados por usuários.
+>* Organização: a aplicação deverá disponibilizar um sistema de agendamento através do qual os funcionários do Jardim Botânico poderão administrar visitas e eventos agendados por usuários.
 
 
 
@@ -101,7 +101,7 @@ A aplicação será codificada em camadas e utilizará o modelo MVC (Model-View-
 
 >* **Usuário do Jardim Botânico Web:** Representa um usuário visitante que não realizou nenhum tipo de cadastro no site e que tem acesso à página de cadastro, aos mapas interativo, aos espaços JBB e informações a respeito da hidrografia e educação ambiental.
 >* **Usuário Cadastrado na Aplicação:** Representa um usuário que possui um cadastro no site. Este cadastro permite ter acesso ao agendamento de visitas, enviar fotos, ver e editar seu perfil, além de poder visitar as demais áreas do site como: mapa interativo, espaços JBB e informações a respeito da hidrografia e educação ambiental.
->* **Funcionário do Jardim Botânico Web :** Representa um usuário que tem acesso aos usuários agendados e pode confirmar ou cancelar as visitas.
+>* **Funcionário do Jardim Botânico Web :** Representa um usuário que tem acesso aos usuários agendados e pode visualizar, confirmar, recusar ou cancelar visitas e eventos.
 
 
 >### 4.2 Especificação de Caso de Uso
@@ -141,7 +141,7 @@ A aplicação será codificada em camadas e utilizará o modelo MVC (Model-View-
 
 >>### 5.2.1 Data Base (Banco de Dados)
 
->>No projeto, será utilizado o banco de dados MySql. Ele armazenará dados dos usuários e informações sobre o local, tais como: trilhas, hidrografia, vegetação, espaços especiais do parque e agendamento de visitas.
+>>No projeto, será utilizado o banco de dados MySQL. Ele armazenará dados dos usuários e informações sobre o local, tais como: trilhas, hidrografia, vegetação, espaços especiais do parque e agendamento de visitas e eventos.
 
 >>![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img923/4298/HXKzlW.png)
 
@@ -155,7 +155,7 @@ A aplicação será codificada em camadas e utilizará o modelo MVC (Model-View-
 
 >>### 5.2.3 Models
 
->>Na Model se encontrarão todos os dados que foram abstraídos do mundo real. Ela será responsável tanto pela manipulação (inserção, edição e remoção) quanto pelas validações destes dados.
+>>Na Model estarão todos os dados que foram abstraídos do mundo real. Ela será responsável tanto pela manipulação (inserção, edição e remoção) quanto pelas validações destes dados.
 >>As ligações abaixo representam como uma classe poderá utilizar o atributo de outra. Por exemplo, o evento terá o código do ID do usuário e os espaços do Jardim Botânico que irá utilizar. <br />
 >>As ligações abaixo representam: <br />
 + Associação Simples: Entre “Hydrography” e “Trail” haverá uma relação de contribuição dos dados da primeira com a última. <br />
