@@ -80,7 +80,8 @@ De acordo com os indicadores de complexidade ciclomática as classes com complex
 * user.rb
 * events_controller.rb
 * visitations_controller.rb
-A equipe se dedicará a refatorar essas classes afim de se atingir complexidade cicloática abaixo de 15.
+
+A equipe se dedicará a refatorar essas classes afim de se atingir complexidade ciclomática abaixo de 15.
 
 ### Duplicação de Código - Flay
 
