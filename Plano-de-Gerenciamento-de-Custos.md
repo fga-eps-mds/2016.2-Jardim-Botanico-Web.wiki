@@ -109,4 +109,4 @@ Com base no gráfico dos valores agregados até a terceira iteração, é possí
 
 
 
-![Agregado quarta iteração](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/3.png)
+![Agregado quarta iteração](https://i.imgsafe.org/2f2a6a53e9.png)
