@@ -72,6 +72,7 @@ Com base na tabela obtida nota-se que existem pequenas alterações que devem se
 
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/welcome-trails-controllers.png)
 
+![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Jbb_space_controller.png)
 
 ##### Ferramenta = Metric_Fu
 ##### Recurso = Saikuro 
