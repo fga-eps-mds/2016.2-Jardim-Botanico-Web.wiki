@@ -53,4 +53,40 @@ Com base nos indicadores definidos no Plano de Gerenciamento de Qualidade, a cob
 
 
 
-Métricas Terceira Iteração
+# Métricas Terceira Iteração
+
+### Complexidade Ciclomática - ACCM
+
+![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/user.png)
+
+![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/events_controller.png)
+
+![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/visitations_controller.png)
+
+![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/users_controller.png)
+
+![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/visitation.png)
+
+![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/session_helper.png)
+
+![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/session_helper.png)
+
+![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/event_aplication_controller.png)
+
+![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/sessions_controller_phone.png)
+
+![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/welcome-trails-controllers.png)
+
+
+##### Ferramenta = Metric_Fu
+##### Recurso = Saikuro 
+
+### Duplicação de Código - Flay
+
+![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/4flay1.png)
+
+![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/4flay2.png)
+
+##### Ferramenta = Metric_Fu
+##### Recurso = Flay 
+
