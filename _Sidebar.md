@@ -46,7 +46,9 @@
 
 [Relatório de Execução de Testes](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki)
 
-[Protótipo de Alta Fidelidade] (https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Prot%C3%B3tipo-de-Alta-Fidelidade)
+[Protótipo de Alta Fidelidade](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Prot%C3%B3tipo-de-Alta-Fidelidade)
+
+[Licença de desenvolvimento](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Licença)
 
 [Folha de Estilo](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki/Folha-de-Estilo)
 
