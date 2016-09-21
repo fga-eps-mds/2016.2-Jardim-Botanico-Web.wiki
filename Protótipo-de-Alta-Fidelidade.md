@@ -15,11 +15,11 @@ Nosso protótipo de alta fidelidade foi feito de modo iterativo para que todos p
 
 ####Visualizar:
 ![Imagem não carregada, por favor verifique sua conexão com a internet]
-(https://uploaddeimagens.com.br/images/000/724/343/original/show.jpg?1474427891)
+(http://imageshack.com/a/img923/6588/1um5ym.jpg)
 
 ####Editar:
 ![Imagem não carregada, por favor verifique sua conexão com a internet]
-(https://uploaddeimagens.com.br/images/000/724/344/original/edit.jpg?1474428046)
+(http://imageshack.com/a/img921/6366/XF7psL.jpg)
 
 ####Agendar Visita:
 ![Imagem não carregada, por favor verifique sua conexão com a internet]
