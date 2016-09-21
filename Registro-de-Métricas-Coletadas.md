@@ -48,7 +48,7 @@ Com base na tabela obtida nota-se que existem pequenas alterações que devem se
 
 
 
-# Métricas Terceira Iteração
+# Métricas Quarta Iteração
 
 ### Complexidade Ciclomática - ACCM
 
@@ -76,6 +76,11 @@ Com base na tabela obtida nota-se que existem pequenas alterações que devem se
 
 ##### Ferramenta = Metric_Fu
 ##### Recurso = Saikuro 
+De acordo com os indicadores de complexidade ciclomática as classes com complexidade acima de 15 devem ser refatoradas. Neste contexto as seguintes classes serão refatoradas:
+* user.rb
+* events_controller.rb
+* visitations_controller.rb
+A equipe se dedicará a refatorar essas classes afim de se atingir complexidade cicloática abaixo de 15.
 
 ### Duplicação de Código - Flay
 
@@ -86,13 +91,15 @@ Com base na tabela obtida nota-se que existem pequenas alterações que devem se
 ##### Ferramenta = Metric_Fu
 ##### Recurso = Flay 
 
+De acordo co a tabela fornecida, identificou-se vários pontos de duplicação de código, principalmente nas páginas .html.erb. Neste caso a equipe irá analisar e buscar soluções para diminuir a duplicação de código.
+
 ### Número de métodos por classe - Stats
 
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/stats.png)
 
 ##### Ferramenta = Metric_Fu
 ##### Recurso = Stats 
-
+Através da visualização da tabela nota-se que dentre todos os dados disponíveis, uma chamou a atenção da equipe de Gerenciamento do Projeto, temos uma controller com 271 linhas, essa model deve ser avaliada e monitorada, a decisão de refatoração dessa controller deverá ser tomada após análise prévia perante as outras controller do projeto. Se for verificado que esta model possui muito mais linhas do que as demais, ele deverá ser refatorada. 
 
 ### Cobertura de Testes 
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Coverage.png)
