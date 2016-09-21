@@ -100,7 +100,6 @@ Acesso em: 2 de setembro de 2016.
 ## 5. Suportabilidade
 Para aprimorar o suporte e manutenção da aplicação, foi criada uma Folha de Estilo do projeto com padrões de codificação e convenções de nomeação que deverão ser seguidas pelos desenvolvedores quando estiverem codificando.
 Para aprimorar o suporte e manutenção da aplicação, foi criada uma Folha de Estilo do projeto com padrões de codificação e convenções de nomeação que deverão ser seguidas pelos desenvolvedores quando estiverem codificando.
-foi criada uma Folha de Estilo do projeto com padrões de codificação e convenções de nomeação que deverão ser seguidas pelos desenvolvedores quando estiverem codificando.
 
 
 ##  6. Restrições de Design
