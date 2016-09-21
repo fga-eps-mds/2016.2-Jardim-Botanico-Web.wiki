@@ -20,9 +20,10 @@ De acordo com o Guia PMBOK, para que seja feito um plano de custos consistente, 
 "É o processo de desenvolvimento de uma estimativa de custos dos recursos monetários necessários para terminar as atividades do projeto. O principal benefício deste processo é a definição dos custos exigidos para concluir os trabalhos do projeto."(2013). Guia PMBOK (5 ed., Vol., pág. 200). GlobalStandart.
 ## 2.2	Custos com aquisições
 ### 2.2.1	Notebooks
-Os notebooks utilizados no projeto foram adquiridos individualmente por cada membro da equipe, uma vez que o uso de cada um será pessoal. A escolha dos notebooks também foi pessoal, o que causou uma certa discrepância nos valores das máquinas. O custo total com o maquinário foi de R$ XXXXX, o que gerou uma média de R$ XXXXX por máquina.
+Os notebooks utilizados no projeto foram adquiridos individualmente por cada membro da equipe, uma vez que o uso de cada um será pessoal. A escolha dos notebooks também foi pessoal, o que causou uma certa discrepância nos valores das máquinas. O custo total com o maquinário foi de R$ 59.658,00, o que gerou uma média de R$ 5965,8 por máquina.
 ### 2.2.1	Transporte
-O custo com transporte foi estimado com base no preço da passagem no DF, levando em conta que os membros da equipe teriam que pegar entre 2 e 4 linhas para ir a cada reunião. Logo, R$ 4,00 × 4 linhas/dia × 16 reuniões.
+O custo com transporte foi estimado com base no preço da passagem no DF, levando em conta que os membros da equipe teriam que pegar entre 2 e 4 linhas para ir a cada reunião. Logo, R$ 4,00 × 4 linhas/dia × 16 reuniões = R$256 x 10 membros R$ 2560,00.
+
 ### 2.2.2	Locação de espaço
 As reuniões em sua grande maioria irão acontecer em uma sala de reuniões localizada no condomínio onde um dos integrantes da equipe mora. Levando em conta o tamanho do espaço e a infra-estrutura que ele oferece, foi feita uma pesquisa e o preço médio de locação de uma sala de reuniões com o mesmo padrão é de em média R$ 650,00.
 ## 2.3	Custos com recursos humanos
@@ -41,9 +42,9 @@ A escolha de 5% do valor total do projeto se deu após uma análise dos custos e
 
 |||
 |----------------------|--------------|
-| Custo com aquisições | R$ 57.658,00 |
+| Custo com aquisições | R$ 59.658,00 |
 | Custo com recursos humanos | R$ 24.480,00 |
-| Custo total | R$ 82.138,00
+| Custo total | R$ 84.138,00
 
 # 4	Interpretação dos custos
 Durante a realização do projeto são coletadas a horas de cada membro da equipe, descrevendo as atividades e a duração das mesmas. Isso permite que ao fim de cada iteração a equipe possa apurar o seu desempenho e a harmonia com o cronograma.
