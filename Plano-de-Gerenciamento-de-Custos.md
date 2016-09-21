@@ -55,8 +55,17 @@ Durante a realização do projeto são coletadas a horas de cada membro da equip
 Essas estimativas juntas pondera as incertezas e riscos envolvidos na atividade. 
 
 ## 5.1.	A Tabela
-![](http://i63.tinypic.com/14947pj.png)
+
+
+###Estimativa da Primeira Iteração
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Web/imgs/Iteracao1.png)
 [Clique aqui](http://oi63.tinypic.com/14947pj.jpg) para visualizar melhor a imagem.
+
+###Estimativa da Segunda Iteração
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Web/imgs/Iteracao2.png)
+###Estimativa da Terceira Iteração
+![](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Web/imgs/Iteracao3.png)
+###Estimativa da Quarta Iteração
 
 Nesta tabela, as fases, macro-atividades e atividades definidas no cronograma foram inseridas na tabela de tempo/custo, seguindo o modelo das fases do UP. Essa imagem é uma parte da tabela original, ilustrando estimativas da fase de Iniciação.
 A explicação de cada coluna é descrita na tabela abaixo:
@@ -83,7 +92,6 @@ A explicação de cada coluna é descrita na tabela abaixo:
 # 6	Resultados
 
 ## 6.1 Valor Agregado da 2ª Iteração
-
 Com base no gráfico abaixo, podemos observar que o valor real do projeto, foi superior aos valores agregado e planejado. Logo, podemos chegar a conclusão de que o gasto estava sendo superior ao planejado, a partir deste fato foi observado a necessidade de um replanejamento para para alcançarmos um melhor gerenciamento da equipe. 
 
 Observando o valor agregado do projeto, temos que nem todas as tarefas foram completadas. Junto com interpretação do valor real, chegamos a conclusão de que até o final da iteração 2, estava sendo planejado e gasto um valor superior ao do agregado ao cliente, algo que confirma o planejamento errôneo das tarefas por iteração. Alguns fatos nos levaram a um planejamento errôneo do custo, como o não conhecimento da produtividade individual de cada integrante da equipe.  
