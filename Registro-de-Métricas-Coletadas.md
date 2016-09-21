@@ -11,21 +11,14 @@
 
 ##### Ferramenta = Metric_Fu
 ##### Recurso = Saikuro 
+Com base nos seguintes indicadores:
+>* Aceitável: entre 12 ... 15
 
-### Número de métodos por classe - Flay
+>* Mediano: entre 08 ... 11
 
-![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Flay.png)
+>* Excelente abaixo de 08
 
-##### Ferramenta = Metric_Fu
-##### Recurso = Flay 
-
-
-### Número de métodos por classe - Stats
-
-![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Stats.png)
-
-##### Ferramenta = Metric_Fu
-##### Recurso = Stats 
+Nota-se que a complexidade ciclomática está dentro da normalidade, apenas o arquivo users_Controller.rb encontra-se com a complexidade 08, porém com base nos indicadores definidos no Plano de Gerenciamento de qualidade, a partir de 08 a complexidade encontra-se no estado mediano. Nesse caso, a equipe de desenvolvimento deve atentar-se para que a complexidade ciclomática mantenha-se nesse patamar.
 
 ### Duplicação de Código - Flay
 
@@ -33,6 +26,15 @@
 
 ##### Ferramenta = Metric_Fu
 ##### Recurso = Flay 
+Em razão do projeto estar no início, ao final da terceira iteração o Metric_Fu Flay não encontrou código duplicado, ou seja, neste aspecto o projeto está excelente. 
+
+### Número de métodos por classe - Stats
+
+![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Stats.png)
+
+##### Ferramenta = Metric_Fu
+##### Recurso = Stats 
+Através da visualização da tabela nota-se que dentre todos os dados disponíveis, uma chamou a atenção da equipe de Gerenciamento do Projeto, temos uma model com 226 linhas, essa model deve ser avaliada e monitorada, a decisão de refatoração dessa model deverá ser tomada após análise prévia perante as outras models do projeto. Se for verificado que esta model possui muito mais linhas do que as demais, ele deverá ser refatorada. 
 
 ### Boas Práticas de projeto - Rails Best Pratices
 
@@ -45,3 +47,5 @@
 ### Cobertura de Testes 
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Coverage.png)
 ##### Ferramenta = Rspec e SimpleCov
+
+Com base nos indicadores definidos no Plano de Gerenciamento de Qualidade, a cobertura de testes satisfatória é de 90%, com base na análise fornecida pela ferramenta, nota-se que a cobertura está abaixo de 90%, neste contexto as Equipes de Gerenciameento do Projeto e Desenvolvimento do Projeto devem trabalhar juntas para melhorar o índice de cobertura de testes.
