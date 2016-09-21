@@ -71,6 +71,12 @@ Nesta tabela, as fases, macro-atividades e atividades definidas no cronograma fo
 | Custo Real | Cálculo do valor em Reais(R$) do que foi gasto pela equipe    | Multiplica-se a Duração Final Real pelo Custo hora/aluno(15,30) e por 24   |
 | Valor Planejado | Cálculo do valor em Reais(R$) do que foi planejado    | Multiplica-se a Estimativa de Duração Final pelo Custo hora/aluno(15,30) e por 24   |
 
+## 5.2.	Macro Atividades
+-Aguardando fim da iteração 4
+
+## 5.3.	Valores acumulados
+-Aguardando fim da iteração 4
+
 # 6	Resultados
 
 ## 6.1 Valor Agregado da 2ª Iteração
