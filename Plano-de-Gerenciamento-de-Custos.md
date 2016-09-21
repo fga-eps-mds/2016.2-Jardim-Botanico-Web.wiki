@@ -109,4 +109,4 @@ Com base no gráfico dos valores agregados até a terceira iteração, é possí
 
 
 
-![Agregado quarta iteração](https://i.imgsafe.org/2e0d5cf709.pngg)
+![Agregado quarta iteração](https://i.imgsafe.org/2e25f23887.png)
