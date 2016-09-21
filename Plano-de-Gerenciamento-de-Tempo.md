@@ -15,7 +15,8 @@ Para cada atividade há um membro responsável para a execução da tarefa. Em a
 ### 4.	Cronograma
 O cronograma do projeto está disponível [neste link.](https://uploaddeimagens.com.br/images/000/724/586/original/Cronograma_%284%29.png?1474468109)
 ### 5.	Gráfico de Gantt
-
+O gráfico de Gantt do projeto está disponível [neste link.]
+(https://uploaddeimagens.com.br/images/000/724/589/original/Cronograma_%285%29.png?1474468429)
 ### 6.	Controle de Mudanças
 A cada reuinião presencial, que ocorrerá aos sábados, será discutido sobre mudanças ocorridas ao longo da semana, para que ocorra boas medidas de controle da situação.  
 
