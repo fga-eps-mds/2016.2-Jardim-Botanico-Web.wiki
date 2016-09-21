@@ -13,7 +13,7 @@ Para a definição das atividades será utilizado o UP como referência, portant
 Para cada atividade há um membro responsável para a execução da tarefa. Em alguns casos, há mais de um membro responsável pela a execução da atividade. Sendo assim, os responsáveis são definidos na criação do cronograma e podem ser alterados na atividade de gerenciamento do cronograma. Além disso, é seguido também o modelo das atividades do Guia PMBOK®. 
 
 ### 4.	Cronograma
-O cronograma do projeto está disponível [neste link.](https://drive.google.com/open?id=0ByRyboh_mn4reGFSd2JmdzdQems)
+O cronograma do projeto está disponível [neste link.](https://uploaddeimagens.com.br/images/000/724/586/original/Cronograma_%284%29.png?1474468109)
 ### 5.	Gráfico de Gantt
 
 ### 6.	Controle de Mudanças
