@@ -40,3 +40,8 @@
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/RBP2.png)
 ##### Ferramenta = Metric_Fu
 ##### Recurso = Rails Best Pratices 
+
+
+### Cobertura de Testes 
+![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Coverage.png)
+##### Ferramenta = Rspec e SimpleCov
