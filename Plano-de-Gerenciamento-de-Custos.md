@@ -104,3 +104,7 @@ Observando o valor agregado do projeto, temos que nem todas as tarefas foram com
 Com base no gráfico dos valores agregados até a terceira iteração, é possível observar que o custo real acabou sendo um pouco menor que o planejado, mostrando uma evolução no planejamento do valor planejado do projeto. Porém o valor agregado continuou bem abaixo ao planejado, confirmando a não completude das atividades, ressaltando também que na iteração 3, as atividades de codificação foram iniciadas, com base na aquisição do conhecimento inicial e o começo de desenvolvimento em uma nova linguagem, foi demandado um tempo maior para a finalização dos casos de uso.    
 
 ![Agregado terceira iteração](https://i.imgsafe.org/fefa6f0040.png)
+
+## 6.3 Valor Agregado da 4ª Iteração
+
+![Agregado quarta iteração](https://i.imgsafe.org/2e0d5cf709.pngg)
