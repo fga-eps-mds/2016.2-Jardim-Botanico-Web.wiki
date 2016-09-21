@@ -35,7 +35,7 @@ ___
 
 |**Caso de Teste**|Entrada|Classes de Equivalências Válidas|Classes de Equivalências Inválidas|Status|
 |---|---|---|---|---|
-|**TC04**|Apenas visualização, nenhuma entrada|Apenas visualização, nenhuma entrada|Apenas visualização, nenhuma entrada|OK|
+|**TC04**|Apenas visualização, nenhuma entrada|Apenas visualização, nenhuma entrada|Apenas visualização,nenhuma entrada|OK|
 
 
 ## 4. C1UC4 - Recusar agendamento de visita
@@ -160,8 +160,7 @@ ___
 
 |**Caso de Teste**|Entrada|Resultado esperado|Resultado obtido|Status|
 |---|---|---|---|---|
-|**TC04**|Confirmar solicitação de visita com as informações cadastradas.|Mensagem: ” Visitação confirmada”. O status da solicitação é alterado para “Agendado”.|Mensagem: ” Visitação confirmada”.
-O status da solicitação é alterado para “Agendado”.|OK|
+|**TC04**|Confirmar solicitação de visita com as informações cadastradas.|Mensagem: ” Visitação confirmada” O status da solicitação é alterado para “Agendado”.|Mensagem: ” Visitação confirmada” O status da solicitação é alterado para “Agendado”.|OK|
 
 
 ## 4. C1UC4 - Recusar agendamento de visita
@@ -207,9 +206,7 @@ O status da solicitação é alterado para “Agendado”.|OK|
 
 |**Caso de Teste**|Entrada|Resultado esperado|Resultado obtido|Status|
 |---|---|---|---|---|
-|**TC11**|Recusar solicitação de evento com as informações cadastradas.|Mensagem: “Evento recusado”
-O status da solicitação é alterado para “Recusado por funcionario”.|Mensagem: “Evento recusado”
-O status da solicitação é alterado para “Recusado por funcionario”.|OK|
+|**TC11**|Recusar solicitação de evento com as informações cadastradas.|Mensagem: “Evento recusado” O status da solicitação é alterado para “Recusado por funcionario”.|Mensagem: “Evento recusado” O status da solicitação é alterado para “Recusado por funcionario”.|OK|
 
 
 ## 10. C2UC10 - Cancelar agendamento de evento
