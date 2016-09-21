@@ -14,23 +14,15 @@ ___
 >##### [2.3 Variáveis e Atributos](#23-variáveis-e-atributos-1)
 >##### [2.4 Constantes](#24-constantes-1)
 
-#### [3. Classes](#3-classes-1)
->##### [3.1 ](#31--1)
->##### [3.2 ](#32--1)
->##### [3.3 ](#33--1)
->##### [3.4 ](#34--1)
+#### [3. Formatação](#3-formatação-1)
+>##### [3.1 Identação](#31-identação-1)
+>##### [3.2 Tamanho máximo da linha](#32-tamanho-máximo-da-linha-1)
+>##### [3.3 Operadores](#33-operadores-1)
 
-#### [4. Formatação](#3-formatação-1)
->##### [4.1 Identação](#41-identação-1)
->##### [4.2 Tamanho máximo da linha](#42-tamanho-máximo-da-linha-1)
->##### [4.3 Operadores](#43-operadores-1)
->##### [4.4 Estruturas de controle](#44-estruturas-de-controle-1)
->##### [4.5 Estruturas de repetição](#45-estruturas-de-repetição-1)
-
-#### [5. Comentários](#5-comentários-1)
->##### [5.1 Comentário de Linha](#51-comentário-de-linha-1)
->##### [5.2 Comentário de Bloco](#52-comentário-de-bloco-1)
->##### [5.3 Cabeçalho](#53-cabeçalho-1)
+#### [4. Comentários](#4-comentários-1)
+>##### [4.1 Comentário de Linha](#41-comentário-de-linha-1)
+>##### [4.2 Comentário de Bloco](#42-comentário-de-bloco-1)
+>##### [4.3 Cabeçalho](#43-cabeçalho-1)
 
 ___
 
@@ -63,18 +55,8 @@ Tais convenções facilitaram o entendimento do código e sua manutenção, alé
 As constantes devem seguir o padrão `SCREAMING_SNAKE_CASE`.
 
 
-## 3. Classes
->### 3.1
-
->### 3.2
-
->### 3.3
-
->### 3.4
-
-
-## 4. Formatação
->### 4.1 Indentação
+## 3. Formatação
+>### 3.1 Indentação
 Para a identação use `soft tabs` de dois espaços por nível de recuo.
 
 ```Ruby
@@ -97,7 +79,7 @@ end
 >Note que não há diferença aparente entre `soft tabs` e `hard tabs`,
 porém é preferivel usar os `soft tabs`.
 
->### 4.2 Tamanho máximo da linha
+>### 3.2 Tamanho máximo da linha
 
 >Não fazer muito coisa na mesma linha. Para isso não acontecer, você deve evitar ultrapassar o limite de 80 caracteres por linha.
 >Para quebras de linha, em casos de expressões muito grandes, deve-se usar os seguintes principios:
@@ -133,7 +115,7 @@ end
 ```
 >Note que ao alinhar a nova linha com o mesmo nivel do inicio da expressão da linha anterior a visibilidade da expressão ou dos parametros fica mais facil.
 
->### 4.3 Operadores
+>### 3.3 Operadores
 
 >Use espaços antes e depois de operadores.
 
@@ -172,14 +154,10 @@ def metodo_qualquer; corpo; end
 [1, 2, 3].each { |e| puts e }
 ```
 
->### 4.4 Estruturas de Controle
->### 4.5 Estruturas de Repetição
-
-
-## 5. Comentários
+## 4. Comentários
 Todos comentarios devem ser escritos em inglês. Começam sempre com a primeira letra maiuscula e devem ser terminados com um ponto final.
 
->### 5.1 Comentário de Linha
+>### 4.1 Comentário de Linha
 >Para comentários de uma única linha deve ser utilizado `#`.
 >Um espaço deve ser dado entre o `#` e o inicio do comentario.
 
@@ -188,7 +166,7 @@ Todos comentarios devem ser escritos em inglês. Começam sempre com a primeira 
  Rails.application.initialize!
 ```
 
->### 5.2 Comentário de Bloco
+>### 4.2 Comentário de Bloco
 >Para comentários de duas ou mais linhas utiliza-se `=begin` para abrir o bloco de comentario e `=end` para fecha-lo.
 
 ```Ruby
@@ -202,7 +180,7 @@ AlgumModulo::AlgumaClasse::SOME_CONST
 ```
 Nota-se que tanto o `=begin` quanto o `=end` devem ficar sozinhos na linha.
 
->### 5.3 Cabeçalho
+>### 4.3 Cabeçalho
 >O cabeçalho deve conter o nome do arquivo, sua finalidade, a licença, o nome do projeto e o nome da universidade.
 
 ```Ruby
@@ -215,8 +193,7 @@ UnB - Universidade de Brasilia --- FGA - Faculdade de Engenharias do Gama
 =end
 ```
 
-## 6. Commits
+## 5. Commits
 Todos os commits devem ser escritos em inglês. Devem conter um titulo na primeira linha e o corpo de sua mensagem deve ser escrito nas outras linhas.
 
 
-``
