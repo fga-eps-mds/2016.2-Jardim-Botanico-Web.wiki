@@ -60,7 +60,7 @@ ___
 
 >### 1.2 Escopo
 
->O escopo tem o objetivo de descrever e apresentar as representações da arquitetura, a visão dos casos de uso, a visão do sistema em todo (lógico) e os demais tópicos relacionados à aplicação Jardim Botânico Web.
+>O escopo tem o objetivo de descrever e apresentar as representações da arquitetura, a visão dos casos de uso, a visão do sistema como um todo (lógico) e os demais tópicos relacionados à aplicação Jardim Botânico Web.
 
 
 >### 1.3 Visão Geral
@@ -69,25 +69,25 @@ ___
 
 ## 2. Representação Arquitetural
 
-A aplicação será codificada em camadas, ou seja, utilizará o modelo MVC (Model-View-Controller). Desta forma, alterações feitas no layout não afetam a manipulação de dados e estes poderão ser reorganizados sem alterar aquele.
+A aplicação será codificada em camadas e utilizará o modelo MVC (Model-View-Controller). Desta forma, alterações feitas no layout não afetarão a manipulação de dados e estes poderão ser reorganizados sem alterar aquele.
 
 
 >![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img923/1828/MWvDax.png)
 
 >* Model: É responsável pelo armazenamento dos dados, assim como sua validação e manipulação.
 >* View: A camada de interação com o usuário e também de exibição de dados.
->* Controller: É responsável por receber todas as requisições do usuário. Seus métodos, chamados actions, são responsáveis pela página, controlando qual model usar e qual view será mostrado ao usuário.
+>* Controller: É responsável por receber todas as requisições do usuário. Seus métodos, chamados actions, são responsáveis pela página, controlando qual model usar e qual view mostrar ao usuário.
 
 
 ## 3. Metas e Restrições da Arquitetura
 
->A aplicação web desenvolvida possui as seguintes restrições acerca da arquitetura:
->* Linguagem e Framework: a linguagem utilizada é o Ruby (versão 2.3.0) e o framework o Rails (versão 5.0.0.1).
->* Persistência de dados: o banco de dados utilizado é o MySQL (versão 14.14 Distribuição 5.5.50), que é relacional. Nele serão mantidos tanto os dados dos usuários como os dados utilizados por eles.
->* Rede: a aplicação só pode ser utilizada se houver acesso à internet.
->* Disponibilidade: deve-se evitar ao máximo que o sistema esteja fora do ar e garantir que, no caso de quedas, estas durem o menor tempo possível.  Assim, a manutenção do sistema deve ser feita em horários que costumam ter menor fluxo de usuários.
->* Comunicação com o usuário: A interface utilizada é simples e de fácil acesso ao usuário. A mesma deve se comportar adequadamente independente da forma de acesso: navegador, celulares ou tablet.
->* Organização: com o uso de um sistema de agendamento, os funcionários do Jardim Botânico podem administrar melhor visitas e eventos.
+>A aplicação web a ser desenvolvida possuirá as seguintes restrições de arquitetura:
+>* Linguagem e Framework: a linguagem utilizada será o Ruby (versão 2.3.0) e o framework o Rails (versão 5.0.0.1).
+>* Persistência de dados: o banco de dados utilizado será o MySQL (versão 14.14 Distribuição 5.5.50), que é relacional. Nele serão mantidos tanto os dados dos usuários como os dados utilizados por estes.
+>* Rede: a aplicação só poderá ser utilizada se houver acesso à internet.
+>* Disponibilidade: deverá ser evitado ao máximo que o sistema esteja fora do ar e garantir que, no caso de quedas, estas durem o menor tempo possível. Assim, a manutenção do sistema deverá ser feita em horários que costumam ter menor fluxo de usuários.
+>* Comunicação com o usuário: A interface utilizada deverá ser simples e de fácil acesso ao usuário. A mesma deverá se comportar adequadamente independente da forma de acesso: através de um computador, celular ou tablet.
+>* Organização: a aplicação deverá disponibilizar um sistema de agendamento, através do qual os funcionários do Jardim Botânico poderão administrar visitas e eventos agendados por usuários.
 
 
 
@@ -99,8 +99,8 @@ A aplicação será codificada em camadas, ou seja, utilizará o modelo MVC (Mod
 
 >![Imagem não carregada, por favor verifique sua conexão com a internet](https://imagizer.imageshack.us/v2/1063x601q90/922/rzKKoF.png)
 
->* **Usuário do Jardim Botânico Web:** Representa um usuário visitante que possui um cadastro no site que o permite ter acesso ao agendamento de visitas, enviar fotos, ver e editar seu perfil, além de poder visitar as demais áreas do site como: mapa interativo, espaços JBB e informações a respeito da hidrografia e educação ambiental.
->* **Usuário Cadastrado na Aplicação:** Representa um usuário visitante que não realizou nenhum tipo de cadastro no site e que tem acesso à página de cadastro, ao mapa interativo, espaços JBB e informações a respeito da hidrografia e educação ambiental.
+>* **Usuário do Jardim Botânico Web:** Representa um usuário visitante que não realizou nenhum tipo de cadastro no site e que tem acesso à página de cadastro, aos mapas interativo, aos espaços JBB e informações a respeito da hidrografia e educação ambiental.
+>* **Usuário Cadastrado na Aplicação:** Representa um usuário que possui um cadastro no site. Este cadastro permite ter acesso ao agendamento de visitas, enviar fotos, ver e editar seu perfil, além de poder visitar as demais áreas do site como: mapa interativo, espaços JBB e informações a respeito da hidrografia e educação ambiental.
 >* **Funcionário do Jardim Botânico Web :** Representa um usuário que tem acesso aos usuários agendados e pode confirmar ou cancelar as visitas.
 
 
@@ -115,23 +115,23 @@ A aplicação será codificada em camadas, ou seja, utilizará o modelo MVC (Mod
 | C1UC5 | Cancelar agendamento de visita |
 | C2UC6| Solicitar evento |
 | C2UC7| Cancelar solicitação de evento |
-| C2UC8| Confirmar agendamento de evento |	
-| C2UC9| Recusar agendamento de evento |	
-| C2UC10| Cancelar agendamento de evento |	
-| C1C2UC11| Visualizar agendamentos |	
-| C3UC12| Interagir com mapa de trilhas |	
-| C3UC13| Interagir com mapa de hidrografia |	
-| C3UC14| Interagir com mapa da vegetação |	
+| C2UC8| Confirmar agendamento de evento |
+| C2UC9| Recusar agendamento de evento |
+| C2UC10| Cancelar agendamento de evento |
+| C1C2UC11| Visualizar agendamentos |
+| C3UC12| Interagir com mapa de trilhas |
+| C3UC13| Interagir com mapa de hidrografia |
+| C3UC14| Interagir com mapa da vegetação |
 | C4UC15| Interagir com mapa de espaços JBB |
-| C1C2UC16| Manter usuário |	
-	
+| C1C2UC16| Manter usuário |
+
 
 
 ## 5. Visão Lógica
 
 >### 5.1 Visão Geral
 
->Neste projeto, tanto o back-end quanto o front-end farão uso do framework Rails. Sua organização de pastas segue a seguinte organização:
+>Neste projeto, tanto o back-end quanto o front-end farão uso do framework Rails. Sua organização de pastas seguirá a seguinte organização:
 
 >![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img922/352/azXqoV.png)
 
@@ -141,26 +141,26 @@ A aplicação será codificada em camadas, ou seja, utilizará o modelo MVC (Mod
 
 >>### 5.2.1 Data Base (Banco de Dados)
 
->>No projeto, será utilizado o banco de dados MySql, o qual englobará dados dos usuários e informações sobre o local, tais como: trilhas, hidrografia, vegetação, espaços especiais do parque e agendamento de visitas.
+>>No projeto, será utilizado o banco de dados MySql. Ele armazenará dados dos usuários e informações sobre o local, tais como: trilhas, hidrografia, vegetação, espaços especiais do parque e agendamento de visitas.
 
 >>![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img923/4298/HXKzlW.png)
 
 
 >>### 5.2.2 Views
 
->>A View é composta por 5 pastas, sendo cada uma delas responsável por uma área da interação com os usuários, além de serem implementadas usando o framework Rails e JavaScript.
+>>A View será composta por 5 pastas, sendo cada uma delas responsável por uma área da interação com os usuários, além de serem implementadas usando o framework Rails e JavaScript.
 
 >>![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img923/1952/jKYRUU.png)
 
 
 >>### 5.2.3 Models
 
->>Na Model se encontram todos os dados que foram abstraídos do mundo real. Ela é responsável pela manipulação (inserção, edição e remoção), além de também ser encarregada pelas validações.
->>As ligações abaixo representam como uma classe pode utilizar o atributo de outra. Por exemplo, o evento terá o código do ID do usuário e os espaços do Jardim Botânico que irá utilizar. <br />
+>>Na Model se encontrarão todos os dados que foram abstraídos do mundo real. Ela será responsável tanto pela manipulação (inserção, edição e remoção) quanto pelas validações destes dados.
+>>As ligações abaixo representam como uma classe poderá utilizar o atributo de outra. Por exemplo, o evento terá o código do ID do usuário e os espaços do Jardim Botânico que irá utilizar. <br />
 >>As ligações abaixo representam: <br />
-+ Associação Simples: Entre “Hydrography” e “Trail” há uma relação de contribuição dos dados da primeira com a última. <br />
-+ Associação de Agregação: Entre “Trail” e “Visitation”  há uma relação da parte em um todo, em que a primeira compõe a segunda. <br />
-+ Associação de Composição: Entre “User” e “Visitation” há relação de dependência, onde a segunda não pode existir sem a primeira.	
++ Associação Simples: Entre “Hydrography” e “Trail” haverá uma relação de contribuição dos dados da primeira com a última. <br />
++ Associação de Agregação: Entre “Trail” e “Visitation”  haverá uma relação da parte em um todo, em que a primeira compõe a segunda. <br />
++ Associação de Composição: Entre “User” e “Visitation” haverá relação de dependência, onde a segunda não pode existir sem a primeira.
 
 
 >>![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img923/5933/3xXpMw.png)
@@ -168,7 +168,7 @@ A aplicação será codificada em camadas, ou seja, utilizará o modelo MVC (Mod
 
 >>### 5.2.4 Controlers
 
->>A controller define os métodos que representam as funcionalidades da aplicação. Na arquitetura definida pelo ruby cada controller tem uma view correspondente. Cada controller manipula os dados antes dos mesmos serem enviados para a view ou para o banco de dados.
+>>A controller definirá os métodos que representam as funcionalidades da aplicação. Na arquitetura definida pelo ruby cada controller tem uma view correspondente. Cada controller manipula os dados antes dos mesmos serem enviados para a view ou para o banco de dados.
 
 
 >>![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img922/9445/rF6XsJ.png)
@@ -181,7 +181,3 @@ A aplicação será codificada em camadas, ou seja, utilizará o modelo MVC (Mod
 IBM Knowledge Center: Definindo a arquitetura de um projeto de software. Disponível em: <https://www.ibm.com/developerworks/community/blogs/fd26864d-cb41-49cf-b719-d89c6b072893/entry/net_definindo_a_arquitetura_de_um_projeto_de_software1?lang=en> Acessado em: 22/08/2016 às 18:00
 
 Fuentes, Vinícius B..Ruby on Rails: Colocando sua aplicação nos trilhos.1ª ed. São Paulo, Villa Mariana: Casa do codigo, 2012.
-
-
-
-
