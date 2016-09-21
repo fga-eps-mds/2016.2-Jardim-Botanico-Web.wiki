@@ -7,7 +7,7 @@ Nosso protótipo de alta fidelidade foi feito de modo iterativo para que todos p
 ##Imagens:
 
 ####Welcome:
-![Imagem não carregada, por favor verifique sua conexão com a internet](https://uploaddeimagens.com.br/images/000/724/334/original/welcome.jpg?1474427260)
+![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img924/859/dHG9P2.jpg)
 
 ####Cadastrar:
 ![Imagem não carregada, por favor verifique sua conexão com a internet]
