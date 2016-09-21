@@ -171,7 +171,7 @@ A aplicação será codificada em camadas, ou seja, utilizará o modelo MVC (Mod
 >>A controller define os métodos que representam as funcionalidades da aplicação. Na arquitetura definida pelo ruby cada controller tem uma view correspondente. Cada controller manipula os dados antes dos mesmos serem enviados para a view ou para o banco de dados.
 
 
->>![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img921/2598/12s39T.png)
+>>![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img922/9445/rF6XsJ.png)
 
 
 
