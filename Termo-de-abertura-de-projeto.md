@@ -5,7 +5,7 @@
 
 | Data  | Versão | Descrição                       | Responsável    |
 |-------|--------|---------------------------------|----------------|
-| 22/08 | 1.0    | inclusão dos tópicos principais | Nicácio Arruda |
+| 22/08 | 1.0    | Inclusão dos tópicos principais | Nicácio Arruda |
 | 25/08 | 1.1    | Complementação de tópicos       | Nicácio Arruda |
 | 02/09 | 1.2    | Atualização das datas, entregáveis e tabela do tópico 7       | João Paulo |
 | 17/09 | 1.3    | Acréscimo das estimativas do custo, tópico 6       | Nicácio Arruda |
