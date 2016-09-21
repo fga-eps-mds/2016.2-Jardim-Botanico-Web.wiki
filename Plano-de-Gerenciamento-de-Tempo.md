@@ -13,12 +13,21 @@ Para a definição das atividades será utilizado o UP como referência, portant
 Para cada atividade há um membro responsável para a execução da tarefa. Em alguns casos, há mais de um membro responsável pela a execução da atividade. Sendo assim, os responsáveis são definidos na criação do cronograma e podem ser alterados na atividade de gerenciamento do cronograma. Além disso, é seguido também o modelo das atividades do Guia PMBOK®. 
 
 ### 4.	Cronograma
-O cronograma do projeto está disponível [neste link.](https://uploaddeimagens.com.br/images/000/724/586/original/Cronograma_%284%29.png?1474468109)
+O cronograma é uma lista de atividades definidas no projeto, sendo que é possível observar alguns atributos de cada atividade. São eles:
+
+* Data de início e fim de cada atividade;
+* Responsáveis por cada atividade;
+* Percentual de completude da atividade;
+* Predecessores de cada atividade (se houver);
+
+
+O cronograma do projeto está disponível [neste link.](https://uploaddeimagens.com.br/images/000/724/597/original/Cronograma_%286%29.png?1474469411)
+
 ### 5.	Gráfico de Gantt
 O gráfico de Gantt do projeto está disponível [neste link.]
 (https://uploaddeimagens.com.br/images/000/724/589/original/Cronograma_%285%29.png?1474468429)
 ### 6.	Controle de Mudanças
-A cada reuinião presencial, que ocorrerá aos sábados, será discutido sobre mudanças ocorridas ao longo da semana, para que ocorra boas medidas de controle da situação.  
+A cada reunião presencial, que ocorrerá aos sábados, será discutido sobre mudanças ocorridas ao longo da semana, para que ocorra boas medidas de controle da situação.  
 
 ### 7.	Buffer do Tempo
 As atividades devem ser monitoradas ao longo do tempo utilizando o cronograma para o acompanhamento, se por ventura alguma ou mais atividades atrasarem, as mesmas serão controladas adiando-as conforme o atraso sem afetar as atividade dependentes. Portanto, cada atividade deve ser concluída dois dias antes da data definida no cronograma, promovendo uma revisão eficiente e evitando atrasos das tarefas.
