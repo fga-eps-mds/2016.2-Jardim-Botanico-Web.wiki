@@ -43,12 +43,7 @@ Definidos os riscos que tem o maior impacto, e como isso pode influenciar direta
 
 A escolha de 5% do valor total do projeto se deu após uma análise dos custos e dos riscos, como mudanças tardias no RUP são caras, a reserva se dá para tentar mitigar um possível aumento no custo do projeto. Caso não ocorra nenhuma mudança e o valor final seja correspondente ao valor estimado, 5% é um valor irrisório a ser pago, levando em consideração o benefício que isso pode trazer.
 
-|||
-|----------------------|--------------|
-| Custo com aquisições | R$ 59.658,00 |
-| Custo com recursos humanos | R$ 24.480,00 |
-| Custo total | R$ 84.138,00
-
+![valores acumulados](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/valoresacuumulados.png)
 # 4	Interpretação dos custos
 Durante a realização do projeto são coletadas a horas de cada membro da equipe, descrevendo as atividades e a duração das mesmas. Isso permite que ao fim de cada iteração a equipe possa apurar o seu desempenho e a harmonia com o cronograma.
 
