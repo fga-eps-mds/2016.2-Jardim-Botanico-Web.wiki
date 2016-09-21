@@ -141,25 +141,25 @@ Esse indicador não possuirá um número definido, mas serão utilizados compara
 Esse indicador não possuirá um número definido, mas serão utilizados comparações entre os métodos do projeto, visando identificar métodos com muitas linhas, gerando baixa coesão. Após serem identificadas, serão submetidas a refatoração; 
 
 * Indicador para a cobertura de testes: 
-O CodeClimate, ferramenta escolhida para essa funcionalidade, analisa o código e verifica a cobertura de testes, fornecendo um número que representa o percentual da cobertura. A cobertura de testes mínima será 90%, a classificação de qualidade adotada será:
+O SimpleCov, ferramenta escolhida para essa funcionalidade, analisa o código e verifica a cobertura de testes, fornecendo um número que representa o percentual da cobertura. A cobertura de testes mínima será 30%, a classificação de qualidade adotada será:
 
-> Aceitável: 90%
+> Aceitável: 30%
 
-> Mediano: entre 91% ... 95%
+> Mediano: entre 31% ... 89%
 
-> Excelente: entre 95% ... 100%
+> Excelente: entre 90% ... 100%
 
 * Indicador para o CodeClimate:
 O indice do CodeClimate esbelece 4 para uma nota máxima para a qualidade, e zero para o pior caso. Neste contexto a classificação de qualidade adota será: 
 
 > Aceitável: Acima de 2%
 
-> Mediano: entre 2.5% ... 3%
+> Mediano: entre 2.5% ... 3.5%
 
-> Excelente: entre 3.5% ... 4%
+> Excelente: entre 3.6% ... 4%
 
 ####5.2.3 Periodicidade
-As medições serão coletadas ao fim das interações do projeto. O planejamento do projeto prevê 5 iterações, ou seja espera-se que hajam ao menos cinco aferições de qualidade. 
+As medições serão coletadas ao fim das interações do projeto. O planejamento do projeto prevê 4 iterações. Espera-se que hajam ao menos duas aferições de qualidade. 
 
 
 ###6. Tomada de decisões 
