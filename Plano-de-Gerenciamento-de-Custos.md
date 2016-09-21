@@ -107,4 +107,6 @@ Com base no gráfico dos valores agregados até a terceira iteração, é possí
 
 ## 6.3 Valor Agregado da 4ª Iteração
 
+
+
 ![Agregado quarta iteração](https://i.imgsafe.org/2e0d5cf709.pngg)
