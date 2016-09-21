@@ -58,7 +58,7 @@ Com base na tabela obtida nota-se que existem pequenas alterações que devem se
 
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/visitations_controller.png)
 
-![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/users_controller.png)
+![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/users-controller.png)
 
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/visitation.png)
 
