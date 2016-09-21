@@ -6,8 +6,10 @@
 | 25/08 | 1.2    | Adição dos tópicos 3, 4 e 5 | Daniel Teles |
 | 27/08 | 1.3    | Revisão do tópico 2 | Daniel Teles |
 | 19/09 | 1.4    | Revisão do tópico 5 | Gustavo Moreira |
-| 20/09 | 1.5    | Acrescentando tópico | Adailson Santos |
-| 20/09 | 1.6    | Acrescentando Valores no tópico 2.1, 2.2 e 3 | Adailson Santos |
+| 20/09 | 1.5    | Acrescentando valores referente a locomoção | Nicácio Arruda |
+| 20/09 | 1.6    | Acrescentando tópico | Adailson Santos |
+| 20/09 | 1.7    | Acrescentando Valores no tópico 2.1, 2.2 e 3 | Adailson Santos |
+| 21/09 | 1.8    | Acrescentando imagens de estimativa | Nicácio Arruda |
 
 # 1.	Propósito
 Este documento tem como finalidade descrever como a equipe irá lidar com os custos do projeto. Identificando os procedimentos e as estratégias utilizadas, bem como os resultados obtidos. A atividade de gerenciamento de custos engloba todo o processo de planejamento.
