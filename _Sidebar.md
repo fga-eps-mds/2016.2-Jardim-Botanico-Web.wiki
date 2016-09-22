@@ -1,8 +1,7 @@
 ### Gestão de Projeto
-[Termo de abertura de projeto](https://docs.google.com/presentation/d/1dIBCXae9ozvTlZtB-AvxQlPU1jaNujJecf43CpVqOl4/edit#slide=id.g173875182f_11_9)
 
+[Apresentação](https://docs.google.com/presentation/d/1dIBCXae9ozvTlZtB-AvxQlPU1jaNujJecf43CpVqOl4/edit#slide=id.g173875182f_11_9)
 
-### Gestão de Projeto
 [Termo de abertura de projeto](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki/Termo-de-abertura-de-projeto)
 
 [Registro das partes interessadas](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki/Registro-das-partes-interessadas)
