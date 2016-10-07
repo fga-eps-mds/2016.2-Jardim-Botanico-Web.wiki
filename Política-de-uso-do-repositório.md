@@ -25,10 +25,29 @@ git commit -s
 
 Onde após o comando será aberto o editor de texto utilizado pelo usuário e ele deve colocar o seguinte padrão:
 
->![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img921/6412/hEad48.png)
+
+>![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img921/4092/y2MqzK.png)
 
 Com um título para o commit, o nome da tarefa em desenvolvimento, uma breve descrição para o que foi feito naquele commit e o *Signed-off-by: "Nome do Usuario" <example@email.com>* mesmo se o commit foi dado apenas por uma pessoa. Ao fazer pareamento ou dojo deve haver o *Signed-off-by* com todos os contribuidores.
 
->![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img921/452/Onwdvm.png)
+Para commits pareados deve-se usar:
+```
+git commit --author user_name
+```
+Onde user_name é o nome do usuario com o qual você está pareando.
+
+>![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img922/1792/mL5vQZ.png)
+
+
+Exemplificando:
+
+```
+git commit --author Nicacioneto
+```
+Nesse exemplo, o usuario está pareando com 'Nicacioneto'
+
+No git aparecerá assim:
+>![Imagem não carregada, por favor verifique sua conexão com a internet](http://imageshack.com/a/img923/8324/48cBtu.png)
+
 
 A issue deverá obrigatoriamente estar assinada para algum membro da equipe(caso esteja sendo realizado o pareamento previsto no XP a issue deverá estar assinada para a dupla). A issue deverá ter uma label para indicar o seu estado e após a sua conclusão e integração deverá ser fechada.
