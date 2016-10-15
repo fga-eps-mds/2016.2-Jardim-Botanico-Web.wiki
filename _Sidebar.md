@@ -12,6 +12,7 @@
   * [Sprint 0]
 
 [Quadro de Conhecimento](https://docs.google.com/spreadsheets/d/1zDvs-c2f4HCV7XsuQa78Kun6KrcDkiAg--V0hf4kC-I/edit#gid=649207614)
+
 [Quadro de Pareamento](https://docs.google.com/spreadsheets/d/1zDvs-c2f4HCV7XsuQa78Kun6KrcDkiAg--V0hf4kC-I/edit#gid=536379601)
 
 ### Apresentações
