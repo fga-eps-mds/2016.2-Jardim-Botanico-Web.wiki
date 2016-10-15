@@ -11,8 +11,8 @@
 * __Sprints__
   * [Sprint 0]
 
-[__Quadro de Conhecimento__](https://docs.google.com/spreadsheets/d/1zDvs-c2f4HCV7XsuQa78Kun6KrcDkiAg--V0hf4kC-I/edit#gid=649207614)
-[__Quadro de Pareamento__](https://docs.google.com/spreadsheets/d/1zDvs-c2f4HCV7XsuQa78Kun6KrcDkiAg--V0hf4kC-I/edit#gid=536379601)
+[Quadro de Conhecimento](https://docs.google.com/spreadsheets/d/1zDvs-c2f4HCV7XsuQa78Kun6KrcDkiAg--V0hf4kC-I/edit#gid=649207614)
+[Quadro de Pareamento](https://docs.google.com/spreadsheets/d/1zDvs-c2f4HCV7XsuQa78Kun6KrcDkiAg--V0hf4kC-I/edit#gid=536379601)
 
 ### Apresentações
 [Release 1](https://docs.google.com/presentation/d/1dIBCXae9ozvTlZtB-AvxQlPU1jaNujJecf43CpVqOl4/edit#slide=id.g173875182f_11_9)
