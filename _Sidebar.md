@@ -19,8 +19,6 @@
 
 [EVM]()
 
-[Burndown]()
-
 ### Apresentações
 [Release 1](https://docs.google.com/presentation/d/1dIBCXae9ozvTlZtB-AvxQlPU1jaNujJecf43CpVqOl4/edit#slide=id.g173875182f_11_9)
 
