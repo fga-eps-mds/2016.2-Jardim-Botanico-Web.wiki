@@ -9,6 +9,8 @@
 ### Release 2
 [**Planejamento da Release**](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Planejamento-da-Release)
 
+[**Backlog do Produto**](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Backlog-do-Produto)
+
 * __Sprints__
   * [Sprint 0]
   * [Sprint 1]
