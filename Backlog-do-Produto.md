@@ -111,3 +111,46 @@
 **Desejo** ter acesso ao mapa de vegetações do JBB
 
 **Para** que eu possa conhecer suas características
+
+## Histórias Técnicas
+
+### TS01 - Refatoração de Código - Pontuação em análise
+
+**Como** Desenvolvedor
+
+**Desejo** refatorar os códigos das sprints anteriores
+
+**Para** que eu possa melhorar a estrutura interna do código
+
+### TS02 - Internacionalização - Pontuação em análise
+
+**Como** Desenvolvedor
+
+**Desejo** aplicar a internacionalização na aplicação
+
+**Para** que eu possa utilizar o idioma de meu interesse
+
+### TS03 - Deploy - Pontuação em análise
+
+**Como** Desenvolvedor
+
+**Desejo** fazer o deploy da aplicação
+
+**Para** que eu possa acessar a aplicação pela internet
+
+### TS04 - Testes Unitários - Pontuação em análise
+
+**Como** Desenvolvedor
+
+**Desejo** fazer os testes unitários restantes
+
+**Para** que eu possa melhorar a qualidade interna do código
+
+### TS05 - Testes de Aceitação - 2 pontos
+
+**Como** Desenvolvedor
+
+**Desejo** fazer os testes de aceitação
+
+**Para** que eu possa melhorar a qualidade do código de front-end
+
