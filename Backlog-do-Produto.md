@@ -2,7 +2,7 @@
 
 ### US01- Formulário de Evento - 1 Ponto
 
-**Como** Usuário*
+**Como** Usuário
 
 **Desejo** preencher o formulário de evento
 
