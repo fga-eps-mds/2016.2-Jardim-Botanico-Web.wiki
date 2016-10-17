@@ -122,7 +122,7 @@
 
 **Para** que eu possa melhorar a estrutura interna do código
 
-### TS02 - Internacionalização - Pontuação em análise
+### TS02 - Internacionalização - 2 pontos
 
 **Como** Desenvolvedor
 
@@ -130,7 +130,7 @@
 
 **Para** que eu possa utilizar o idioma de meu interesse
 
-### TS03 - Deploy - Pontuação em análise
+### TS03 - Deploy - 5 pontos
 
 **Como** Desenvolvedor
 
