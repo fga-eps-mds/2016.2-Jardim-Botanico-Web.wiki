@@ -72,7 +72,7 @@
 
 **Para** que eu tenha conhecimento em um determinado período de tempo da quantidade de eventos e visitas
 
-### US10 - Visualizar Agenda - 2 Ponto
+### US10 - Visualizar Agenda - 2 Pontos
 
 **Como** Usuário
 
