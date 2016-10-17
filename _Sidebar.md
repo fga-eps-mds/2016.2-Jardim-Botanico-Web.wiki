@@ -7,6 +7,7 @@
 [__Postmortem__](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki)
 
 ### Release 2
+[Planejamento da Release](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Planejamento-da-Release)
 
 * __Sprints__
   * [Sprint 0]
