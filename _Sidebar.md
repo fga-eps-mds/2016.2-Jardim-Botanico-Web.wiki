@@ -12,7 +12,7 @@
 [**Backlog do Produto**](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Backlog-do-Produto)
 
 * __Sprints__
-  * [Sprint 0]
+  * [**Sprint 0**](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-0)
   * [Sprint 1]
   * [Sprint 2]
 
