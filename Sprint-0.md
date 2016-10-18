@@ -9,7 +9,7 @@ O time definiu que a Sprint 0 seria apenas para consertar e refinar algumas func
 
 Como foi uma Sprint de Refinação e Análise dos documentos, não houve responsabilidades de P.O e Scrum Master totalmente definidas. As atividades desses papeis foram distribuída entre os Gerentes de Projetos.
 
-## 2. Histórias de Usuário
+## 1.3. Histórias de Usuário
 
 ### **Notify change of Visit's status with email**
 
@@ -76,3 +76,50 @@ Como foi uma Sprint de Refinação e Análise dos documentos, não houve respons
 
 * Informar por email a aceitação da evento
 
+# 2. Quadros
+
+## 2.1 Quadro de Conhecimento
+
+## 2.2 Quadro de Pareamento
+
+## 2.3 Retrospectiva
+
+# 3. Resultados
+
+## 3.1 Burndown
+
+## 3.2 Velocity
+
+## 3.3 EVM
+
+## 3.4 Qualidade
+
+### Cobertura (Rspec)
+
+[IMAGENS]
+
+Descrição:
+
+### Rails Bests Pratiques
+
+[IMAGENS]
+
+Descrição:
+
+### Saikuro
+
+[IMAGENS]
+
+Descrição:
+
+### Stats
+
+[IMAGENS]
+
+Descrição:
+
+### Flay
+
+[IMAGENS]
+
+Descrição:
