@@ -1,0 +1,78 @@
+# 1. Planejamento da Sprint
+
+## 1.1 Backlog da Sprint
+O time definiu que a Sprint 0 seria apenas para consertar e refinar algumas funcionalidades pendentes da Release anterior, portanto, não houve pontuação para essas histórias.
+
+[IMAGEM TABELA BACKLOG]
+
+## 1.2 Papeis
+
+Como foi uma Sprint de Refinação e Análise dos documentos, não houve responsabilidades de P.O e Scrum Master totalmente definidas. As atividades desses papeis foram distribuída entre os Gerentes de Projetos.
+
+## 2. Histórias de Usuário
+
+### **Notify change of Visit's status with email**
+
+**Eu** como usuário
+
+**Desejo** receber informações por email
+
+**Para** que eu possa saber a situação da visita
+
+**Critérios de aceitação:**
+* Informar por email o cancelamento da visita
+* Informar por email a razão para o cancelamento
+* Informar por email a aceitação da visita
+
+### **Changing visitation's form**
+
+**Eu** como usuário
+
+**Desejo** de solicitar uma visita
+
+**Para** que eu possa conhecer o Jardim Botânico de Brasília
+
+**Critérios de aceitação:**
+
+* Mostrar custo da visita
+
+* Poder adicionar quantas pessoas acima e abaixo de 12 anos participarão
+
+* Mostrar opção de pagamento
+
+### **Display event**
+
+**Eu** como usuário
+
+**Desejo** de acessar meus eventos
+
+**Para** que eu possa acomanhar minhas solicitações
+
+**Critérios de aceitação:**
+
+* Link na parte superior da tela para redirecionar a página
+
+* Mostrar todas as informações do evento na tela de acompanhamento
+
+* Poder realizar alterações a partir dessa tela
+
+### **Change Event's form**
+
+[escrever história]
+
+**Notify change of Event's status with email**
+
+**Eu** como usuário
+
+**Desejo** receber informações por email
+
+**Para** que eu possa saber a situação do evento
+
+**Critérios de aceitação:**
+
+* Informar por email o cancelamento do evento
+
+* Informar por email a razão para o cancelamento
+
+* Informar por email a aceitação da evento
+
