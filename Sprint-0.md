@@ -3,7 +3,7 @@
 ## 1.1 Backlog da Sprint
 O time definiu que a Sprint 0 seria apenas para consertar e refinar algumas funcionalidades pendentes da Release anterior, portanto, não houve pontuação para essas histórias.
 
-[IMAGEM TABELA BACKLOG]
+![Backlog da Sprint](https://uploaddeimagens.com.br/images/000/748/706/full/Backlog_Sprint_0.png?1476839041)
 
 ## 1.2 Papeis
 
