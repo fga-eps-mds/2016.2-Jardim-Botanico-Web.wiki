@@ -79,7 +79,7 @@ Como foi uma Sprint de Refinação e Análise dos documentos, não houve respons
 # 2. Quadros
 
 ## 2.1 Quadro de Conhecimento
-
+![Quadro de Conhecimento](https://uploaddeimagens.com.br/images/000/748/727/original/Quadro_de_Conhecimento.png?1476840308)
 ## 2.2 Quadro de Pareamento
 
 ## 2.3 Retrospectiva
