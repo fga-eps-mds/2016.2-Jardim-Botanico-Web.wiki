@@ -84,6 +84,27 @@ Como foi uma Sprint de Refinação e Análise dos documentos, não houve respons
 
 ## 2.3 Retrospectiva
 
+| Gostei | Gostaria |
+|--------|----------|
+| Aprendizado da linguagem | Pontualidade |
+| Reuniões aos sábados | Resolução de conflitos no código |
+| Cobrança foi coerente | Reuniões com horário definido |
+| Interação entre GPP e MDS | Distribuição entre backend e frontend |
+| Auxílio de GPP e coaches nas dificuldades | Não haver atrasos no cronograma |
+| Grupo de GPP | Mais dados do JBB |
+| Coaches | Que o notebook não tivesse quebrado |
+| View bonita | De não perder aulas |
+| View Welcome | De resolver o problema do phone a tempo |
+| Relação de commits | Que houvesse melhor comunicação |
+| Git pull --rebase | Que não fosse necessário refazer os formulários |
+| Muitos commits | Ter mais dados dos formulários do JBB |
+| Vagrant | De fazer menos diagramações |
+| Boa documentação | Fazer diagramas corretos |
+| Validações sem Gem | Não errar nos diagramas |
+| Relação entre GPP-MDS e MDS-MDS | |
+| Reação do cliente com o resultado | |
+| Cliente se oferecer para participar do processo | |
+
 # 3. Resultados
 
 ## 3.1 Burndown
