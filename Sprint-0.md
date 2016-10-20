@@ -107,13 +107,7 @@ Como foi uma Sprint de Refinação e Análise dos documentos, não houve respons
 
 # 3. Resultados
 
-## 3.1 Burndown
-
-## 3.2 Velocity
-
-## 3.3 EVM
-
-## 3.4 Qualidade
+## 3.1 Qualidade
 
 ### Cobertura (Rspec)
 
