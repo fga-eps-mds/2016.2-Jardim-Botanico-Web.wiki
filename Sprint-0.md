@@ -116,26 +116,21 @@ Como foi uma Sprint de Refinação e Análise dos documentos, não houve respons
 Descrição:
 
 ### Rails Bests Pratiques
-
-![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Web/imgs/Sprint0Seleção_005.png)
+![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Sprint0Selecao_001.png)
 Descrição:
 
 ### Saikuro
 
-![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Sprint0Seleção_002.png)
 Descrição:
 
 ### Stats
 
-![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Sprint0Seleção_003.png)
 
-![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Sprint0Seleção_004.png)
 
 
 Descrição:
 
 ### Flay
 
-![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Sprint0Seleção_005.png)
 
 Descrição:
