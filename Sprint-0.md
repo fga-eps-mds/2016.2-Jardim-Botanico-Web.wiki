@@ -117,24 +117,25 @@ Descrição:
 
 ### Rails Bests Pratiques
 
-[IMAGENS]
-
+![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Sprint0Seleção_001.png)
 Descrição:
 
 ### Saikuro
 
-[IMAGENS]
-
+![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Sprint0Seleção_002.png)
 Descrição:
 
 ### Stats
 
-[IMAGENS]
+![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Sprint0Seleção_003.png)
+
+![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Sprint0Seleção_004.png)
+
 
 Descrição:
 
 ### Flay
 
-[IMAGENS]
+![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Sprint0Seleção_005.png)
 
 Descrição:
