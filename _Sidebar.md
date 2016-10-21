@@ -4,7 +4,7 @@
 
 [__Artefatos de Gerenciamento (GPP)__](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Artefatos-de-Gerenciamento-(GPP))
 
-[__Postmortem__](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki)
+[__Postmortem__](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Postmortem)
 
 ### Release 2
 [**Planejamento da Release**](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Planejamento-da-Release)
