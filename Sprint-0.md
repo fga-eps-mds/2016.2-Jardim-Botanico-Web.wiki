@@ -128,6 +128,8 @@ Alguns dos problemas apontados se devem ao fato da existencia de helpers vazios,
 
 ### Saikuro
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Sprint0Selecao_002.png)
+![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Selecao_017.png)
+![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Selecao_018.png)
 
 Análise dos resultados:
 
@@ -138,9 +140,11 @@ Descrição:
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Sprint0Selecao_003.png)
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Sprint0Selecao_004.png)
 
-Descrição:
+Análise dos resultados:
+
 
 ### Flay
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Sprint0Selecao_005.png)
+![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Selecao_019.png)
 
-Descrição:
+Análise dos resultados:

@@ -12,17 +12,24 @@
 
 [IMAGENS]
 
-Descrição:
+Análise dos resultados:
 
 ### Rails Bests Pratiques
 
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Sprint1Selecao_006.png)
-Descrição:
+![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Selecao_020.png)
+
+Análise dos resultados:
 
 ### Saikuro
 
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Sprint1Selecao_007.png)
-Descrição:
+![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Selecao_021.png)
+![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Selecao_022.png)
+![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Selecao_023.png)
+
+
+Análise dos resultados:
 
 ### Stats
 
@@ -31,10 +38,12 @@ Descrição:
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Sprint1Selecao_009.png)
 
 
-Descrição:
+Análise dos resultados:
 
 ### Flay
 
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Sprint1Selecao_010.png)
+![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Selecao_024.png)
 
-Descrição:
+
+Análise dos resultados:
