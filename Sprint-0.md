@@ -120,17 +120,17 @@ Descrição:
 Descrição:
 
 ### Saikuro
+![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Sprint0Selecao_002.png)
 
 Descrição:
 
 ### Stats
-
-
-
+![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Sprint0Selecao_003.png)
+![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Sprint0Selecao_004.png)
 
 Descrição:
 
 ### Flay
-
+![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Sprint0Selecao_005.png)
 
 Descrição:
