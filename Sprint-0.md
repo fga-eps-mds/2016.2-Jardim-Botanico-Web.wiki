@@ -117,10 +117,20 @@ Descrição:
 
 ### Rails Bests Pratiques
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Sprint0Selecao_001.png)
-Descrição:
+
+![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Seleção_016.png)
+
+Análise dos resultados:
+
+A partir da análise deste gráfico, percebe-se que existem 34 pontos que apresentam alguma divergência quanto as boas práticas de arquitetura. A equipe analisou esses pontos e concluiu que não há a necessidade de refatoração neste momento. Decidindo assim que a refatoração deverá ocorrer em um momento de maior criticidade.
+
+Alguns dos problemas apontados se devem ao fato da existencia de helpers vazios, métodos que não estão sendo utilizados e parcelas de código em local indevido.
 
 ### Saikuro
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Sprint0Selecao_002.png)
+
+Análise dos resultados:
+
 
 Descrição:
 
