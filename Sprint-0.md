@@ -1,0 +1,140 @@
+# 1. Planejamento da Sprint
+
+## 1.1 Backlog da Sprint
+O time definiu que a Sprint 0 seria apenas para refatorar e refinar algumas funcionalidades pendentes da Release anterior, portanto, não houve pontuação para essas histórias.
+
+![Backlog da Sprint](https://uploaddeimagens.com.br/images/000/748/706/full/Backlog_Sprint_0.png?1476839041)
+
+## 1.2 Papeis
+
+Como foi uma Sprint de Refinação e Análise dos documentos, não houve responsabilidades de P.O e Scrum Master totalmente definidas. As atividades desses papeis foram distribuída entre os Gerentes de Projetos.
+
+## 1.3. Histórias de Usuário
+
+### **Notify change of Visit's status with email**
+
+**Eu** como usuário
+
+**Desejo** receber informações por email
+
+**Para** que eu possa saber a situação da visita
+
+**Critérios de aceitação:**
+* Informar por email o cancelamento da visita
+* Informar por email a razão para o cancelamento
+* Informar por email a aceitação da visita
+
+### **Changing visitation's form**
+
+**Eu** como usuário
+
+**Desejo** de solicitar uma visita
+
+**Para** que eu possa conhecer o Jardim Botânico de Brasília
+
+**Critérios de aceitação:**
+
+* Mostrar custo da visita
+
+* Poder adicionar quantas pessoas acima e abaixo de 12 anos participarão
+
+* Mostrar opção de pagamento
+
+### **Display event**
+
+**Eu** como usuário
+
+**Desejo** de acessar meus eventos
+
+**Para** que eu possa acomanhar minhas solicitações
+
+**Critérios de aceitação:**
+
+* Link na parte superior da tela para redirecionar a página
+
+* Mostrar todas as informações do evento na tela de acompanhamento
+
+* Poder realizar alterações a partir dessa tela
+
+### **Change Event's form**
+
+[escrever história]
+
+**Notify change of Event's status with email**
+
+**Eu** como usuário
+
+**Desejo** receber informações por email
+
+**Para** que eu possa saber a situação do evento
+
+**Critérios de aceitação:**
+
+* Informar por email o cancelamento do evento
+
+* Informar por email a razão para o cancelamento
+
+* Informar por email a aceitação da evento
+
+# 2. Quadros
+
+## 2.1 Quadro de Conhecimento
+![Quadro de Conhecimento](https://uploaddeimagens.com.br/images/000/748/727/original/Quadro_de_Conhecimento.png?1476840308)
+## 2.2 Quadro de Pareamento
+![pareamento-0](https://uploaddeimagens.com.br/images/000/750/408/full/Pareamento-0.png?1476982807)
+## 2.3 Retrospectiva
+
+| Gostei | Gostaria |
+|--------|----------|
+| Aprendizado da linguagem | Pontualidade |
+| Reuniões aos sábados | Resolução de conflitos no código |
+| Cobrança foi coerente | Reuniões com horário definido |
+| Interação entre GPP e MDS | Distribuição entre backend e frontend |
+| Auxílio de GPP e coaches nas dificuldades | Não haver atrasos no cronograma |
+| Grupo de GPP | Mais dados do JBB |
+| Coaches | Que o notebook não tivesse quebrado |
+| View bonita | De não perder aulas |
+| View Welcome | De resolver o problema do phone a tempo |
+| Relação de commits | Que houvesse melhor comunicação |
+| Git pull --rebase | Que não fosse necessário refazer os formulários |
+| Muitos commits | Ter mais dados dos formulários do JBB |
+| Vagrant | De fazer menos diagramações |
+| Boa documentação | Fazer diagramas corretos |
+| Validações sem Gem | Não errar nos diagramas |
+| Relação entre GPP-MDS e MDS-MDS | |
+| Reação do cliente com o resultado | |
+| Cliente se oferecer para participar do processo | |
+
+# 3. Resultados
+
+## 3.1 Qualidade
+
+### Cobertura (Rspec)
+
+[IMAGENS]
+
+Descrição:
+
+### Rails Bests Pratiques
+
+[IMAGENS]
+
+Descrição:
+
+### Saikuro
+
+[IMAGENS]
+
+Descrição:
+
+### Stats
+
+[IMAGENS]
+
+Descrição:
+
+### Flay
+
+[IMAGENS]
+
+Descrição:

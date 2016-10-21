@@ -7,11 +7,22 @@
 [__Postmortem__](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki)
 
 ### Release 2
+[**Planejamento da Release**](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Planejamento-da-Release)
+
+[**Backlog do Produto**](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Backlog-do-Produto)
 
 * __Sprints__
-  * [Sprint 0]
+  * [**Sprint 0**](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-0)
+  * [Sprint 1]
+  * [Sprint 2]
+
+[**Quadro de Conhecimento**](https://docs.google.com/spreadsheets/d/1zDvs-c2f4HCV7XsuQa78Kun6KrcDkiAg--V0hf4kC-I/edit#gid=649207614)
+
+[**Quadro de Pareamento**](https://docs.google.com/spreadsheets/d/1zDvs-c2f4HCV7XsuQa78Kun6KrcDkiAg--V0hf4kC-I/edit#gid=536379601)
+
+[**EVM**]()
 
 ### Apresentações
-[Release 1](https://docs.google.com/presentation/d/1dIBCXae9ozvTlZtB-AvxQlPU1jaNujJecf43CpVqOl4/edit#slide=id.g173875182f_11_9)
+[**Release 1**](https://docs.google.com/presentation/d/1dIBCXae9ozvTlZtB-AvxQlPU1jaNujJecf43CpVqOl4/edit#slide=id.g173875182f_11_9)
 
-[Release 2](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki/)
+[**Release 2**](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki/)
