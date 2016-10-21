@@ -118,7 +118,7 @@ Descrição:
 ### Rails Bests Pratiques
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Sprint0Selecao_001.png)
 
-![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Seleção_016.png)
+![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Selecao_016.png)
 
 Análise dos resultados:
 
