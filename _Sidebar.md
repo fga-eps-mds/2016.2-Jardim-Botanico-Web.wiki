@@ -14,7 +14,7 @@
 * __Sprints__
   * [**Sprint 0**](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-0)
   * [**Sprint 1**](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-1)
-  * [Sprint 2]
+  * [**Sprint 2**](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-2)
 
 [**Quadro de Conhecimento**](https://docs.google.com/spreadsheets/d/1zDvs-c2f4HCV7XsuQa78Kun6KrcDkiAg--V0hf4kC-I/edit#gid=649207614)
 
