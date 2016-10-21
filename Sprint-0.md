@@ -117,7 +117,7 @@ Descrição:
 
 ### Rails Bests Pratiques
 
-![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Sprint0Seleção_001.png)
+![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/fga-gpp-mds/2016.2-Jardim-Botanico-Web/imgs/Sprint0Seleção_005.png)
 Descrição:
 
 ### Saikuro
