@@ -9,9 +9,9 @@ O time definiu que a Sprint 0 seria apenas para refatorar e refinar algumas func
 
 Como foi uma Sprint de Refinação e Análise dos documentos, não houve responsabilidades de P.O e Scrum Master totalmente definidas. As atividades desses papeis foram distribuída entre os Gerentes de Projetos.
 
-## 1.3. Histórias de Usuário
+## 1.3. Histórias Técnicas
 
-### **Notify change of Visit's status with email**
+### **TS01 - Notify change of Visit's status with email**
 
 **Eu** como usuário
 
@@ -24,7 +24,7 @@ Como foi uma Sprint de Refinação e Análise dos documentos, não houve respons
 * Informar por email a razão para o cancelamento
 * Informar por email a aceitação da visita
 
-### **Changing visitation's form**
+### **TS02 - Changing visitation's form**
 
 **Eu** como usuário
 
@@ -40,7 +40,7 @@ Como foi uma Sprint de Refinação e Análise dos documentos, não houve respons
 
 * Mostrar opção de pagamento
 
-### **Display event**
+### **TS03 - Display event**
 
 **Eu** como usuário
 
@@ -56,11 +56,11 @@ Como foi uma Sprint de Refinação e Análise dos documentos, não houve respons
 
 * Poder realizar alterações a partir dessa tela
 
-### **Change Event's form**
+### **TS04 - Change Event's form**
 
 [escrever história]
 
-**Notify change of Event's status with email**
+**TS05 - Notify change of Event's status with email**
 
 **Eu** como usuário
 
