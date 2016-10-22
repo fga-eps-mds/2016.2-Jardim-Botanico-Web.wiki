@@ -60,7 +60,7 @@ Como foi uma Sprint de Refinação e Análise dos documentos, não houve respons
 
 [escrever história]
 
-**TS05 - Notify change of Event's status with email**
+###**TS05 - Notify change of Event's status with email**
 
 **Eu** como usuário
 
