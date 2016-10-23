@@ -2,6 +2,8 @@
 ## 1.1 Backlog da Sprint
 ![Backlog da Sprint](https://uploaddeimagens.com.br/images/000/753/272/original/Captura_de_tela_de_2016-10-23_13-05-31.png?1477235398)
 ## 1.2 Papeis
+![Papeis](https://uploaddeimagens.com.br/imagens/captura_de_tela_de_2016-10-23_13-16-39-png)
+
 ## 1.3. Histórias de Usuário
 # 2. Quadros
 ## 2.1 Quadro de Conhecimento
