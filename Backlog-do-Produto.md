@@ -151,7 +151,35 @@
 
 **Para** que eu possa acomanhar minhas solicitações
 
-### TS04 - Refatoração de Código - Pontuação em análise
+**Critérios de aceitação:**
+
+* Link na parte superior da tela para redirecionar a página
+
+* Mostrar todas as informações do evento na tela de acompanhamento
+
+* Poder realizar alterações a partir dessa tela
+
+### **TS04 - Change Event's form**
+
+[escrever história]
+
+###**TS05 - Notify change of Event's status with email**
+
+**Eu** como usuário
+
+**Desejo** receber informações por email
+
+**Para** que eu possa saber a situação do evento
+
+**Critérios de aceitação:**
+
+* Informar por email o cancelamento do evento
+
+* Informar por email a razão para o cancelamento
+
+* Informar por email a aceitação da evento
+
+### TS06 - Refatoração de Código - Pontuação em análise
 
 **Como** Desenvolvedor
 
@@ -159,7 +187,7 @@
 
 **Para** que eu possa melhorar a estrutura interna do código
 
-### TS05 - Internacionalização - 2 pontos
+### TS07 - Internacionalização - 2 pontos
 
 **Como** Desenvolvedor
 
@@ -167,7 +195,7 @@
 
 **Para** que eu possa utilizar o idioma de meu interesse
 
-### TS06 - Deploy - 5 pontos
+### TS08 - Deploy - 5 pontos
 
 **Como** Desenvolvedor
 
