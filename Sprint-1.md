@@ -72,6 +72,9 @@
 
 # 2. Quadros
 ## 2.1 Quadro de Conhecimento
+
+![Quadro de Conhecimento](https://uploaddeimagens.com.br/images/000/753/951/original/QCSprint1.png?1477312214)
+
 ## 2.3 Retrospectiva
 # 3. Resultados
 ## 3.1 Qualidade
