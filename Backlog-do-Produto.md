@@ -114,7 +114,44 @@
 
 ## Histórias Técnicas
 
-### TS01 - Refatoração de Código - Pontuação em análise
+### **TS01 - Notify change of Visit's status with email**
+
+**Eu** como usuário
+
+**Desejo** receber informações por email
+
+**Para** que eu possa saber a situação da visita
+
+**Critérios de aceitação:**
+* Informar por email o cancelamento da visita
+* Informar por email a razão para o cancelamento
+* Informar por email a aceitação da visita
+
+### **TS02 - Changing visitation's form**
+
+**Eu** como usuário
+
+**Desejo** de solicitar uma visita
+
+**Para** que eu possa conhecer o Jardim Botânico de Brasília
+
+**Critérios de aceitação:**
+
+* Mostrar custo da visita
+
+* Poder adicionar quantas pessoas acima e abaixo de 12 anos participarão
+
+* Mostrar opção de pagamento
+
+### **TS03 - Display event**
+
+**Eu** como usuário
+
+**Desejo** de acessar meus eventos
+
+**Para** que eu possa acomanhar minhas solicitações
+
+### TS04 - Refatoração de Código - Pontuação em análise
 
 **Como** Desenvolvedor
 
@@ -122,7 +159,7 @@
 
 **Para** que eu possa melhorar a estrutura interna do código
 
-### TS02 - Internacionalização - 2 pontos
+### TS05 - Internacionalização - 2 pontos
 
 **Como** Desenvolvedor
 
@@ -130,7 +167,7 @@
 
 **Para** que eu possa utilizar o idioma de meu interesse
 
-### TS03 - Deploy - 5 pontos
+### TS06 - Deploy - 5 pontos
 
 **Como** Desenvolvedor
 
@@ -138,19 +175,4 @@
 
 **Para** que eu possa acessar a aplicação pela internet
 
-### TS04 - Testes Unitários - Pontuação em análise
-
-**Como** Desenvolvedor
-
-**Desejo** fazer os testes unitários restantes
-
-**Para** que eu possa melhorar a qualidade interna do código
-
-### TS05 - Testes de Aceitação - 2 pontos
-
-**Como** Desenvolvedor
-
-**Desejo** fazer os testes de aceitação
-
-**Para** que eu possa melhorar a qualidade do código de front-end
 
