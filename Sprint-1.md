@@ -95,14 +95,17 @@ Análise dos resultados:
 A partir da análise deste gráfico, percebe-se que houve um aumento no número de pontos que apresentam alguma divergência quanto as boas práticas de arquitetura. Na Sprint 0 haviam 34 pontos, e agora existem 35. Apesar deste aumento a equipe analisou esses pontos e concluiu que não há a necessidade de refatoração neste momento. Decidindo assim que a refatoração deverá ocorrer em um momento de maior criticidade.
 
 Alguns dos problemas apontados se devem ao fato da existencia de helpers vazios, métodos que não estão sendo utilizados e parcelas de código em local indevido.
-### Saikuro
 
+### Saikuro
+#### Complexidade por Métodos
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Sprint1Selecao_007.png)
+#### Complexidade por Classes
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Selecao_021.png)
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Selecao_022.png)
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Selecao_023.png)
 
 Análise dos resultados: 
+
 Houve um aumento na complexidade por classes devido ao acréscimo de métodos de novas funcionalidades, porém na complexidade por métodos vemos que o método que apresenta maior complexidade continua sendo User#valid_name apresentando uma complexidade mediana como na Sprint 0. Deste modo conclui-se que a complexidade dos métodos encontra-se dentro dos parâmetros de normalidade definidos nos indicadores. Por fim decidiu-se não ser necessário a refatoração sob este aspecto.
 
 Análise dos resultados:
