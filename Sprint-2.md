@@ -21,16 +21,19 @@ Análise dos resultados:
 
 Análise dos resultados:
 
-### Saikuro
+A partir da análise deste gráfico, percebe-se que houve um aumento significativo no número de pontos que apresentam alguma divergência quanto as boas práticas de arquitetura. Na Sprint 0 haviam 34 pontos, na Sprint 1 35 e agora existem 38 pontos. Com base nesses dados a equipe notou que há a necessidade de refatoração a fim de diminuir esses pontos de divergência e melhorar a qualidade do código.
 
+### Saikuro
+#### Complexidade por Métodos
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Sprint2Selecao_012.png)
+### Complexidade por Classes
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Selecao_026.png)
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Selecao_027.png)
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Selecao_028.png)
 
-
-
 Análise dos resultados:
+
+Houve um aumento na complexidade por classes devido ao acréscimo de métodos de novas funcionalidades, porém na complexidade por métodos vemos que o método que apresenta maior complexidade continua sendo User#valid_name apresentando uma complexidade mediana como na Sprint 0, Sprint 1 e agora na Sprint 2. Deste modo conclui-se que a complexidade dos métodos encontra-se dentro dos parâmetros de normalidade definidos nos indicadores. Por fim decidiu-se não ser necessário a refatoração sob este aspecto.
 
 ### Stats
 
@@ -40,6 +43,17 @@ Análise dos resultados:
 
 
 Análise dos resultados:
+Devido ao acréscimo de novas funcionalidades e constante evolução do código, houve um aumento no número de linhas de código (LOC) e um decréscimo no número de linhas de teste (LOT).
+
+>LOC Sprint_0 = 1965 
+>LOT Sprint 0 = 235 
+>LOC Sprint_1 = 2055 
+>LOT Sprint 1 = 254
+>LOC Sprint_2 = 2513
+>LOT Sprint 2 = 190
+
+
+Em relação a concentração do código não houve mudanças significativas, e observa-se que o número de linhas de teste de Controllers continua baixo. Com relação ao número de linhas por métodos, os métodos continuam com baixo número de linhas (máximo 8), evidenciando que não é necessário refatoração. Por fim concluí-se que deve-se aumentar o número de testes em Controllers.
 
 ### Flay
 
@@ -47,3 +61,4 @@ Análise dos resultados:
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Selecao_029.png)
 
 Análise dos resultados:
+Após as ações de refatoração executadas durante a Sprint 1 e a diminuição significativa dos pontos de duplicação, na Sprint 2 os pontos de duplicação voltaram a crescer, tendo um aumento no Score (Indicador utilizado pela ferramenta) de 1,405 para 1,508. O responsável pelo aumento do Score foi o aumento dos pontos de duplicação nos arquivos de Controllers, especificamente events_controller e visitations_controlller. A equipe irá concentrar seus esforços para reduzir esses pontos de duplicação de código e melhorar os resultados dessa métrica. Para isso, a equipe irá prover ações de refatoração de código nos arquivos citados.  
