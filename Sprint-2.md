@@ -35,6 +35,14 @@ Análise dos resultados:
 
 Houve um aumento na complexidade por classes devido ao acréscimo de métodos de novas funcionalidades, porém na complexidade por métodos vemos que o método que apresenta maior complexidade continua sendo User#valid_name apresentando uma complexidade mediana como na Sprint 0, Sprint 1 e agora na Sprint 2. Deste modo conclui-se que a complexidade dos métodos encontra-se dentro dos parâmetros de normalidade definidos nos indicadores. Por fim decidiu-se não ser necessário a refatoração sob este aspecto.
 
+Indicadores utilizados:
+
+>Aceitável: entre 12 ... 15
+
+>Mediano: entre 08 ... 11
+
+>Excelente abaixo de 08
+
 ### Stats
 
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Sprint2Selecao_013.png)
@@ -46,10 +54,15 @@ Análise dos resultados:
 Devido ao acréscimo de novas funcionalidades e constante evolução do código, houve um aumento no número de linhas de código (LOC) e um decréscimo no número de linhas de teste (LOT).
 
 >LOC Sprint_0 = 1965 
+
 >LOT Sprint 0 = 235 
+
 >LOC Sprint_1 = 2055 
+
 >LOT Sprint 1 = 254
+
 >LOC Sprint_2 = 2513
+
 >LOT Sprint 2 = 190
 
 
