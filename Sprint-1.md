@@ -92,6 +92,9 @@ Análise dos resultados:
 
 Análise dos resultados:
 
+A partir da análise deste gráfico, percebe-se que houve um aumento no número de pontos que apresentam alguma divergência quanto as boas práticas de arquitetura. Na Sprint 0 haviam 34 pontos, e agora existem 35. Apesar deste aumento a equipe analisou esses pontos e concluiu que não há a necessidade de refatoração neste momento. Decidindo assim que a refatoração deverá ocorrer em um momento de maior criticidade.
+
+Alguns dos problemas apontados se devem ao fato da existencia de helpers vazios, métodos que não estão sendo utilizados e parcelas de código em local indevido.
 ### Saikuro
 
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Sprint1Selecao_007.png)
@@ -99,6 +102,8 @@ Análise dos resultados:
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Selecao_022.png)
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Selecao_023.png)
 
+Análise dos resultados: 
+Houve um aumento na complexidade por classes devido ao acréscimo de métodos de novas funcionalidades, porém na complexidade por métodos vemos que o método que apresenta maior complexidade continua sendo User#valid_name apresentando uma complexidade mediana como na Sprint 0. Deste modo conclui-se que a complexidade dos métodos encontra-se dentro dos parâmetros de normalidade definidos nos indicadores. Por fim decidiu-se não ser necessário a refatoração sob este aspecto.
 
 Análise dos resultados:
 
@@ -110,7 +115,15 @@ Análise dos resultados:
 
 
 Análise dos resultados:
+Devido ao acréscimo de novas funcionalidades e constante evolução do código, houve um aumento no número de linhas de código (LOC) e no número de linhas de teste (LOT). 
+LOC Sprint_0 = 1965
+LOT Sprint 0 = 235
+LOC Sprint_1 = 2055
+LOT Sprint 1 = 254
 
+Em relação a concentração do código não houve mudanças significativas, e observa-se que o número de linhas de teste de Controllers continua baixo. Com relação ao número de linhas por métodos, os métodos continuam com baixo número de linhas, evidenciando que não é necessário refatoração. Por fim concluí-se que deve-se aumentar o número de testes em Controllers.
+
+   
 ### Flay
 
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Sprint1Selecao_010.png)
@@ -118,3 +131,4 @@ Análise dos resultados:
 
 
 Análise dos resultados:
+Por meio de ações de refatoração e evolução do código a equipe de desenvolvimento reduziu consideravelmente os pontos de duplicação de código que haviam sido encontrados na Sprint 0. Este resulta pode ser visualizado no gráfico acima. O Score, indicador utilizado para esse fim, sofreu uma redução de 1,528 para 1,405. Apesar da redução do Score ainda existem alguns pontos de duplicação que devem ser atacados pela equipe.
