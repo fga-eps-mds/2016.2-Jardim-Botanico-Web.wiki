@@ -132,16 +132,22 @@ Alguns dos problemas apontados se devem ao fato da existencia de helpers vazios,
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Selecao_018.png)
 
 Análise dos resultados:
+A partir da análise de complexidade por métodos vemos que o método que apresenta maior complexidade  User#valid_name apresenta uma complexidade mediana. Deste modo conclui-se que a complexidade dos métodos encontra-se dentro dos parâmetros de normalidade definidos nos indicadores. Por fim decidiu-se não ser necessário a refatoração sob este aspecto.
 
+Indicadores utilizados:
 
-Descrição:
+>Aceitável: entre 12 ... 15
+
+>Mediano: entre 08 ... 11
+
+>Excelente abaixo de 08
 
 ### Stats
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Sprint0Selecao_003.png)
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Sprint0Selecao_004.png)
 
 Análise dos resultados:
-
+O gráfico apresentado apresenta o número total de linhas de código e o número total de linhas de código de teste. Dentre as pastas e arquivos onde se concentram o maior número de linhas de código destacam-se os Javascripts, Controllers e Models.
 
 ### Flay
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Sprint0Selecao_005.png)
