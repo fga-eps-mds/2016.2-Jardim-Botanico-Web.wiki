@@ -127,11 +127,14 @@ A partir da análise deste gráfico, percebe-se que existem 34 pontos que aprese
 Alguns dos problemas apontados se devem ao fato da existencia de helpers vazios, métodos que não estão sendo utilizados e parcelas de código em local indevido.
 
 ### Saikuro
+#### Complexidade por Métodos
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Sprint0Selecao_002.png)
+#### Complexidade por Classes
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Selecao_017.png)
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Selecao_018.png)
 
 Análise dos resultados:
+
 A partir da análise de complexidade por métodos vemos que o método que apresenta maior complexidade  User#valid_name apresenta uma complexidade mediana. Deste modo conclui-se que a complexidade dos métodos encontra-se dentro dos parâmetros de normalidade definidos nos indicadores. Por fim decidiu-se não ser necessário a refatoração sob este aspecto.
 
 Indicadores utilizados:
@@ -147,6 +150,7 @@ Indicadores utilizados:
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Sprint0Selecao_004.png)
 
 Análise dos resultados:
+
 O gráfico apresentado apresenta o número total de linhas de código e o número total de linhas de código de teste. Dentre as pastas e arquivos onde se concentram o maior número de linhas de código destacam-se os Javascripts, Controllers e Models. Com relação aos testes vemos que grande parte do número de linhas de teste concentram-se nas Models, nesse contexto há a necessidade de aumentar os testes de Controllers. 
 Analisou-se o número de linhas por métodos e o método que apresenta maior número de linhas conta com 7 linhas. Levando em conta estes resultados, concluí-se que não é necessário a refatoração. 
 
@@ -155,4 +159,5 @@ Analisou-se o número de linhas por métodos e o método que apresenta maior nú
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Selecao_019.png)
 
 Análise dos resultados:
+
 A partir da análise do gráfico e da tabela fornecida, nota-se que existem muitos pontos de duplicação de código e estes se concentram nos formulários de paginas html. Outra pequena porção de duplicação de código é encontrada nas Controllers events_controller e visitation_controller. A equipe irá concentrar seus esforços para reduzir esses pontos de duplicação de código e melhorar os resultados dessa métrica. Para isso, a equipe irá prover ações de refatoração de código nos arquivos citados.
