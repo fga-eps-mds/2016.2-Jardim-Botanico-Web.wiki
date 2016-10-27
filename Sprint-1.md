@@ -108,7 +108,13 @@ Análise dos resultados:
 
 Houve um aumento na complexidade por classes devido ao acréscimo de métodos de novas funcionalidades, porém na complexidade por métodos vemos que o método que apresenta maior complexidade continua sendo User#valid_name apresentando uma complexidade mediana como na Sprint 0. Deste modo conclui-se que a complexidade dos métodos encontra-se dentro dos parâmetros de normalidade definidos nos indicadores. Por fim decidiu-se não ser necessário a refatoração sob este aspecto.
 
-Análise dos resultados:
+Indicadores utilizados:
+
+>Aceitável: entre 12 ... 15
+
+>Mediano: entre 08 ... 11
+
+>Excelente abaixo de 08
 
 ### Stats
 
@@ -119,10 +125,14 @@ Análise dos resultados:
 
 Análise dos resultados:
 Devido ao acréscimo de novas funcionalidades e constante evolução do código, houve um aumento no número de linhas de código (LOC) e no número de linhas de teste (LOT). 
-LOC Sprint_0 = 1965
-LOT Sprint 0 = 235
-LOC Sprint_1 = 2055
-LOT Sprint 1 = 254
+
+>LOC Sprint_0 = 1965
+
+>LOT Sprint 0 = 235
+
+>LOC Sprint_1 = 2055
+
+>LOT Sprint 1 = 254
 
 Em relação a concentração do código não houve mudanças significativas, e observa-se que o número de linhas de teste de Controllers continua baixo. Com relação ao número de linhas por métodos, os métodos continuam com baixo número de linhas, evidenciando que não é necessário refatoração. Por fim concluí-se que deve-se aumentar o número de testes em Controllers.
 
