@@ -76,7 +76,7 @@
 
 * Para cada seleção escolhida, o sistema deve identificar e aplicar as configurações da linguagem escolhida nas strings da aplicação;
 
-### TS07 - Internacionalização
+### TS08 - Deploy
 
 **Como** Desenvolvedor
 
