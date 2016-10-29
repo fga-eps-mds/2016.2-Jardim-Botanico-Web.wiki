@@ -78,6 +78,7 @@
 
 * Mostrar opção de pagamento;
 
+
 ### US05 - Acessar Eventos - 0 Pontos
 
 **Como** Usuário
@@ -87,6 +88,12 @@
 **Para** que eu possa acompanhar minhas solicitações
 
 **Critérios de aceitação:**
+
+* Link na parte superior da tela para redirecionar a página;
+
+* Mostrar todas as informações do evento na tela de acompanhamento;
+
+* Poder realizar alterações a partir dessa tela;
 
 ### US06 - Solicitar Evento - 2 Pontos
 
@@ -98,6 +105,32 @@
 
 **Critérios de aceitação:**
 
+* Data no formato dia/mês/ano de inicio e fim;
+
+* Horário no formato horas e minutos de inicio e fim;
+
+* Quantidade de pessoas;
+
+* Espaço JBB onde será o evento;
+
+* Se for instituição:
+
+* Nome;
+
+* CNPJ;
+
+* Endereço;
+
+* Se tem fotografias;
+
+* Haverá uso comercial ?;
+
+* Se será necessário serviços de água, energia e limpeza fornecidos pelo JBB;
+
+* Outras Informações;
+
+* Descrição do evento;
+
 ### US07 - Acessar Eventos próprios - 0 Pontos
 
 **Como** Usuário
@@ -108,6 +141,12 @@
 
 **Critérios de aceitação:**
 
+* Link na parte superior da tela para redirecionar a página;
+
+* Mostrar todas as informações do evento na tela de acompanhamento;
+
+* Poder realizar alterações a partir dessa tela;
+
 ### US08 - Notificação para alteração de status de evento - 2 Pontos
 
 **Como** Usuário
@@ -117,6 +156,12 @@
 **Para** que eu possa acompanhar minhas requisições
 
 **Critérios de aceitação:**
+
+* Receber e-mail de cancelamento de solicitação
+
+* Receber e-mail de recusa de visita com a razão da recusa
+
+* Receber e-mail de aceitação da visita
 
 # 2. Quadros
 ## 2.1 Quadro de Conhecimento
