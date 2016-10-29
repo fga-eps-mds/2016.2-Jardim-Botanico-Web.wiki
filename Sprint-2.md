@@ -104,3 +104,5 @@ Em relação a concentração do código não houve mudanças significativas, e 
 Análise dos resultados:
 
 Após as ações de refatoração executadas durante a Sprint 1 e a diminuição significativa dos pontos de duplicação, na Sprint 2 os pontos de duplicação voltaram a crescer, tendo um aumento no Score (Indicador utilizado pela ferramenta) de 1,405 para 1,508. O responsável pelo aumento do Score foi o aumento dos pontos de duplicação nos arquivos de Controllers, especificamente events_controller e visitations_controlller. A equipe irá concentrar seus esforços para reduzir esses pontos de duplicação de código e melhorar os resultados dessa métrica. Para isso, a equipe irá prover ações de refatoração de código nos arquivos citados.  
+## 3.2 EVM
+## 3.3 Velocity
