@@ -165,6 +165,16 @@
 
 **Para** que eu tenha conhecimento em um determinado período de tempo da quantidade de eventos e visitas
 
+**Critérios de aceitação:**
+
+* Poder definir o tempo da pesquisa;
+
+* Filtrar por tipo de visita;
+
+* Mostrar valor arrecadado;
+
+* Salvar o relatório em pdf;
+
 ### US10 - Visualizar Agenda - 2 Pontos
 
 **Como** Usuário
@@ -172,6 +182,12 @@
 **Desejo** visualizar uma agenda com todos os eventos do Jardim botânico
 
 **Para** que eu possa me organizar melhor ao solicitar um evento ou visita
+
+**Critérios de aceitação:**
+
+* Deve conter todas as visitas agendadas com nomes, datas e horários;
+
+* Deve conter opção de visualizar as visitas por dia, semana, mês e ano;
 
 ### US11 - Acesso ao mapa das trilhas - 5 Pontos
 
@@ -181,13 +197,21 @@
 
 **Para** que eu possa conhecer suas características
 
-### US12 - Mapas dos espaços do JBB - 5 Pontos
+### US12 - Mapas dos espaços do JBB - 5 Pontos;
 
 **Como** Usuário
 
 **Desejo** ter acesso ao mapa os espaços JBB 
 
 **Para** que eu possa conhecer suas características
+
+**Critérios de aceitação:**
+
+* Mostrar todos os espaços;
+
+* Mostrar informações de todos os espaços;
+
+* Deve ser interativo podendo aparecer acima do mapa base;
 
 ### US13 - Mapa hidrográfico - 5 Pontos
 
