@@ -7,7 +7,7 @@
 
 ## 1.3. Histórias de Usuário
 
-### US11 - Acesso ao mapa das trilhas 
+### US11 - Acesso ao mapa das trilhas - 5 Pontos
 
 **Como** Usuário
 
@@ -42,7 +42,7 @@
 * Mostrar qualidade para banho;
 
 
-### US14 - Mapa de vegetação
+### US14 - Mapa de vegetação - 3 Pontos
 
 **Como** Usuário
 
@@ -58,7 +58,7 @@
 
 * Abrir um saiba mais sobre a trilha;
 
-### TS07 - Internacionalização
+### TS07 - Internacionalização - 2 Pontos
 
 **Como** Desenvolvedor
 
@@ -76,7 +76,7 @@
 
 * Para cada seleção escolhida, o sistema deve identificar e aplicar as configurações da linguagem escolhida nas strings da aplicação;
 
-### TS08 - Deploy
+### TS08 - Deploy - 2 Pontos
 
 **Como** Desenvolvedor
 
