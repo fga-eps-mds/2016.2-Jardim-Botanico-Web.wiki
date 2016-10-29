@@ -31,6 +31,7 @@
 
 # 2. Quadros
 ## 2.1 Quadro de Conhecimento
+![Q.Conhecimento Sprint 2](https://uploaddeimagens.com.br/images/000/759/261/full/Captura_de_tela_de_2016-10-29_07-47-14.png?1477742503)
 ## 2.3 Retrospectiva
 # 3. Resultados
 ## 3.1 Qualidade
