@@ -1,10 +1,9 @@
 # 1. Planejamento da Sprint
 ## 1.1 Backlog da Sprint
-
+![backlog-sprint-3](https://uploaddeimagens.com.br/images/000/759/554/original/Captura_de_tela_de_2016-10-29_17-40-22.png?1477770863)
 
 ## 1.2 Papeis
-![papeis3](![backlog-sprint-3](https://uploaddeimagens.com.br/images/000/759/547/full/sprint3.png?1477770738))
-
+![papeis3](https://uploaddeimagens.com.br/images/000/759/547/full/sprint3.png?1477770738)
 ## 1.3. Histórias de Usuário
 
 ### US11 - Acesso ao mapa das trilhas - 5 Pontos
