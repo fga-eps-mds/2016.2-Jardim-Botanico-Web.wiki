@@ -77,7 +77,19 @@
 
 ## 2.3 Retrospectiva
 # 3. Resultados
-## 3.1 Qualidade
+## 3.1 EVM
+
+## 3.1.1 Gráficos
+
+### Valor Agregado
+
+### Performance CPI/SPI
+
+### Variação CV/SV
+
+## 3.2 Velocity
+
+## 3.3 Qualidade
 
 ### Cobertura (Rspec)
 
@@ -146,5 +158,3 @@ Em relação a concentração do código não houve mudanças significativas, e 
 Análise dos resultados:
 
 Por meio de ações de refatoração e evolução do código a equipe de desenvolvimento reduziu consideravelmente os pontos de duplicação de código que haviam sido encontrados na Sprint 0. Este resulta pode ser visualizado no gráfico acima. O Score, indicador utilizado para esse fim, sofreu uma redução de 1,528 para 1,405. Apesar da redução do Score ainda existem alguns pontos de duplicação que devem ser atacados pela equipe.
-## 3.2 EVM
-## 3.3 Velocity
