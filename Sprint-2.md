@@ -4,6 +4,31 @@
 ## 1.2 Papeis
 ![Papeis Sprint 2](https://uploaddeimagens.com.br/images/000/759/255/original/Captura_de_tela_de_2016-10-29_07-42-35.png?1477741432)
 ## 1.3. Histórias de Usuário
+
+### US09 - Acesso a relatório de visitas e eventos - 2 Pontos
+
+**Como** Usuário
+
+**Desejo** ter acesso a um relatório de visitas e eventos
+
+**Para** que eu tenha conhecimento em um determinado período de tempo da quantidade de eventos e visitas
+
+### US10 - Visualizar Agenda - 2 Pontos
+
+**Como** Usuário
+
+**Desejo** visualizar uma agenda com todos os eventos do Jardim botânico
+
+**Para** que eu possa me organizar melhor ao solicitar um evento ou visita
+
+### US12 - Mapas dos espaços do JBB - 5 Pontos
+
+**Como** Usuário
+
+**Desejo** ter acesso ao mapa os espaços JBB 
+
+**Para** que eu possa conhecer suas características
+
 # 2. Quadros
 ## 2.1 Quadro de Conhecimento
 ## 2.3 Retrospectiva
