@@ -1,6 +1,8 @@
 # 1. Planejamento da Sprint
 ## 1.1 Backlog da Sprint
+![Backlog Sprint 2](https://uploaddeimagens.com.br/images/000/759/250/original/Captura_de_tela_de_2016-10-29_07-40-15.png?1477741319)
 ## 1.2 Papeis
+![Papeis Sprint 2](https://uploaddeimagens.com.br/images/000/759/255/original/Captura_de_tela_de_2016-10-29_07-42-35.png?1477741432)
 ## 1.3. Histórias de Usuário
 # 2. Quadros
 ## 2.1 Quadro de Conhecimento
