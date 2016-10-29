@@ -7,6 +7,41 @@
 
 ## 1.3. Histórias de Usuário
 
+### US11 - Acesso ao mapa das trilhas 
+
+**Como** Usuário
+
+**Desejo** ter acesso ao mapa das trilhas
+
+**Para** eu possa conhecer suas características
+
+**Critérios de aceitação:**
+
+* Mostrar todas as trilhas separadas por cores;
+
+* Mostrar rota completa das trilhas;
+
+* Mostrar extensão da trilha;
+
+* Abrir um saiba mais sobre a trilha;
+
+### US13 - Mapa hidrográfico - 5 Pontos
+
+**Como** Usuário
+
+**Desejo** ter acesso ao mapa hidrográfico
+
+**Para** eu possa conhecer suas características
+
+**Critérios de aceitação:**
+
+* Mostrar todos os rios;
+
+* Mostrar rota completa dos rios;
+
+* Mostrar qualidade para banho;
+
+
 # 2. Quadros
 ## 2.1 Quadro de Conhecimento
 
