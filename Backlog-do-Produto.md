@@ -189,7 +189,7 @@
 
 * Deve conter opção de visualizar as visitas por dia, semana, mês e ano;
 
-### US11 - Acesso ao mapa das trilhas 
+### US11 - Acesso ao mapa das trilhas - 5 Pontos
 
 **Como** Usuário
 
@@ -207,7 +207,7 @@
 
 * Abrir um saiba mais sobre a trilha;
 
-### US12 - Mapas dos espaços do JBB - 5 Pontos;
+### US12 - Mapas dos espaços do JBB - 5 Pontos
 
 **Como** Usuário
 
@@ -240,7 +240,7 @@
 * Mostrar qualidade para banho;
 
 
-### US14 - Mapa de vegetação
+### US14 - Mapa de vegetação 3 Pontos
 
 **Como** Usuário
 
@@ -325,7 +325,7 @@
 
 * Informar por email a aceitação da evento
 
-### TS06 - Refatoração de Código - Pontuação em análise
+### TS06 - Refatoração de Código - 2 Pontos
 
 **Como** Desenvolvedor
 
@@ -333,7 +333,7 @@
 
 **Para** que eu possa melhorar a estrutura interna do código
 
-### TS07 - Internacionalização
+### TS07 - Internacionalização - 2 Pontos 
 
 **Como** Desenvolvedor
 
