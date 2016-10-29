@@ -8,6 +8,26 @@
 
 **Para** que eu possa solicitar um evento
 
+**Critérios de aceitação:**
+
+* Data no formato dia/mês/ano de inicio e fim;
+
+* Horário no formato horas e minutos de inicio e fim;
+
+* Quantidade de pessoas;
+
+* Espaço JBB onde será o evento;
+
+* Se for instituição: -- Nome -- CNPJ -- Endereço;
+
+* Se tem fotografias -- Haverá uso comercial ?;
+
+* Se será necessário serviços de água, energia e limpeza fornecidos pelo JBB
+
+* Outras Informações
+
+* Descrição do evento
+
 ### US02 - Email de confirmação da criação de conta - 2 Pontos
 
 **Como** Usuário
@@ -15,6 +35,10 @@
 **Desejo** receber um e-mail de confirmação quando minha conta for criada
 
 **Para** que eu possa ser informado que minha conta foi criada com sucesso
+
+**Critérios de aceitação:**
+
+* Receber e-mail de confirmação da criação da conta;
 
 ### US03 - Notificação para alteração do status da visita - 2 Pontos
 
@@ -24,6 +48,14 @@
 
 **Para** que eu possa acompanhar minhas requisições
 
+**Critérios de aceitação:**
+
+* Receber e-mail de cancelamento de solicitação;
+
+* Receber e-mail de recusa de visita com a razão da recusa;
+
+* Receber e-mail de aceitação da visita;
+
 ### US04 - Solicitar Visita - 1 Ponto
 
 **Como** Usuário
@@ -31,6 +63,15 @@
 **Desejo** solicitar uma visita
 
 **Para** que eu possa conhecer o jardim botânico
+
+**Critérios de aceitação:**
+
+* Mostrar custo da visita;
+
+* Poder adicionar quantas pessoas acima e abaixo de 12 anos participarão;
+
+* Mostrar opção de pagamento;
+
 
 ### US05 - Acessar Eventos - 0 Pontos
 
@@ -40,6 +81,14 @@
 
 **Para** que eu possa acompanhar minhas solicitações
 
+**Critérios de aceitação:**
+
+* Link na parte superior da tela para redirecionar a página;
+
+* Mostrar todas as informações do evento na tela de acompanhamento;
+
+* Poder realizar alterações a partir dessa tela;
+
 ### US06 - Solicitar Evento - 2 Pontos
 
 **Como** Usuário
@@ -47,6 +96,34 @@
 **Desejo** preencher o formulário de evento
 
 **Para** que eu possa solicitar um evento
+
+**Critérios de aceitação:**
+
+* Data no formato dia/mês/ano de inicio e fim;
+
+* Horário no formato horas e minutos de inicio e fim;
+
+* Quantidade de pessoas;
+
+* Espaço JBB onde será o evento;
+
+* Se for instituição:
+
+* Nome;
+
+* CNPJ;
+
+* Endereço;
+
+* Se tem fotografias;
+
+* Haverá uso comercial ?;
+
+* Se será necessário serviços de água, energia e limpeza fornecidos pelo JBB;
+
+* Outras Informações;
+
+* Descrição do evento;
 
 ### US07 - Acessar Eventos próprios - 0 Pontos
 
@@ -56,6 +133,14 @@
 
 **Para** que eu possa acompanhar minhas solicitações
 
+**Critérios de aceitação:**
+
+* Link na parte superior da tela para redirecionar a página;
+
+* Mostrar todas as informações do evento na tela de acompanhamento;
+
+* Poder realizar alterações a partir dessa tela;
+
 ### US08 - Notificação para alteração de status de evento - 2 Pontos
 
 **Como** Usuário
@@ -63,6 +148,14 @@
 **Desejo** receber um email quando o estado do meu evento for alterado
 
 **Para** que eu possa acompanhar minhas requisições
+
+**Critérios de aceitação:**
+
+* Receber e-mail de cancelamento de solicitação
+
+* Receber e-mail de recusa de visita com a razão da recusa
+
+* Receber e-mail de aceitação da visita
 
 ### US09 - Acesso a relatório de visitas e eventos - 2 Pontos
 
