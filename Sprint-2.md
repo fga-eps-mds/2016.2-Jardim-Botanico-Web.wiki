@@ -13,6 +13,16 @@
 
 **Para** que eu tenha conhecimento em um determinado período de tempo da quantidade de eventos e visitas
 
+**Critérios de aceitação:**
+
+* Poder definir o tempo da pesquisa;
+
+* Filtrar por tipo de visita;
+
+* Mostrar valor arrecadado;
+
+* Salvar o relatório em pdf;
+
 ### US10 - Visualizar Agenda - 2 Pontos
 
 **Como** Usuário
@@ -21,13 +31,27 @@
 
 **Para** que eu possa me organizar melhor ao solicitar um evento ou visita
 
-### US12 - Mapas dos espaços do JBB - 5 Pontos
+**Critérios de aceitação:**
+
+* Deve conter todas as visitas agendadas com nomes, datas e horários;
+
+* Deve conter opção de visualizar as visitas por dia, semana, mês e ano;
+
+### US12 - Mapas dos espaços do JBB - 5 Pontos;
 
 **Como** Usuário
 
 **Desejo** ter acesso ao mapa os espaços JBB 
 
 **Para** que eu possa conhecer suas características
+
+**Critérios de aceitação:**
+
+* Mostrar todos os espaços;
+
+* Mostrar informações de todos os espaços;
+
+* Deve ser interativo podendo aparecer acima do mapa base;
 
 # 2. Quadros
 ## 2.1 Quadro de Conhecimento
