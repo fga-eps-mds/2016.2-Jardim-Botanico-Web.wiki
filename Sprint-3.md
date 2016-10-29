@@ -42,6 +42,57 @@
 * Mostrar qualidade para banho;
 
 
+### US14 - Mapa de vegetação
+
+**Como** Usuário
+
+**Eu desejo** ter acesso ao mapa de vegetações do JBB
+
+**Para que** eu possa conhecer suas características
+
+**Critérios de aceitação:**
+
+* Mostrar todas as vegetações separadas por cores;
+
+* Mostrar extensão das vegetações;
+
+* Abrir um saiba mais sobre a trilha;
+
+### TS07 - Internacionalização
+
+**Como** Desenvolvedor
+
+**Eu desejo** aplicar a internacionalização na aplicação
+
+**Para que** que eu possa utilizar o idioma de meu interesse
+
+**Critérios de aceitação:**
+
+* Instalar suporte I18n na aplicação;
+
+* Configurar a API conforme documentação Rails;
+
+* O sistema deve conter as bandeiras das nacionalidades BR e EN no topo da aplicação;
+
+* Para cada seleção escolhida, o sistema deve identificar e aplicar as configurações da linguagem escolhida nas strings da aplicação;
+
+### TS07 - Internacionalização
+
+**Como** Desenvolvedor
+
+**Eu desejo** fazer o deploy da aplicação
+
+**Para que** que eu possa acessar a aplicação pela internet
+
+**Critérios de aceitação:**
+
+* Implantar aplicação em servidor externo;
+
+* Utilizar ferramenta para deploy (Heroku, Docker, ou outro);
+
+* O sistema deve estar disponível em um link para acesso na Internet;
+
+
 # 2. Quadros
 ## 2.1 Quadro de Conhecimento
 
