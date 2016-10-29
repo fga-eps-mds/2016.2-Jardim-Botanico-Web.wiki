@@ -189,13 +189,23 @@
 
 * Deve conter opção de visualizar as visitas por dia, semana, mês e ano;
 
-### US11 - Acesso ao mapa das trilhas - 5 Pontos
+### US11 - Acesso ao mapa das trilhas 
 
 **Como** Usuário
 
 **Desejo** ter acesso ao mapa das trilhas
 
-**Para** que eu possa conhecer suas características
+**Para** eu possa conhecer suas características
+
+**Critérios de aceitação:**
+
+* Mostrar todas as trilhas separadas por cores;
+
+* Mostrar rota completa das trilhas;
+
+* Mostrar extensão da trilha;
+
+* Abrir um saiba mais sobre a trilha;
 
 ### US12 - Mapas dos espaços do JBB - 5 Pontos;
 
@@ -219,15 +229,34 @@
 
 **Desejo** ter acesso ao mapa hidrográfico
 
-**Para** que eu possa conhecer suas características
+**Para** eu possa conhecer suas características
 
-### US14 - Mapa de vegetação - 3 Pontos
+**Critérios de aceitação:**
+
+* Mostrar todos os rios;
+
+* Mostrar rota completa dos rios;
+
+* Mostrar qualidade para banho;
+
+
+### US14 - Mapa de vegetação
 
 **Como** Usuário
 
-**Desejo** ter acesso ao mapa de vegetações do JBB
+**Eu desejo** ter acesso ao mapa de vegetações do JBB
 
-**Para** que eu possa conhecer suas características
+**Para que** eu possa conhecer suas características
+
+**Critérios de aceitação:**
+
+* Mostrar todas as vegetações separadas por cores;
+
+* Mostrar extensão das vegetações;
+
+* Abrir um saiba mais sobre a trilha;
+
+
 
 ## Histórias Técnicas
 
@@ -304,20 +333,36 @@
 
 **Para** que eu possa melhorar a estrutura interna do código
 
-### TS07 - Internacionalização - 2 pontos
+### TS07 - Internacionalização
 
 **Como** Desenvolvedor
 
-**Desejo** aplicar a internacionalização na aplicação
+**Eu desejo** aplicar a internacionalização na aplicação
 
-**Para** que eu possa utilizar o idioma de meu interesse
+**Para que** que eu possa utilizar o idioma de meu interesse
 
-### TS08 - Deploy - 5 pontos
+**Critérios de aceitação:**
+
+* Instalar suporte I18n na aplicação;
+
+* Configurar a API conforme documentação Rails;
+
+* O sistema deve conter as bandeiras das nacionalidades BR e EN no topo da aplicação;
+
+* Para cada seleção escolhida, o sistema deve identificar e aplicar as configurações da linguagem escolhida nas strings da aplicação;
+
+### TS08 - Deploy
 
 **Como** Desenvolvedor
 
-**Desejo** fazer o deploy da aplicação
+**Eu desejo** fazer o deploy da aplicação
 
-**Para** que eu possa acessar a aplicação pela internet
+**Para que** que eu possa acessar a aplicação pela internet
 
+**Critérios de aceitação:**
 
+* Implantar aplicação em servidor externo;
+
+* Utilizar ferramenta para deploy (Heroku, Docker, ou outro);
+
+* O sistema deve estar disponível em um link para acesso na Internet;
