@@ -17,8 +17,8 @@
   * [**Sprint 2**](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-2)
   * [**Sprint 3**](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-3)
   * [**Sprint 4**](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-4)
-  * [**Sprint 4**](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-5)
-  * [**Sprint 4**](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-6)
+  * [**Sprint 5**](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-5)
+  * [**Sprint 6**](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-6)
 
 [**Quadro de Conhecimento**](https://docs.google.com/spreadsheets/d/1zDvs-c2f4HCV7XsuQa78Kun6KrcDkiAg--V0hf4kC-I/edit#gid=649207614)
 
