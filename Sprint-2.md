@@ -59,7 +59,7 @@
 ## 2.3 Retrospectiva
 # 3. Resultados
 ## 3.1 EVM
-
+[![Captura de Tela 2016-11-05 ?s 15.14.24.png](https://s13.postimg.org/mgqe20qc7/Captura_de_Tela_2016_11_05_s_15_14_24.png)](https://postimg.org/image/cw6rf5103/)
 ### 3.1.1 Gráficos
 
 ### Valor agregado
