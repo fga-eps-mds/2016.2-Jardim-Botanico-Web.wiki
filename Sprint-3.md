@@ -101,6 +101,7 @@
 [![Captura de Tela 2016-11-05 ?s 15.26.47.png](https://s18.postimg.org/pid1b9t6x/Captura_de_Tela_2016_11_05_s_15_26_47.png)](https://postimg.org/image/pv4fhgbgl/)
 ## 3.1.1 Gráficos
 ### Valor Agregado
+[![Captura de Tela 2016-11-05 ?s 15.38.11.png](https://s13.postimg.org/7lucqhydz/Captura_de_Tela_2016_11_05_s_15_38_11.png)](https://postimg.org/image/792ykbg43/)
 
 ### Performance CPI/SPI
 
