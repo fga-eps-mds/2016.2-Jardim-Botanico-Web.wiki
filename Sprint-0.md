@@ -111,8 +111,7 @@ Como foi uma Sprint de Refinação e Análise dos documentos, não houve respons
 
 ### Cobertura (Rspec)
 
-[IMAGENS]
-
+![](http://imageshack.com/a/img923/9843/SOGnVs.png)
 Descrição:
 
 ### Rails Bests Pratiques
