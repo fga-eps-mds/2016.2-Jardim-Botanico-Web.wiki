@@ -9,6 +9,14 @@
 ## 2.1 Quadro de Conhecimento
 
 ## 2.3 Retrospectiva
+
+- O deploy demorou para ser terminado
+- O deploy foi finalizado
+- O conhecimento de testes foi disseminado entre os integrantes de MDS
+- A refatoração foi um trabalho repetitivo
+- Time de MDS está mais independente criando uma ideia de auto-gerenciamento
+- O código está com melhor qualidade
+
 # 3. Resultados
 ## 3.1 EVM
 
