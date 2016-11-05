@@ -107,7 +107,7 @@
 ### Variação CV/SV
 
 ## 3.2 Velocity
-
+![](https://s11.postimg.org/64hg0xns3/Captura_de_Tela_2016_11_05_s_15_55_52.png)
 ## 3.3 Qualidade
 
 ### Cobertura (Rspec)
