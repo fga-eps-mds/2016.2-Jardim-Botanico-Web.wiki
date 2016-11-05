@@ -175,7 +175,7 @@
 ## 3.1.1 Gráficos
 
 ### Valor Agregado
-[![Captura de Tela 2016-11-05 ?s 15.38.11.png](https://s13.postimg.org/7lucqhydz/Captura_de_Tela_2016_11_05_s_15_38_11.png)](https://postimg.org/image/792ykbg43/)
+[![Captura de Tela 2016-11-05 ?s 15.37.29.png](https://s18.postimg.org/tshtsfvx5/Captura_de_Tela_2016_11_05_s_15_37_29.png)](https://postimg.org/image/49phffcd1/)
 ### Performance CPI/SPI
 
 ### Variação CV/SV
