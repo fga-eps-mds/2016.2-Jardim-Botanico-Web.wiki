@@ -186,9 +186,7 @@
 
 ### Cobertura (Rspec)
 
-[IMAGENS]
-
-Análise dos resultados:
+![](http://imageshack.com/a/img923/7487/MGqp6x.png)
 
 ### Rails Bests Pratiques
 
