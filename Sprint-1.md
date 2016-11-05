@@ -171,7 +171,7 @@
 ## 2.3 Retrospectiva
 # 3. Resultados
 ## 3.1 EVM
-
+[![Captura de Tela 2016-11-05 ?s 15.02.10.png](https://s15.postimg.org/cugukq7jf/Captura_de_Tela_2016_11_05_s_15_02_10.png)](https://postimg.org/image/rqfdsbixz/)
 ## 3.1.1 Gráficos
 
 ### Valor Agregado
