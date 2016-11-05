@@ -111,7 +111,7 @@
 ## 3.3 Qualidade
 
 ### Cobertura (Rspec)
-
+![](http://imageshack.com/a/img922/3882/7N4NbJ.png)
 ### Rails Bests Pratiques
 
 ### Saikuro
