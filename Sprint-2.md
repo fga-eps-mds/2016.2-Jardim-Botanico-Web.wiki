@@ -73,8 +73,7 @@
 
 ### Cobertura (Rspec)
 
-[IMAGENS]
-
+![](http://imageshack.com/a/img924/8353/Kpq5vy.png)
 Análise dos resultados:
 
 ### Rails Bests Pratiques
