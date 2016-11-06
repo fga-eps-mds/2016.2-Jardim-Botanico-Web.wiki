@@ -108,6 +108,7 @@
 
 ## 3.2 Velocity
 ![](https://s11.postimg.org/64hg0xns3/Captura_de_Tela_2016_11_05_s_15_55_52.png)
+[![Sprint3.png](https://s12.postimg.org/da664cx1p/Sprint3.png)](https://postimg.org/image/b5lt39vex/)
 ## 3.3 Qualidade
 
 ### Cobertura (Rspec)
