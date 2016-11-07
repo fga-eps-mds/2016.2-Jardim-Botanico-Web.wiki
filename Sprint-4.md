@@ -47,16 +47,14 @@
 
 ### Melhorias Após TS06-Refatoração de Javascript
 
-![Resultado da Refatoração](https://s26.postimg.org/633wjxk91/1478398547528163.png)
+[![1478398547528163.png](https://s26.postimg.org/ve40mp3gp/1478398547528163.png)](https://postimg.org/image/6832fv26d/)
 
-![Resultado da Refatoração](https://s26.postimg.org/z6s4g68cl/Captura_de_Tela_2016_11_06_a_s_11_25_02.png)
+[![Captura de Tela 2016-11-06 às 11.25.02.png](https://s26.postimg.org/u0cdre47d/Captura_de_Tela_2016_11_06_a_s_11_25_02.png)](https://postimg.org/image/jq9ys5ebp/)
 
-![Resultado da Refatoração](https://s26.postimg.org/jmkqpmy85/Captura_de_Tela_2016_11_06_a_s_11_25_12.png)
+[![Captura de Tela 2016-11-06 às 11.25.12.png](https://s26.postimg.org/wvpgy987d/Captura_de_Tela_2016_11_06_a_s_11_25_12.png)](https://postimg.org/image/k4barqyf9/)
 
-![Resultado da Refatoração](https://s26.postimg.org/o9qsrell1/Captura_de_Tela_2016_11_06_a_s_11_25_22.png)
+[![Captura de Tela 2016-11-06 às 11.25.22.png](https://s26.postimg.org/4wvb7e6kp/Captura_de_Tela_2016_11_06_a_s_11_25_22.png)](https://postimg.org/image/96019k9tx/)
 
-![Resultado da Refatoração](https://s26.postimg.org/4t634vqh1/photo556491010259134391.jpg)
+[![photo556491010259134391.jpg](https://s26.postimg.org/fkz268gjt/photo556491010259134391.jpg)](https://postimg.org/image/wy9cl3but/)
 
-![Resultado da Refatoração](https://s26.postimg.org/44x8lxrr9/photo556491010259134392.jpg)
-
-[![1478398547528163.png](https://s26.postimg.org/bra7atoll/1478398547528163.png)](https://postimg.org/image/633wjxk91/)
+[![photo556491010259134392.jpg](https://s26.postimg.org/qyq6v6gg9/photo556491010259134392.jpg)](https://postimg.org/image/wa53fw2it/)
