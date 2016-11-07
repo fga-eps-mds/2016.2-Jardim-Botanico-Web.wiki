@@ -114,7 +114,8 @@
 ### Cobertura (Rspec)
 ![](http://imageshack.com/a/img922/3882/7N4NbJ.png)
 ### Rails Bests Pratiques
-
+[![Seleção_037.png](https://s15.postimg.org/rpu6vhlnf/Sele_o_037.png)](https://postimg.org/image/ch49hpryv/)
+[![Seleção_038.png](https://s16.postimg.org/qvamrdar9/Sele_o_038.png)](https://postimg.org/image/dedo8i0fl/)
 ### Saikuro
 
 #### Complexidade por Métodos
@@ -124,5 +125,8 @@
 [![Seleção_031.png](https://s16.postimg.org/rhscrrnf9/Sele_o_031.png)](https://postimg.org/image/fsod3swgh/)
 [![Seleção_032.png](https://s21.postimg.org/x326qdpxj/Sele_o_032.png)](https://postimg.org/image/tw7n6r5hf/)
 ### Stats
-
+[![Seleção_039.png](https://s18.postimg.org/8edu6qse1/Sele_o_039.png)](https://postimg.org/image/7c3no79kl/)
+[![Seleção_040.png](https://s17.postimg.org/ucw4eopv3/Sele_o_040.png)](https://postimg.org/image/lhva4612j/)
 ### Flay
+[![Seleção_035.png](https://s4.postimg.org/enx1qe3ul/Sele_o_035.png)](https://postimg.org/image/q09n86cjd/)
+[![Seleção_036.png](https://s11.postimg.org/tfs35sikj/Sele_o_036.png)](https://postimg.org/image/bpqekr4zj/)
