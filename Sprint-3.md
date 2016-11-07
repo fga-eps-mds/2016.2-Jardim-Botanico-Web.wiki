@@ -94,7 +94,7 @@
 
 # 2. Quadros
 ## 2.1 Quadro de Conhecimento
-
+[![Sprint3.png](https://s11.postimg.org/p4riewbxv/Sprint3.png)](https://postimg.org/image/usxt5sga7/)
 ## 2.3 Retrospectiva
 # 3. Resultados
 ## 3.1 EVM
