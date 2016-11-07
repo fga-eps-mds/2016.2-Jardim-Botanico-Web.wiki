@@ -44,3 +44,17 @@
 ### Stats
 
 ### Flay
+
+### Melhorias Após TS06-Refatoração de Javascript
+
+![Resultado da Refatoração](https://s26.postimg.org/6832fv26d/1478398547528163.png)
+
+![Resultado da Refatoração](https://s26.postimg.org/jq9ys5ebp/Captura_de_Tela_2016_11_06_a_s_11_25_02.png)
+
+![Resultado da Refatoração](https://s26.postimg.org/k4barqyf9/Captura_de_Tela_2016_11_06_a_s_11_25_12.png)
+
+![Resultado da Refatoração](https://s26.postimg.org/96019k9tx/Captura_de_Tela_2016_11_06_a_s_11_25_22.png)
+
+![Resultado da Refatoração](https://s26.postimg.org/wy9cl3but/photo556491010259134391.jpg)
+
+![Resultado da Refatoração](https://s26.postimg.org/wa53fw2it/photo556491010259134392.jpg)
