@@ -118,7 +118,7 @@
 ### Saikuro
 
 #### Complexidade por Métodos
-
+[![Seleção_034.png](https://s16.postimg.org/tktlqiqth/Sele_o_034.png)](https://postimg.org/image/8nxdlussh/)
 ### Complexidade por Classes
 [![Seleção_030.png](https://s16.postimg.org/kas35hj85/Sele_o_030.png)](https://postimg.org/image/dkblw1w29/)
 [![Seleção_031.png](https://s16.postimg.org/rhscrrnf9/Sele_o_031.png)](https://postimg.org/image/fsod3swgh/)
