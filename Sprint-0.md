@@ -112,7 +112,7 @@ Como foi uma Sprint de Refinação e Análise dos documentos, não houve respons
 ### Cobertura (Rspec)
 
 ![](http://imageshack.com/a/img923/9843/SOGnVs.png)
-Descrição: Ao final da sprint 0, a cobertura de testes unitários ficou em 76.84%, abaixo dos 90% esperados, muito pelo fato dessa sprint ser uma sprint de refatoração e débitos técnicos, além do fato de algumas classes específicas para realizar os testes estarem sendo contados para o cálculo da nossa cobertura. As classes sessions_helper, trail_spec e event_spec merecem uma atenção especial, pois apresentam uma cobertura abaixo dos 60%. Em direção a solucionar esse problema, o time irá direcionar os seus esforços no intuito de aumentar a cobertura de teste, para alcançar a cobertura desejada. 
+Ao final da sprint 0, a cobertura de testes unitários ficou em 76.84%, abaixo dos 90% esperados, muito pelo fato dessa sprint ser uma sprint de refatoração e débitos técnicos, além do fato de algumas classes específicas para realizar os testes estarem sendo contados para o cálculo da nossa cobertura. As classes sessions_helper, trail_spec e event_spec merecem uma atenção especial, pois apresentam uma cobertura abaixo dos 60%. Em direção a solucionar esse problema, o time irá direcionar os seus esforços no intuito de aumentar a cobertura de teste, para alcançar a cobertura desejada. 
 
 ### Rails Bests Pratiques
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Sprint0Selecao_001.png)
