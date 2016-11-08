@@ -191,6 +191,7 @@
 ### Cobertura (Rspec)
 
 ![](http://imageshack.com/a/img923/7487/MGqp6x.png)
+Ao final da sprint 1, a cobertura de testes unitários do JBB-Web abaixou em relação a sprint 0, de 76,84% para 67,46%. O decréscimo na cobertura, se deu ao fato das histórias de usuário implementadas nessa sprint, apesar de não possuírem muitos pontos, aplicarem uma grande quantidade de métodos simples. Com base na análise das classes, algumas classes se destacam pela cobertura abaixo dos 60%, sessions_helper (essa em especial se encontra em 30%), visitation_spec, event_spec e application_controller. Para solucionar o problema da baixa cobertura dos testes unitários, esforços serão realocados para atingir o objetivo de no mínimo 90% de cobertura.
 
 ### Rails Bests Pratiques
 
