@@ -128,5 +128,5 @@
 [![Seleção_039.png](https://s18.postimg.org/8edu6qse1/Sele_o_039.png)](https://postimg.org/image/7c3no79kl/)
 [![Seleção_040.png](https://s17.postimg.org/ucw4eopv3/Sele_o_040.png)](https://postimg.org/image/lhva4612j/)
 ### Flay
-[![Seleção_035.png](https://s4.postimg.org/enx1qe3ul/Sele_o_035.png)](https://postimg.org/image/q09n86cjd/)
-[![Seleção_036.png](https://s11.postimg.org/tfs35sikj/Sele_o_036.png)](https://postimg.org/image/bpqekr4zj/)
+[![Seleção_035.png](http://imageshack.com/a/img921/4397/9LBRwD.jpg)
+[![Seleção_036.png](http://imageshack.com/a/img921/2186/choXCm.jpg)
