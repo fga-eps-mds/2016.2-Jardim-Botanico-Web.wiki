@@ -40,11 +40,11 @@
 ### Saikuro
 
 #### Complexidade por Métodos
-http://imageshack.com/a/img924/7581/wlEjoF.png
-http://imageshack.com/a/img921/7074/2Ho2Er.png
-http://imageshack.com/a/img922/4261/AtI38J.png
-http://imageshack.com/a/img921/4074/bHFHv5.png
-http://imageshack.com/a/img923/2042/P5ltRR.png
+![](http://imageshack.com/a/img924/7581/wlEjoF.png)
+![](http://imageshack.com/a/img921/7074/2Ho2Er.png)
+![](http://imageshack.com/a/img922/4261/AtI38J.png)
+![](http://imageshack.com/a/img921/4074/bHFHv5.png)
+![](http://imageshack.com/a/img923/2042/P5ltRR.png)
 ### Complexidade por Classes
 
 ### Stats
