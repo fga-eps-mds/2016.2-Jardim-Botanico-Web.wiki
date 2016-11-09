@@ -84,7 +84,6 @@ Análise dos resultados:
 ![](http://imageshack.com/a/img921/9352/wXubUP.jpg)
 ![](http://imageshack.com/a/img923/1995/Qy1vZY.jpg)
 
-http://imageshack.com/a/img923/1995/Qy1vZY.jpg
 
 Análise dos resultados:
 
