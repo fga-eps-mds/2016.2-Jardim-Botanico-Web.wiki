@@ -196,7 +196,7 @@ Ao final da sprint 1, a cobertura de testes unitários do JBB-Web abaixou em rel
 ### Rails Bests Pratiques
 
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Sprint1Selecao_006.png)
-![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Selecao_020.png)
+![](http://imageshack.com/a/img921/5130/I5tXrF.jpg)
 
 Análise dos resultados:
 
@@ -228,7 +228,7 @@ Indicadores utilizados:
 
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Sprint1Selecao_008.png)
 
-![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Sprint1Selecao_009.png)
+![](http://imageshack.com/a/img923/971/1TuqZE.jpg)
 
 
 Análise dos resultados:
@@ -248,7 +248,7 @@ Em relação a concentração do código não houve mudanças significativas, e 
 ### Flay
 
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Sprint1Selecao_010.png)
-![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Selecao_024.png)
+![](http://imageshack.com/a/img921/6214/W6g092.jpg)
 
 
 Análise dos resultados:
