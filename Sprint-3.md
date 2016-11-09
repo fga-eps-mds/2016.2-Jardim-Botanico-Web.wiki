@@ -113,10 +113,12 @@
 
 ### Cobertura (Rspec)
 ![](http://imageshack.com/a/img922/3882/7N4NbJ.png)
+
 ### Rails Bests Pratiques
 ![](http://imageshack.com/a/img923/8025/IGLJlg.jpg)
 ![](http://imageshack.com/a/img924/3267/b3bn5H.jpg)
-![](http://imageshack.com/a/img921/5621/JPZeVo.jpg)
+![](http://imageshack.com/a/img921/6876/GWb8Xx.jpg)
+
 ### Saikuro
 
 #### Complexidade por Métodos
