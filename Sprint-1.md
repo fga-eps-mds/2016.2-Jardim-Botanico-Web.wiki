@@ -206,7 +206,12 @@ Alguns dos problemas apontados se devem ao fato da existencia de helpers vazios,
 
 ### Saikuro
 #### Complexidade por Métodos
-![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Sprint1Selecao_007.png)
+![](http://imageshack.com/a/img923/1425/j5N2hn.png)
+![](http://imageshack.com/a/img923/3754/A0J0FB.png)
+![](http://imageshack.com/a/img924/528/U3VmYa.png)
+![](http://imageshack.com/a/img922/1889/9dweDy.png)
+![](http://imageshack.com/a/img921/5721/bjjCL8.png)
+
 #### Complexidade por Classes
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Selecao_021.png)
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Selecao_022.png)
