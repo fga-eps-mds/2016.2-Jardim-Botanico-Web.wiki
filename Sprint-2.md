@@ -81,7 +81,10 @@ Análise dos resultados:
 ### Rails Bests Pratiques
 
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Sprint2Selecao_011.png)
-![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Selecao_025.png)
+![](http://imageshack.com/a/img921/9352/wXubUP.jpg)
+![](http://imageshack.com/a/img923/1995/Qy1vZY.jpg)
+
+http://imageshack.com/a/img923/1995/Qy1vZY.jpg
 
 Análise dos resultados:
 
@@ -111,7 +114,7 @@ Indicadores utilizados:
 
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Sprint2Selecao_013.png)
 
-![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Sprint2Selecao_014.png)
+![](http://imageshack.com/a/img922/1553/LmLC4f.jpg)
 
 
 Análise dos resultados:
@@ -135,7 +138,7 @@ Em relação a concentração do código não houve mudanças significativas, e 
 ### Flay
 
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Sprint2Selecao_015.png)
-![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Selecao_029.png)
+![](http://imageshack.com/a/img924/5509/av0i7r.jpg)
 
 Análise dos resultados:
 
