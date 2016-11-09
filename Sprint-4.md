@@ -34,7 +34,9 @@
 ### Cobertura (Rspec)
 
 ### Rails Bests Pratiques
-
+![](http://imageshack.com/a/img922/8871/23bxas.jpg)
+![](http://imageshack.com/a/img922/7669/GjDIjy.jpg)
+![](http://imageshack.com/a/img923/7113/5kQPe4.jpg)
 ### Saikuro
 
 #### Complexidade por Métodos
