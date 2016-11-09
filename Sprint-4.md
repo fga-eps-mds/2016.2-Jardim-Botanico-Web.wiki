@@ -48,8 +48,9 @@
 ![](http://imageshack.com/a/img923/2658/58Bin9.jpg)
 ### Flay
 ![](http://imageshack.com/a/img921/3538/EQhtrX.jpg)
-![](http://imageshack.com/a/img924/5851/iqLO6W.jpg)
 ![](http://imageshack.com/a/img921/7337/9LWAD5.jpg)
+![](http://imageshack.com/a/img924/5851/iqLO6W.jpg)
+
 ### Melhorias Após TS06-Refatoração de Javascript
 
 [![1478398547528163.png](https://s26.postimg.org/ve40mp3gp/1478398547528163.png)](https://postimg.org/image/6832fv26d/)
