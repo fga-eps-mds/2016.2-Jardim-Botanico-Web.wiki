@@ -46,7 +46,12 @@
 ![](http://imageshack.com/a/img921/4074/bHFHv5.png)
 ![](http://imageshack.com/a/img923/2042/P5ltRR.png)
 ### Complexidade por Classes
-
+![](http://imageshack.com/a/img922/947/STVUJ7.png)
+![](http://imageshack.com/a/img921/8382/LoUStZ.png)
+![](http://imageshack.com/a/img924/6241/QRQw27.png)
+![](http://imageshack.com/a/img921/5880/Edo0DX.png)
+![](http://imageshack.com/a/img922/5932/Gh8No4.png)
+![](http://imageshack.com/a/img924/1322/FSdvtu.png)
 ### Stats
 ![](http://imageshack.com/a/img921/1508/mBFBV5.jpg)
 ![](http://imageshack.com/a/img923/2658/58Bin9.jpg)
