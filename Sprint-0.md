@@ -121,7 +121,7 @@ Ao final da sprint 0, a cobertura de testes unitários ficou em 76.84%, abaixo d
 
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Selecao_016.png)
 
-Análise dos resultados:
+### Análise dos Resultados:
 
 A partir da análise deste gráfico, percebe-se que existem 34 pontos que apresentam alguma divergência quanto as boas práticas de arquitetura. A equipe analisou esses pontos e concluiu que não há a necessidade de refatoração neste momento. Decidindo assim que a refatoração deverá ocorrer em um momento de maior criticidade.
 
@@ -137,7 +137,7 @@ Alguns dos problemas apontados se devem ao fato da existencia de helpers vazios,
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Selecao_017.png)
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Selecao_018.png)
 
-Análise dos resultados:
+### Análise dos Resultados:
 
 A partir da análise de complexidade por métodos vemos que o método que apresenta maior complexidade  User#valid_name apresenta uma complexidade mediana. Deste modo conclui-se que a complexidade dos métodos encontra-se dentro dos parâmetros de normalidade definidos nos indicadores. Por fim decidiu-se não ser necessário a refatoração sob este aspecto.
 
@@ -153,7 +153,7 @@ Indicadores utilizados:
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Sprint0Selecao_003.png)
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Sprint0Selecao_004.png)
 
-Análise dos resultados:
+### Análise dos Resultados:
 
 O gráfico apresentado apresenta o número total de linhas de código e o número total de linhas de código de teste. Dentre as pastas e arquivos onde se concentram o maior número de linhas de código destacam-se os Javascripts, Controllers e Models. Com relação aos testes vemos que grande parte do número de linhas de teste concentram-se nas Models, nesse contexto há a necessidade de aumentar os testes de Controllers. 
 Analisou-se o número de linhas por métodos e o método que apresenta maior número de linhas conta com 7 linhas. Levando em conta estes resultados, concluí-se que não é necessário a refatoração. 
@@ -162,6 +162,6 @@ Analisou-se o número de linhas por métodos e o método que apresenta maior nú
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Sprint0Selecao_005.png)
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Selecao_019.png)
 
-Análise dos resultados:
+### Análise dos Resultados:
 
 A partir da análise do gráfico e da tabela fornecida, nota-se que existem muitos pontos de duplicação de código e estes se concentram nos formulários de paginas html. Outra pequena porção de duplicação de código é encontrada nas Controllers events_controller e visitation_controller. A equipe irá concentrar seus esforços para reduzir esses pontos de duplicação de código e melhorar os resultados dessa métrica. Para isso, a equipe irá prover ações de refatoração de código nos arquivos citados.

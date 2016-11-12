@@ -78,7 +78,7 @@ A definição de cada métrica, bem como os indicadores utilizados encontram-se 
 ### Cobertura (Rspec)
 
 ![](http://imageshack.com/a/img924/8353/Kpq5vy.png)
-Análise dos resultados:
+### Análise dos Resultados:
 A cobertura de testes na Sprint 2 ficou em 87.82%, apenas 0.18 % abaixo do esperado (90%). O time tomou este resultado como bastante positivo, visto que na [Sprint 1](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-1) , a cobertura estava em 67.46%, muito abaixo do esperado. 
 
 ### Rails Bests Pratiques
@@ -88,7 +88,7 @@ A cobertura de testes na Sprint 2 ficou em 87.82%, apenas 0.18 % abaixo do esper
 ![](http://imageshack.com/a/img923/1995/Qy1vZY.jpg)
 
 
-Análise dos resultados:
+### Análise dos Resultados:
 
 A partir da análise deste gráfico, percebe-se que houve um aumento significativo no número de pontos que apresentam alguma divergência quanto as boas práticas de arquitetura. Na Sprint 0 haviam 34 pontos, na [Sprint 1](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-1) 35 e agora existem 38 pontos. Com base nesses dados a equipe notou que há a necessidade de refatoração a fim de diminuir esses pontos de divergência e melhorar a qualidade do código.
 
@@ -100,7 +100,7 @@ A partir da análise deste gráfico, percebe-se que houve um aumento significati
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Selecao_027.png)
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Selecao_028.png)
 
-Análise dos resultados:
+### Análise dos Resultados:
 
 Houve um aumento na complexidade por classes devido ao acréscimo de métodos de novas funcionalidades, porém na complexidade por métodos vemos que o método que apresenta maior complexidade continua sendo User#valid_name apresentando uma complexidade mediana como na [Sprint 0](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-1), [Sprint 1](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-1) e agora na Sprint 2. Deste modo conclui-se que a complexidade dos métodos encontra-se dentro dos parâmetros de normalidade definidos nos indicadores. Por fim decidiu-se não ser necessário a refatoração sob este aspecto.
 
@@ -119,7 +119,7 @@ Indicadores utilizados:
 ![](http://imageshack.com/a/img922/1553/LmLC4f.jpg)
 
 
-Análise dos resultados:
+### Análise dos Resultados:
 Devido ao acréscimo de novas funcionalidades e constante evolução do código, houve um aumento no número de linhas de código (LOC) e um decréscimo no número de linhas de teste (LOT).
 
 >LOC Sprint_0 = 1965 
@@ -142,6 +142,6 @@ Em relação a concentração do código não houve mudanças significativas, e 
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Sprint2Selecao_015.png)
 ![](http://imageshack.com/a/img924/5509/av0i7r.jpg)
 
-Análise dos resultados:
+### Análise dos Resultados:
 
 Após as ações de refatoração executadas durante a [Sprint 1](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-1) e a diminuição significativa dos pontos de duplicação, na Sprint 2 os pontos de duplicação voltaram a crescer, tendo um aumento no Score (Indicador utilizado pela ferramenta) de 1,405 para 1,508. O responsável pelo aumento do Score foi o aumento dos pontos de duplicação nos arquivos de Controllers, especificamente events_controller e visitations_controlller. A equipe irá concentrar seus esforços para reduzir esses pontos de duplicação de código e melhorar os resultados dessa métrica. Para isso, a equipe irá prover ações de refatoração de código nos arquivos citados.  

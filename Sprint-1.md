@@ -199,7 +199,7 @@ Ao final da sprint 1, a cobertura de testes unitários do JBB-Web abaixou em rel
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Sprint1Selecao_006.png)
 ![](http://imageshack.com/a/img921/5130/I5tXrF.jpg)
 
-Análise dos resultados:
+### Análise dos Resultados:
 
 A partir da análise deste gráfico, percebe-se que houve um aumento no número de pontos que apresentam alguma divergência quanto as boas práticas de arquitetura. Na [Sprint 0](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-1) haviam 34 pontos, e agora existem 35. Apesar deste aumento a equipe analisou esses pontos e concluiu que não há a necessidade de refatoração neste momento. Decidindo assim que a refatoração deverá ocorrer em um momento de maior criticidade.
 
@@ -218,7 +218,7 @@ Alguns dos problemas apontados se devem ao fato da existencia de helpers vazios,
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Selecao_022.png)
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Selecao_023.png)
 
-Análise dos resultados: 
+### Análise dos Resultados: 
 
 Houve um aumento na complexidade por classes devido ao acréscimo de métodos de novas funcionalidades, porém na complexidade por métodos vemos que o método que apresenta maior complexidade continua sendo User#valid_name apresentando uma complexidade mediana como na [Sprint 0](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-1). Deste modo conclui-se que a complexidade dos métodos encontra-se dentro dos parâmetros de normalidade definidos nos indicadores. Por fim decidiu-se não ser necessário a refatoração sob este aspecto.
 
@@ -237,7 +237,7 @@ Indicadores utilizados:
 ![](http://imageshack.com/a/img923/971/1TuqZE.jpg)
 
 
-Análise dos resultados:
+### Análise dos Resultados:
 Devido ao acréscimo de novas funcionalidades e constante evolução do código, houve um aumento no número de linhas de código (LOC) e no número de linhas de teste (LOT). 
 
 >LOC Sprint_0 = 1965
@@ -257,6 +257,6 @@ Em relação a concentração do código não houve mudanças significativas, e 
 ![](http://imageshack.com/a/img921/6214/W6g092.jpg)
 
 
-Análise dos resultados:
+### Análise dos Resultados:
 
 Por meio de ações de refatoração e evolução do código a equipe de desenvolvimento reduziu consideravelmente os pontos de duplicação de código que haviam sido encontrados na Sprint 0. Este resulta pode ser visualizado no gráfico acima. O Score, indicador utilizado para esse fim, sofreu uma redução de 1,528 para 1,405. Apesar da redução do Score ainda existem alguns pontos de duplicação que devem ser atacados pela equipe.
