@@ -32,7 +32,7 @@
 ## 3.3 Qualidade
 
 ### Cobertura (Rspec)
-
+[![Screenshot from 2016-11-09 21-53-10.png](https://s11.postimg.org/u1yp3yi0z/Screenshot_from_2016_11_09_21_53_10.png)](https://postimg.org/image/8fjomxjgf/)
 ### Rails Bests Pratiques
 ![](http://imageshack.com/a/img922/8871/23bxas.jpg)
 ![](http://imageshack.com/a/img922/7669/GjDIjy.jpg)
