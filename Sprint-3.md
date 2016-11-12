@@ -110,7 +110,7 @@
 ![](https://s11.postimg.org/64hg0xns3/Captura_de_Tela_2016_11_05_s_15_55_52.png)
 [![Sprint3.png](https://s12.postimg.org/da664cx1p/Sprint3.png)](https://postimg.org/image/b5lt39vex/)
 ## 3.3 Qualidade
-
+A definição de cada métrica, bem como os indicadores utilizados encontram-se no [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Plano-de-Gerenciamento-de-Qualidade)
 ### Cobertura (Rspec)
 ![](http://imageshack.com/a/img922/3882/7N4NbJ.png)
 

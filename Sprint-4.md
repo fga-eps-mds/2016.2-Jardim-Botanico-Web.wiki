@@ -30,13 +30,26 @@
 ## 3.2 Velocity
 [![Captura de Tela 2016-11-12 ?s 14.58.40.png](https://s17.postimg.org/72prnxxtb/Captura_de_Tela_2016_11_12_s_14_58_40.png)](https://postimg.org/image/p5iuf5tnv/)
 ## 3.3 Qualidade
+A definição de cada métrica, bem como os indicadores utilizados encontram-se no [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Plano-de-Gerenciamento-de-Qualidade)
 
 ### Cobertura (Rspec)
 [![Screenshot from 2016-11-09 21-53-10.png](https://s11.postimg.org/u1yp3yi0z/Screenshot_from_2016_11_09_21_53_10.png)](https://postimg.org/image/8fjomxjgf/)
+
+### Análise dos Resultados:
+
+Nessa Sprint, o time finalmente conseguiu alcançar a meta de 90% de cobertura. Graças aos esforços promovidos, a cobertura de testes está em 92.8%, porém a equipe ainda pretende aumentar esse índice. Por fim, concluí-se que a equipe alcançou um resultado positivo com essa métrica, esse resultado mostra a evolução do time no desenvolvimento dos testes unitários.  
+
+
 ### Rails Bests Pratiques
 ![](http://imageshack.com/a/img922/8871/23bxas.jpg)
 ![](http://imageshack.com/a/img922/7669/GjDIjy.jpg)
 ![](http://imageshack.com/a/img923/7113/5kQPe4.jpg)
+
+### Análise dos Resultados:
+
+Por meio das ações de refatoração promovidas, foi possível reduzir o número de pontos que apresentam alguma divergência quanto as boas práticas de arquitetura. Este é um grande resultado para o time, visto que desde a desde a [Sprint 0](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-0/) [34], [Sprint 1](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-1/) [35],
+[Sprint 2](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-2/) [38] e [Sprint 3](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-3/) [49] este valor só aumentou. Somente nessa Sprint o time conseguiu realizar operações de refatoração e reduzir estes pontos. Para a próxima Sprint o time decidiu reduzir ainda mais, pois o objetivo do time é que o código passe por uma melhoria constante.
+
 ### Saikuro
 
 #### Complexidade por Métodos
@@ -54,6 +67,21 @@
 ![](http://imageshack.com/a/img921/5880/Edo0DX.png)
 ![](http://imageshack.com/a/img922/5932/Gh8No4.png)
 ![](http://imageshack.com/a/img924/1322/FSdvtu.png)
+
+### Análise dos Resultados:
+
+A complexidade ciclomática dos métodos praticamente não mudou, neste caso na complexidade por métodos observa-se que o método User#valid_name apresenta a maior complexidade entretanto, trata-se de uma complexidade mediana. Deste modo conclui-se que a complexidade dos métodos encontra-se dentro dos parâmetros de normalidade definidos nos indicadores. Como na [Sprint 0](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-0/), [Sprint 1](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-1/),
+[Sprint 2](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-2/),[Sprint 3](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-3/) o time decidiu que não é necessário refatoração para diminuir complexidade.
+
+Indicadores utilizados:
+
+>Aceitável: entre 12 ... 15
+
+>Mediano: entre 08 ... 11
+
+>Excelente abaixo de 08
+
+
 ### Stats
 ![](http://imageshack.com/a/img921/1508/mBFBV5.jpg)
 ![](http://imageshack.com/a/img923/2658/58Bin9.jpg)
