@@ -28,7 +28,7 @@
 ### Variação CV/SV
 
 ## 3.2 Velocity
-
+[![Captura de Tela 2016-11-12 ?s 14.58.40.png](https://s17.postimg.org/72prnxxtb/Captura_de_Tela_2016_11_12_s_14_58_40.png)](https://postimg.org/image/p5iuf5tnv/)
 ## 3.3 Qualidade
 
 ### Cobertura (Rspec)
@@ -66,11 +66,11 @@
 
 [![1478398547528163.png](https://s26.postimg.org/ve40mp3gp/1478398547528163.png)](https://postimg.org/image/6832fv26d/)
 
-[![Captura de Tela 2016-11-06 às 11.25.02.png](https://s26.postimg.org/u0cdre47d/Captura_de_Tela_2016_11_06_a_s_11_25_02.png)](https://postimg.org/image/jq9ys5ebp/)
+[![Captura de Tela 2016-11-06 às 11.25.02.png](https://s26.postimg.org/u0cdre47d/Captura_de_Tela_2016_11_06_a_s_11_25_02.png)](https://postimg.org/image/jq9ys5ebp/)
 
-[![Captura de Tela 2016-11-06 às 11.25.12.png](https://s26.postimg.org/wvpgy987d/Captura_de_Tela_2016_11_06_a_s_11_25_12.png)](https://postimg.org/image/k4barqyf9/)
+[![Captura de Tela 2016-11-06 às 11.25.12.png](https://s26.postimg.org/wvpgy987d/Captura_de_Tela_2016_11_06_a_s_11_25_12.png)](https://postimg.org/image/k4barqyf9/)
 
-[![Captura de Tela 2016-11-06 às 11.25.22.png](https://s26.postimg.org/4wvb7e6kp/Captura_de_Tela_2016_11_06_a_s_11_25_22.png)](https://postimg.org/image/96019k9tx/)
+[![Captura de Tela 2016-11-06 às 11.25.22.png](https://s26.postimg.org/4wvb7e6kp/Captura_de_Tela_2016_11_06_a_s_11_25_22.png)](https://postimg.org/image/96019k9tx/)
 
 [![photo556491010259134391.jpg](https://s26.postimg.org/fkz268gjt/photo556491010259134391.jpg)](https://postimg.org/image/wy9cl3but/)
 
