@@ -71,7 +71,7 @@ Por meio das ações de refatoração promovidas, foi possível reduzir o númer
 ### Análise dos Resultados:
 
 A complexidade ciclomática dos métodos praticamente não mudou, neste caso na complexidade por métodos observa-se que o método User#valid_name apresenta a maior complexidade entretanto, trata-se de uma complexidade mediana. Deste modo conclui-se que a complexidade dos métodos encontra-se dentro dos parâmetros de normalidade definidos nos indicadores. Como na [Sprint 0](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-0/), [Sprint 1](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-1/),
-[Sprint 2](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-2/),[Sprint 3](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-3/) o time decidiu que não é necessário refatoração para diminuir complexidade.
+[Sprint 2](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-2/), [Sprint 3](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-3/) o time decidiu que não é necessário refatoração para diminuir complexidade.
 
 Indicadores utilizados:
 
@@ -85,12 +85,26 @@ Indicadores utilizados:
 ### Stats
 ![](http://imageshack.com/a/img921/1508/mBFBV5.jpg)
 ![](http://imageshack.com/a/img923/2658/58Bin9.jpg)
+
+### Análise dos Resultados:
+
+Com base na análise do gráfico, observa-se que o número de linhas de código (LOC) abaixou. Este é um dado curioso, visto que nessa Sprint, foram desenvolvidas novas funcionalidades, entretanto, uma possível explicação para este dado, é a história de refatoração de código Javascript. A partir da refatoração executada, o código Javascript diminuiu. O número de linhas de teste (LOT) aumentou, isso evidência o aumento da cobertura de testes dessa Sprint em relação as demais. Em relação a coesão, observa-se que as controllers continuam com uma média de métodos/controller baixa (4 métodos por controller) e a média de linhas de cada método também está baixa (5 linhas para métodos de Models, Helpers e Controllers), este é um resultado positivo, entretanto, vemos que os métodos em arquivos Javascript estão com um tamanho mediano (Em média 15 linhas), desta forma, mesmo com o fim da história técnica de refatoração Javascript, o time continuará refatorando os arquivos Javascript, para diminuir o tamanho dos métodos.
+
 ### Flay
 ![](http://imageshack.com/a/img921/3538/EQhtrX.jpg)
 ![](http://imageshack.com/a/img924/6475/kSXF5S.jpg)
 ![](http://imageshack.com/a/img924/5851/iqLO6W.jpg)
 
+### Análise dos Resultados:
+
+Nessa Sprint, a duplicação de código diminuiu consideravelmente. É um ótimo resultado para o time, pois na Sprint passada a duplicação de código alcançou seu ponto mais alto, esse resultado foi encarado como um desafio para a Sprint 4, e o time conseguiu vencer este desafio. O time espera que a duplicação de código continue descrescendo a medida que novas refatorações forem feitas.
+
+
 ### Melhorias Após TS06-Refatoração de Javascript
+
+A partir da história técnica de refatoração de código Javascript, o time decidiu mostrar os resultados dessa refatoração utilizando a ferramenta de análise CodeClimate. O uso desta ferramenta já estava previsto no [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Plano-de-Gerenciamento-de-Qualidade). Esta ferramenta é ideal para mostrar os resultados obtidos pois demonstra de forma individual a evolução de cada arquivo Javascript separadamente.
+
+### Resutados Obtidos:
 
 [![1478398547528163.png](https://s26.postimg.org/ve40mp3gp/1478398547528163.png)](https://postimg.org/image/6832fv26d/)
 
@@ -103,3 +117,7 @@ Indicadores utilizados:
 [![photo556491010259134391.jpg](https://s26.postimg.org/fkz268gjt/photo556491010259134391.jpg)](https://postimg.org/image/wy9cl3but/)
 
 [![photo556491010259134392.jpg](https://s26.postimg.org/qyq6v6gg9/photo556491010259134392.jpg)](https://postimg.org/image/wa53fw2it/)
+
+### Análise dos Resultados:
+
+Os resultados obtidos foram excelentes, muito acima do esperado até pelo próprio time. Observa-se que de modo geral, a grande maioria dos arquivos receberam melhorias e estão com classificação A, a mais alta de acordo com o CodeClimate. Nota-se que até os arquivos que estavam com classificação F (a mais baixa) após a refatoração, foram para a classificação A. Por fim, conclui-se que o resultado foi muito positivo e o time está satisfeito com o resultado desta métrica.
