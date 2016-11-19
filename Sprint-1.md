@@ -187,6 +187,7 @@
 ![](https://s11.postimg.org/nf7usyffn/Captura_de_Tela_2016_11_05_s_15_55_02.png)
 [![sprint1.png](https://s14.postimg.org/xk5n9zmc1/sprint1.png)](https://postimg.org/image/e2azu1pe5/)
 ## 3.3 Qualidade
+A definição de cada métrica, bem como os indicadores utilizados encontram-se no [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Plano-de-Gerenciamento-de-Qualidade)
 
 ### Cobertura (Rspec)
 
@@ -200,7 +201,7 @@ Ao final da sprint 1, a cobertura de testes unitários do JBB-Web abaixou em rel
 
 Análise dos resultados:
 
-A partir da análise deste gráfico, percebe-se que houve um aumento no número de pontos que apresentam alguma divergência quanto as boas práticas de arquitetura. Na Sprint 0 haviam 34 pontos, e agora existem 35. Apesar deste aumento a equipe analisou esses pontos e concluiu que não há a necessidade de refatoração neste momento. Decidindo assim que a refatoração deverá ocorrer em um momento de maior criticidade.
+A partir da análise deste gráfico, percebe-se que houve um aumento no número de pontos que apresentam alguma divergência quanto as boas práticas de arquitetura. Na [Sprint 0](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-1) haviam 34 pontos, e agora existem 35. Apesar deste aumento a equipe analisou esses pontos e concluiu que não há a necessidade de refatoração neste momento. Decidindo assim que a refatoração deverá ocorrer em um momento de maior criticidade.
 
 Alguns dos problemas apontados se devem ao fato da existencia de helpers vazios, métodos que não estão sendo utilizados e parcelas de código em local indevido.
 
@@ -219,7 +220,7 @@ Alguns dos problemas apontados se devem ao fato da existencia de helpers vazios,
 
 Análise dos resultados: 
 
-Houve um aumento na complexidade por classes devido ao acréscimo de métodos de novas funcionalidades, porém na complexidade por métodos vemos que o método que apresenta maior complexidade continua sendo User#valid_name apresentando uma complexidade mediana como na Sprint 0. Deste modo conclui-se que a complexidade dos métodos encontra-se dentro dos parâmetros de normalidade definidos nos indicadores. Por fim decidiu-se não ser necessário a refatoração sob este aspecto.
+Houve um aumento na complexidade por classes devido ao acréscimo de métodos de novas funcionalidades, porém na complexidade por métodos vemos que o método que apresenta maior complexidade continua sendo User#valid_name apresentando uma complexidade mediana como na [Sprint 0](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-1). Deste modo conclui-se que a complexidade dos métodos encontra-se dentro dos parâmetros de normalidade definidos nos indicadores. Por fim decidiu-se não ser necessário a refatoração sob este aspecto.
 
 Indicadores utilizados:
 
