@@ -43,5 +43,10 @@
 [![Selection_013.png](https://s22.postimg.org/6yxbtwmn5/Selection_013.png)](https://postimg.org/image/4ucystl0d/)
 [![Selection_014.png](https://s18.postimg.org/7gmllfujt/Selection_014.png)](https://postimg.org/image/w9w5m3dk5/)x'
 ### Stats
-
+[![Selection_015.png](https://s18.postimg.org/55eaodnnd/Selection_015.png)](https://postimg.org/image/k1ctvyz1x/)
+[![Selection_016.png](https://s17.postimg.org/npntn8eov/Selection_016.png)](https://postimg.org/image/sobc1rihn/)
 ### Flay
+[![Selection_017.png](https://s18.postimg.org/t5ii70x55/Selection_017.png)](https://postimg.org/image/51rqiqeo5/)
+[![Selection_018.png](https://s11.postimg.org/76io1lxpf/Selection_018.png)](https://postimg.org/image/qodbhjun3/)
+[![Selection_019.png](https://s21.postimg.org/hlmhsj44n/Selection_019.png)](https://postimg.org/image/inwob2mxv/)
+[![Selection_020.png](https://s15.postimg.org/731as7rkr/Selection_020.png)](https://postimg.org/image/rn64qp7br/)
