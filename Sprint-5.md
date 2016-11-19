@@ -64,3 +64,6 @@ Com ase no gráfico, observa-se que o número de linhas de código (LOC) obteve 
 [![Selection_018.png](https://s11.postimg.org/76io1lxpf/Selection_018.png)](https://postimg.org/image/qodbhjun3/)
 [![Selection_019.png](https://s21.postimg.org/hlmhsj44n/Selection_019.png)](https://postimg.org/image/inwob2mxv/)
 [![Selection_020.png](https://s15.postimg.org/731as7rkr/Selection_020.png)](https://postimg.org/image/rn64qp7br/)
+
+Nessa Sprint, a duplicação de código alcançou o resultado mais alto desde que a medição começou a ser realizada. O aumento nos pontos de duplicação foi considerável, ao analisar o gráfico é possível ver que na [Sprint 4](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-4), houve uma diminuição na duplicação. Será necessário intensa refatoração para melhorar o resultado desta métrica, o time como um todo irá gerar esforços conjuntos no intuito me melhorar este resultado.
+
