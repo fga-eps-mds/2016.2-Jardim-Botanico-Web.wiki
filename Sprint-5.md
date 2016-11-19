@@ -49,13 +49,16 @@ Nessa Sprint, houve uma grande redução nos pontos que apresentavam alguma dive
 
 ### Análise dos Resultados:
 
-A partir da tabela, observa-se que a complexidade ciclomática dos métodos em geral continua com um resultado bom. O método com maior complexidade continua sendo o User#valid_name apresentando uma complexidade mediana, assim como nas Sprints anterios. Nessa Sprint houveram novos métodos que apresentaram complexidade mediana como EventsPdf#header e VisitationsPdf#header. As classes com maior complexidade continuam sendo a model User, e as controllers VisitationController e EventsController, porém os métodos destas classes apresentam baixa complexidade. 
+A partir da tabela, observa-se que a complexidade ciclomática dos métodos em geral continua com um resultado bom. O método com maior complexidade continua sendo o User#valid_name apresentando uma complexidade mediana, assim como nas Sprints anterios. Nessa Sprint houveram novos métodos que apresentaram complexidade mediana como EventsPdf#header e VisitationsPdf#header. As classes com maior complexidade continuam sendo a model User, e as controllers visitation_controller e events_controller, porém os métodos destas classes apresentam baixa complexidade. 
 O time está atento a complexidade ciclomática e irá monitorar a evolução destes métodos, por hora, o time reconhece que não é necessário refatorar o código para diminuir a complexidade, visto que, de modo geral a complexidade está baixa. 
  
 
 ### Stats
 [![Selection_015.png](https://s18.postimg.org/55eaodnnd/Selection_015.png)](https://postimg.org/image/k1ctvyz1x/)
 [![Selection_016.png](https://s17.postimg.org/npntn8eov/Selection_016.png)](https://postimg.org/image/sobc1rihn/)
+
+Com ase no gráfico, observa-se que o número de linhas de código (LOC) obteve um pequeno aumento, isso se deve ao escopo dessa Sprint, as histórias técnicas desenvolvidas não visavam acréscimo de novas funcionalidades, então este resultado era esperado. Observa-se que o número de linhas de teste (LOT) sofreu uma pequena redução, isso se deve ao fato de que algumas classes foram excluídas do projeto e por consequência, as classes de teste que testavam essas classes também foram excluídas. Em relação a coesão, o número médio de métodos por Controllers aumentou de 5 na [Sprint 4](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-4) para 6 nessa Sprint. Observa-se que o número médio de métodos por Helpers diminuiu de 5 [Sprint 4](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-4) para 0 nessa Sprint. Isso se deve as refatorações realizadas para melhorar as métricas de arquitetura (Rails Best Pratices), e muitos erros apontados por essa métrica eram de métodos vazios em Helpers. O número médio de métodos para Models não variou. Numa comparação geral entre a [Sprint 4]((https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-4)) os resultados obtidos foram equivalêntes.
+
 ### Flay
 [![Selection_017.png](https://s18.postimg.org/t5ii70x55/Selection_017.png)](https://postimg.org/image/51rqiqeo5/)
 [![Selection_018.png](https://s11.postimg.org/76io1lxpf/Selection_018.png)](https://postimg.org/image/qodbhjun3/)
