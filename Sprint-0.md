@@ -11,7 +11,7 @@ Como foi uma Sprint de Refinação e Análise dos documentos, não houve respons
 
 ## 1.3. Histórias Técnicas
 
-### **TS01 - Notify change of Visit's status with email**
+### **TS01 - Notify change of Visit's status with email** - 5 pontos
 
 **Eu** como usuário
 
@@ -24,7 +24,7 @@ Como foi uma Sprint de Refinação e Análise dos documentos, não houve respons
 * Informar por email a razão para o cancelamento
 * Informar por email a aceitação da visita
 
-### **TS02 - Changing visitation's form**
+### **TS02 - Changing visitation's form** - 2 pontos
 
 **Eu** como usuário
 
@@ -40,13 +40,13 @@ Como foi uma Sprint de Refinação e Análise dos documentos, não houve respons
 
 * Mostrar opção de pagamento
 
-### **TS03 - Display event**
+### **TS03 - Display event** - 2 pontos
 
 **Eu** como usuário
 
 **Desejo** de acessar meus eventos
 
-**Para** que eu possa acomanhar minhas solicitações
+**Para** que eu possa acompanhar minhas solicitações
 
 **Critérios de aceitação:**
 
@@ -56,11 +56,15 @@ Como foi uma Sprint de Refinação e Análise dos documentos, não houve respons
 
 * Poder realizar alterações a partir dessa tela
 
-### **TS04 - Change Event's form**
+### **TS04 - Change Event's form** - 2 pontos
 
-[escrever história]
+**Eu** como usuário
 
-###**TS05 - Notify change of Event's status with email**
+**Desejo** de criar evento
+
+**Para** solicitar um evento
+
+###**TS05 - Notify change of Event's status with email** - 5 pontos
 
 **Eu** como usuário
 
