@@ -26,7 +26,9 @@
 ### Cobertura (Rspec)
 
 ### Rails Bests Pratiques
-
+[![Selection_005.png](https://s14.postimg.org/61le4kqe9/Selection_005.png)](https://postimg.org/image/z3zo7ecnx/)
+[![Selection_003.png](https://s22.postimg.org/3zubrepz5/Selection_003.png)](https://postimg.org/image/76ovb1af1/)
+[![Selection_004.png](https://s22.postimg.org/objrr5ott/Selection_004.png)](https://postimg.org/image/56gihea5p/)
 ### Saikuro
 
 #### Complexidade por Métodos
