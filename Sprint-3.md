@@ -114,6 +114,9 @@
 ### Cobertura (Rspec)
 ![](http://imageshack.com/a/img922/3882/7N4NbJ.png)
 
+### Análise dos Resultados
+A cobertura de testes da Sprint 3 ficou em 85.87%, em comparação com a [Sprint 2](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-2/), abaixou cerca de 2%. A cobertura ideal deve estar acima de 90%, porém mesmo que a cobertura tenha caído em 2%, o time está ciente que está próximo dos 90%, e irá se esforçar para alcançar a cobertura ideal. Neste caso, a equipe de GPP irá monitorar a equipe de desenvolvimento e irá promover esforços conjuntos para atingir a meta na Sprint 4. 
+
 ### Rails Bests Pratiques
 ![](http://imageshack.com/a/img923/8025/IGLJlg.jpg)
 ![](http://imageshack.com/a/img924/3267/b3bn5H.jpg)
