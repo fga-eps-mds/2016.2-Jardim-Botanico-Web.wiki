@@ -29,6 +29,10 @@
 [![Selection_005.png](https://s14.postimg.org/61le4kqe9/Selection_005.png)](https://postimg.org/image/z3zo7ecnx/)
 [![Selection_003.png](https://s22.postimg.org/3zubrepz5/Selection_003.png)](https://postimg.org/image/76ovb1af1/)
 [![Selection_004.png](https://s22.postimg.org/objrr5ott/Selection_004.png)](https://postimg.org/image/56gihea5p/)
+
+### Análise dos Resultados:
+Nessa Sprint, houve uma grande redução nos pontos que apresentavam alguma divergência quanto as boas práticas de arquitetura. Este foi o melhor resultado desde que a medição começou a ser realizada. Este resultado representa os esforços desprendidos pelo time desde o fim da [Sprint 3](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-3), quando o time percebeu que o número de pontos de divergência quanto as boas práticas de arquitetura estavam com um crescimento constante. O time entendeu que essa métrica é muito importante para a qualidade geral do código e a partir de uma incessante tarefa de refatoração conseguiu melhorar o resultado desta métrica. O time está bastante satisfeito com esse resultado e espera que este resultado seja mantido para a próxima Sprint. 
+
 ### Saikuro
 
 #### Complexidade por Métodos
@@ -42,6 +46,13 @@
 [![Selection_012.png](https://s12.postimg.org/x9jin5da5/Selection_012.png)](https://postimg.org/image/xmawtbvjt/)
 [![Selection_013.png](https://s22.postimg.org/6yxbtwmn5/Selection_013.png)](https://postimg.org/image/4ucystl0d/)
 [![Selection_014.png](https://s18.postimg.org/7gmllfujt/Selection_014.png)](https://postimg.org/image/w9w5m3dk5/)x'
+
+### Análise dos Resultados:
+
+A partir da tabela, observa-se que a complexidade ciclomática dos métodos em geral continua com um resultado bom. O método com maior complexidade continua sendo o User#valid_name apresentando uma complexidade mediana, assim como nas Sprints anterios. Nessa Sprint houveram novos métodos que apresentaram complexidade mediana como EventsPdf#header e VisitationsPdf#header. As classes com maior complexidade continuam sendo a model User, e as controllers VisitationController e EventsController, porém os métodos destas classes apresentam baixa complexidade. 
+O time está atento a complexidade ciclomática e irá monitorar a evolução destes métodos, por hora, o time reconhece que não é necessário refatorar o código para diminuir a complexidade, visto que, de modo geral a complexidade está baixa. 
+ 
+
 ### Stats
 [![Selection_015.png](https://s18.postimg.org/55eaodnnd/Selection_015.png)](https://postimg.org/image/k1ctvyz1x/)
 [![Selection_016.png](https://s17.postimg.org/npntn8eov/Selection_016.png)](https://postimg.org/image/sobc1rihn/)
