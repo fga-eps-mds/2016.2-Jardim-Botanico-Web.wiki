@@ -90,7 +90,7 @@ A cobertura de testes na Sprint 2 ficou em 87.82%, apenas 0.18 % abaixo do esper
 
 Análise dos resultados:
 
-A partir da análise deste gráfico, percebe-se que houve um aumento significativo no número de pontos que apresentam alguma divergência quanto as boas práticas de arquitetura. Na Sprint 0 haviam 34 pontos, na Sprint 1 35 e agora existem 38 pontos. Com base nesses dados a equipe notou que há a necessidade de refatoração a fim de diminuir esses pontos de divergência e melhorar a qualidade do código.
+A partir da análise deste gráfico, percebe-se que houve um aumento significativo no número de pontos que apresentam alguma divergência quanto as boas práticas de arquitetura. Na Sprint 0 haviam 34 pontos, na [Sprint 1](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-1) 35 e agora existem 38 pontos. Com base nesses dados a equipe notou que há a necessidade de refatoração a fim de diminuir esses pontos de divergência e melhorar a qualidade do código.
 
 ### Saikuro
 #### Complexidade por Métodos
@@ -102,7 +102,7 @@ A partir da análise deste gráfico, percebe-se que houve um aumento significati
 
 Análise dos resultados:
 
-Houve um aumento na complexidade por classes devido ao acréscimo de métodos de novas funcionalidades, porém na complexidade por métodos vemos que o método que apresenta maior complexidade continua sendo User#valid_name apresentando uma complexidade mediana como na Sprint 0, Sprint 1 e agora na Sprint 2. Deste modo conclui-se que a complexidade dos métodos encontra-se dentro dos parâmetros de normalidade definidos nos indicadores. Por fim decidiu-se não ser necessário a refatoração sob este aspecto.
+Houve um aumento na complexidade por classes devido ao acréscimo de métodos de novas funcionalidades, porém na complexidade por métodos vemos que o método que apresenta maior complexidade continua sendo User#valid_name apresentando uma complexidade mediana como na [Sprint 0](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-1), [Sprint 1](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-1) e agora na Sprint 2. Deste modo conclui-se que a complexidade dos métodos encontra-se dentro dos parâmetros de normalidade definidos nos indicadores. Por fim decidiu-se não ser necessário a refatoração sob este aspecto.
 
 Indicadores utilizados:
 
@@ -144,4 +144,4 @@ Em relação a concentração do código não houve mudanças significativas, e 
 
 Análise dos resultados:
 
-Após as ações de refatoração executadas durante a Sprint 1 e a diminuição significativa dos pontos de duplicação, na Sprint 2 os pontos de duplicação voltaram a crescer, tendo um aumento no Score (Indicador utilizado pela ferramenta) de 1,405 para 1,508. O responsável pelo aumento do Score foi o aumento dos pontos de duplicação nos arquivos de Controllers, especificamente events_controller e visitations_controlller. A equipe irá concentrar seus esforços para reduzir esses pontos de duplicação de código e melhorar os resultados dessa métrica. Para isso, a equipe irá prover ações de refatoração de código nos arquivos citados.  
+Após as ações de refatoração executadas durante a [Sprint 1](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-1) e a diminuição significativa dos pontos de duplicação, na Sprint 2 os pontos de duplicação voltaram a crescer, tendo um aumento no Score (Indicador utilizado pela ferramenta) de 1,405 para 1,508. O responsável pelo aumento do Score foi o aumento dos pontos de duplicação nos arquivos de Controllers, especificamente events_controller e visitations_controlller. A equipe irá concentrar seus esforços para reduzir esses pontos de duplicação de código e melhorar os resultados dessa métrica. Para isso, a equipe irá prover ações de refatoração de código nos arquivos citados.  
