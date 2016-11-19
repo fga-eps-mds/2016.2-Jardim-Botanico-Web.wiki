@@ -30,16 +30,18 @@
 [![Selection_003.png](https://s22.postimg.org/3zubrepz5/Selection_003.png)](https://postimg.org/image/76ovb1af1/)
 [![Selection_004.png](https://s22.postimg.org/objrr5ott/Selection_004.png)](https://postimg.org/image/56gihea5p/)
 ### Saikuro
+
+#### Complexidade por Métodos
 [![Selection_006.png](https://s14.postimg.org/qmg8nx6m9/Selection_006.png)](https://postimg.org/image/u626dq9bx/)
 [![Selection_007.png](https://s16.postimg.org/xxrputuud/Selection_007.png)](https://postimg.org/image/p2qvkb61t/)
 [![Selection_008.png](https://s11.postimg.org/xvhq4m96r/Selection_008.png)](https://postimg.org/image/3qt9j943j/)
 [![Selection_009.png](https://s3.postimg.org/g4bptvmf7/Selection_009.png)](https://postimg.org/image/r3wx5hcu7/)
 [![Selection_010.png](https://s17.postimg.org/5b8a9ht33/Selection_010.png)](https://postimg.org/image/uh98gbud7/)
 [![Selection_011.png](https://s12.postimg.org/3lqseefn1/Selection_011.png)](https://postimg.org/image/4b9kqrg6h/)
-#### Complexidade por Métodos
-
 ### Complexidade por Classes
-
+[![Selection_012.png](https://s12.postimg.org/x9jin5da5/Selection_012.png)](https://postimg.org/image/xmawtbvjt/)
+[![Selection_013.png](https://s22.postimg.org/6yxbtwmn5/Selection_013.png)](https://postimg.org/image/4ucystl0d/)
+[![Selection_014.png](https://s18.postimg.org/7gmllfujt/Selection_014.png)](https://postimg.org/image/w9w5m3dk5/)x'
 ### Stats
 
 ### Flay
