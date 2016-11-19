@@ -71,12 +71,15 @@
 ## 3.2 Velocity
 ![](https://s11.postimg.org/ey8ci1aqr/Captura_de_Tela_2016_11_05_s_15_55_22.png)
 [![sprint2.png](https://s15.postimg.org/6w1ewp8tn/sprint2.png)](https://postimg.org/image/q14o6gnhj/)
+
 ## 3.3 Qualidade
+A definição de cada métrica, bem como os indicadores utilizados encontram-se no [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Plano-de-Gerenciamento-de-Qualidade)
 
 ### Cobertura (Rspec)
 
 ![](http://imageshack.com/a/img924/8353/Kpq5vy.png)
 Análise dos resultados:
+A cobertura de testes na Sprint 2 ficou em 87.82%, apenas 0.18 % abaixo do esperado (90%). O time tomou este resultado como bastante positivo, visto que na [Sprint 1](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-1) , a cobertura estava em 67.46%, muito abaixo do esperado. 
 
 ### Rails Bests Pratiques
 
