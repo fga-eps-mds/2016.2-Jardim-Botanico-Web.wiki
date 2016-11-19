@@ -4,6 +4,43 @@
 ## 1.2 Papeis
 ![Papeis](https://s21.postimg.org/smtg42pgn/Capture2.jpg)
 ## 1.3. Histórias de Usuário
+**TS06 - Refatoração de Código de Javascript**
+
+**Como** Desenvolvedor
+
+**Desejo** refatorar os códigos das sprints anteriores
+
+**Para** que eu possa melhorar a estrutura interna do código
+
+**TS08 - Deploy**
+
+**Como** Desenvolvedor
+
+**Desejo** fazer o deploy da aplicação
+
+**Para** que eu possa acessar a aplicação pela internet
+
+**Critérios de aceitação**
+- Implantar aplicação em servidor externo.
+- Utilizar ferramenta para deploy (Heroku, Docker, ou outro).
+- O sistema deve estar disponível em um link para acesso na Internet.
+
+**TS04 - Testes de Aceitação**
+
+**TS07 - Internacionalização**
+
+**Como** Desenvolvedor
+
+**Desejo** aplicar a internacionalização na aplicação
+
+**Para** que eu possa utilizar o idioma de meu interesse
+
+Critérios de aceitação
+
+- Instalar suporte I18n na aplicação.
+- Configurar a API conforme documentação Rails.
+- O sistema deve conter as bandeiras das nacionalidades BR e EN no topo da aplicação.
+- Para cada seleção escolhida, o sistema deve identificar e aplicar as configurações da linguagem escolhida nas strings da aplicação.
 
 # 2. Quadros
 ## 2.1 Quadro de Conhecimento
