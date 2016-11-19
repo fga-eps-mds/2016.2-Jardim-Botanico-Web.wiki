@@ -109,6 +109,8 @@ Como foi uma Sprint de Refinação e Análise dos documentos, não houve respons
 
 ## 3.1 Qualidade
 
+A definição de cada métrica, bem como os indicadores utilizados encontram-se no [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Plano-de-Gerenciamento-de-Qualidade)
+
 ### Cobertura (Rspec)
 
 ![](http://imageshack.com/a/img923/9843/SOGnVs.png)
