@@ -45,7 +45,7 @@ Critérios de aceitação
 
 # 2. Quadros
 ## 2.1 Quadro de Conhecimento
-![Quadro de conhecimento Sprint 4]()
+![Quadro de conhecimento Sprint 4](https://i.imgsafe.org/31b69778cb.png)
 
 ## 2.3 Retrospectiva
 
