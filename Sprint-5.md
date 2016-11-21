@@ -8,6 +8,7 @@
 
 # 2. Quadros
 ## 2.1 Quadro de Conhecimento
+![Quadro de conhecimento Sprint 5](https://i.imgsafe.org/31b9348ac7.png)
 
 ## 2.3 Retrospectiva
 # 3. Resultados
