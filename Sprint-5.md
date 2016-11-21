@@ -1,6 +1,7 @@
 # 1. Planejamento da Sprint
 ## 1.1 Backlog da Sprint
-![Backlog da Sprint](https://s21.postimg.org/peoyr136v/Capture1.jpg)
+![Backlog da Sprint 5](https://i.imgsafe.org/319e0d37d7.png)
+
 ## 1.2 Papeis
 ![Papeis](https://s3.postimg.org/q8z4in8b7/Capture3.jpg)
 ## 1.3. Histórias de Usuário
