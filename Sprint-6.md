@@ -1,5 +1,6 @@
 # 1. Planejamento da Sprint
 ## 1.1 Backlog da Sprint
+![Backlog da Sprint 6](https://i.imgsafe.org/31a04d1a7a.png)
 
 ## 1.2 Papeis
 
