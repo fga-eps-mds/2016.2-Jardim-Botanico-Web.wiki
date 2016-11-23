@@ -95,7 +95,7 @@
 ## 2.1 Quadro de Conhecimento
 ![Sprint3.png](https://i.imgsafe.org/31b032c4e3.png)
 
-## 2.1 Quadro de Pareamento
+## 2.2 Quadro de Pareamento
 
 ![https://postimg.org/image/hckh5xj4j/](https://s13.postimg.org/o30yfd6af/pareamento3.jpg)
 
