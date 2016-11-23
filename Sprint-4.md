@@ -72,7 +72,7 @@ Critérios de aceitação
 
 # 3. Resultados
 ## 3.1 EVM
-![evm](https://i.imgsafe.org/5ea1a7d0af.png)
+![evm](https://i.imgsafe.org/5eaed52e5a.png)
 
 ## 3.1.1 Gráficos
 ### Valor Agregado
