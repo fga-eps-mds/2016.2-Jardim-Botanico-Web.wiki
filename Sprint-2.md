@@ -68,7 +68,7 @@
 | Trabalhar com os Mapas  | Maior conhecimento em JavaScript |
 | Coaches | Melhor resultado na métrica de arquitetura (Rails Best Pratices) |
 | Relação de commits | Melhor resultado na métrica de duplicação (Flay) |
-| Muitos commits |  |
+| Muitos commits | 90% de cobertura |
 | Vagrant |  |
 | Relação entre GPP-MDS e MDS-MDS | |
 | Interação entre GPP e MDS |  |
