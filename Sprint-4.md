@@ -48,11 +48,21 @@ Critérios de aceitação
 ![Quadro de conhecimento Sprint 4](https://i.imgsafe.org/31b69778cb.png)
 
 ## 2.3 Retrospectiva
+| Gostei | Gostaria |
+|--------|----------|
+| Deploy foi finalizado | Trabalho menos repetitivo |
+| Política do repositório | Presença de todos os membros nas reuniões |
+| Reuniões aos sábados | Não perder código em merge |
+| Conhecimento de testes foi disseminado entre os integrantes de MDS  |  |
+| Aumento da cobertura de testes | |
+| Diminuição da duplicação de código | |
+| Melhor resultado na métrica de arquitetura (Rails Best Pratices)| |
+| òtimo resultado na refatoração de código javaScript |  |
+| Auxílio de GPP e coaches nas dificuldades |  |
+| Relação entre GPP-MDS e MDS-MDS | |
+| Time de MDS está mais independente criando uma ideia de auto-gerenciamento |  |
 
-- O deploy demorou para ser terminado
-- O deploy foi finalizado
-- O conhecimento de testes foi disseminado entre os integrantes de MDS
-- A refatoração foi um trabalho repetitivo
+
 - Time de MDS está mais independente criando uma ideia de auto-gerenciamento
 - O código está com melhor qualidade
 
