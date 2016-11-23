@@ -57,6 +57,22 @@
 ## 2.1 Quadro de Conhecimento
 ![Q.Conhecimento Sprint 2](https://uploaddeimagens.com.br/images/000/759/261/full/Captura_de_tela_de_2016-10-29_07-47-14.png?1477742503)
 ## 2.3 Retrospectiva
+| Gostei | Gostaria |
+|--------|----------|
+| Eficiência no desenvolvimento | Melhor conhecimento em testes |
+| Aprendizado da linguagem | Pontualidade nas reuniões |
+| Reuniões aos sábados | Resolução de conflitos no código |
+| Cobrança foi coerente | Reuniões com horário definido |
+| Auxílio de GPP e coaches nas dificuldades | Melhor conhecimento acerca das métricas |
+| Grupo de GPP | Mais dados do JBB |
+| Trabalhar com os Mapas  | Maior conhecimento em JavaScript |
+| Coaches | Melhor resultado na métrica de arquitetura (Rails Best Pratices) |
+| Relação de commits | Melhor resultado na métrica de duplicação (Flay) |
+| Muitos commits |  |
+| Vagrant |  |
+| Relação entre GPP-MDS e MDS-MDS | |
+| Interação entre GPP e MDS |  |
+
 # 3. Resultados
 ## 3.1 EVM
 [![Captura de Tela 2016-11-05 ?s 15.14.24.png](https://s13.postimg.org/mgqe20qc7/Captura_de_Tela_2016_11_05_s_15_14_24.png)](https://postimg.org/image/cw6rf5103/)
