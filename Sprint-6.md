@@ -91,15 +91,20 @@ Configurar PDF para gerar
 ## 2.3 Retrospectiva
 # 3. Resultados
 ## 3.1 EVM
+![evm](https://i.imgsafe.org/5ed7a4912f.png)
 
 ## 3.1.1 Gráficos
 ### Valor Agregado
+![valor agregado](https://i.imgsafe.org/5ed796b45b.png)
 
 ### Performance CPI/SPI
+![performance](https://i.imgsafe.org/5ed7a9369e.png)
 
 ### Variação CV/SV
+![variacao](https://i.imgsafe.org/5ed7b17dad.png)
 
 ## 3.2 Velocity
+![velocity](https://i.imgsafe.org/5edba4b0b0.png)
 
 ## 3.3 Qualidade
 
