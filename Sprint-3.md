@@ -115,18 +115,21 @@
 | Interação entre GPP e MDS |  |
 # 3. Resultados
 ## 3.1 EVM
+![Captura de Tela 2016-11-05 ?s 15.26.47.png](https://i.imgsafe.org/5e91e7b76a.png)
 
-[![Captura de Tela 2016-11-05 ?s 15.26.47.png](https://s18.postimg.org/pid1b9t6x/Captura_de_Tela_2016_11_05_s_15_26_47.png)](https://postimg.org/image/pv4fhgbgl/)
 ## 3.1.1 Gráficos
 ### Valor Agregado
-[![Captura de Tela 2016-11-05 ?s 15.39.18.png](https://s15.postimg.org/3rkn179ff/Captura_de_Tela_2016_11_05_s_15_39_18.png)](https://postimg.org/image/rik0jb9mf/)
+![Captura de Tela 2016-11-05 ?s 15.39.18.png](https://i.imgsafe.org/5e91cd0632.png)
+
 ### Performance CPI/SPI
+![per.png](https://i.imgsafe.org/5e91d63696.png)
 
 ### Variação CV/SV
+![var.png](https://i.imgsafe.org/5e91e08f16.png)
 
 ## 3.2 Velocity
-![](https://s11.postimg.org/64hg0xns3/Captura_de_Tela_2016_11_05_s_15_55_52.png)
-[![Sprint3.png](https://s12.postimg.org/da664cx1p/Sprint3.png)](https://postimg.org/image/b5lt39vex/)
+![Sprint3.png](https://i.imgsafe.org/5e91eb4656.png)
+
 ## 3.3 Qualidade
 A definição de cada métrica, bem como os indicadores utilizados encontram-se no [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Plano-de-Gerenciamento-de-Qualidade)
 ### Cobertura (Rspec)
