@@ -80,6 +80,7 @@ Configurar PDF para gerar
 - Relatório mensal (mês anterior)
 - Possibilitar marcação de calendário ocupado pelo funcionário
 - Deixar claro que evento é passível de pagamento
+
 # 2. Quadros
 ## 2.1 Quadro de Conhecimento
 
