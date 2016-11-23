@@ -47,7 +47,7 @@ Critérios de aceitação
 ## 2.1 Quadro de Conhecimento
 ![Quadro de conhecimento Sprint 4](https://i.imgsafe.org/31b69778cb.png)
 
-## 2.1 Quadro de Conhecimento
+## 2.2 Quadro de Pareamento
 
 ![https://postimg.org/image/h17m6ws2b/](https://s13.postimg.org/qyimzyzo7/pareamento4.jpg)
 
