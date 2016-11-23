@@ -191,21 +191,23 @@
 
 # 3. Resultados
 ## 3.1 EVM
-[![Captura de Tela 2016-11-05 ?s 15.02.10.png](https://s15.postimg.org/cugukq7jf/Captura_de_Tela_2016_11_05_s_15_02_10.png)](https://postimg.org/image/rqfdsbixz/)
+[![Captura de Tela 2016-11-05 ?s 15.02.10.png](https://i.imgsafe.org/5e57c072d2.png)
+
 ## 3.1.1 Gráficos
 
 ### Valor Agregado
-[![Captura de Tela 2016-11-05 ?s 15.37.29.png](https://s18.postimg.org/tshtsfvx5/Captura_de_Tela_2016_11_05_s_15_37_29.png)](https://postimg.org/image/49phffcd1/)
+[![Captura de Tela 2016-11-05 ?s 15.37.29.png](https://i.imgsafe.org/5e59104bae.png)
 
 ### Performance CPI/SPI
-[![cpi.png](https://s16.postimg.org/uo5hinyz9/cpi.png)](https://postimg.org/image/clcerg34h/)
+[![cpi.png](https://i.imgsafe.org/5e5a193d8e.png)
 
 ### Variação CV/SV
-[![cv.png](https://s21.postimg.org/igub4dswn/image.png)](https://postimg.org/image/3xn62yzrn/)
+[![cv.png](https://i.imgsafe.org/5e5b1ab079.png)
 
 ## 3.2 Velocity
-![](https://s11.postimg.org/nf7usyffn/Captura_de_Tela_2016_11_05_s_15_55_02.png)
-[![sprint1.png](https://s14.postimg.org/xk5n9zmc1/sprint1.png)](https://postimg.org/image/e2azu1pe5/)
+
+[![sprint1.png](https://i.imgsafe.org/5e5c47964f.png)
+
 ## 3.3 Qualidade
 A definição de cada métrica, bem como os indicadores utilizados encontram-se no [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Plano-de-Gerenciamento-de-Qualidade)
 
