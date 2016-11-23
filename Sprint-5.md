@@ -33,7 +33,7 @@
 ## 2.1 Quadro de Conhecimento
 ![Quadro de conhecimento Sprint 5](https://i.imgsafe.org/31b9348ac7.png)
 
-## 2.1 Quadro de Pareamento
+## 2.2 Quadro de Pareamento
 
 ![https://postimg.org/image/b1jv3979v/](https://s13.postimg.org/k9c3jyec7/pareamento5.jpg)
 
