@@ -11,6 +11,16 @@
 ![Quadro de conhecimento Sprint 5](https://i.imgsafe.org/31b9348ac7.png)
 
 ## 2.3 Retrospectiva
+| Gostei | Gostaria |
+|--------|----------|
+|Melhor resultado na métrica de arquitetura (Rais Best Pratices ) | Melhor resultado na métrica de duplicação (Flay ) |
+| Grupo de GPP | Mais histórias de usuário JBB |
+| Reuniões aos sábados | Não perder código em merge |
+| Histórias de Refatoração | Que houvesse melhor comunicação |
+| Ver evolução do conhecimento a a partir da refatoração | |
+| Interação entre GPP e MDS | |
+| Relação entre GPP-MDS e MDS-MDS | |
+| Reação do cliente com o resultado | |
 # 3. Resultados
 ## 3.1 EVM
 
