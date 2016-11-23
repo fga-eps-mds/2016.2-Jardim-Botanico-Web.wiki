@@ -50,15 +50,20 @@
 | Reação do cliente com o resultado | |
 # 3. Resultados
 ## 3.1 EVM
+![evm](https://i.imgsafe.org/5eb75bff6e.png)
 
 ## 3.1.1 Gráficos
 ### Valor Agregado
+![valor agregado](https://i.imgsafe.org/5eb7444041.png)
 
 ### Performance CPI/SPI
+![performance](https://i.imgsafe.org/5eb74e3ab4.png)
 
 ### Variação CV/SV
+![variação](https://i.imgsafe.org/5eb757fd07.png)
 
 ## 3.2 Velocity
+![velocity](https://i.imgsafe.org/5eb755d0b7.png)
 
 ## 3.3 Qualidade
 
@@ -105,4 +110,3 @@ Com ase no gráfico, observa-se que o número de linhas de código (LOC) obteve 
 [![Selection_020.png](https://s15.postimg.org/731as7rkr/Selection_020.png)](https://postimg.org/image/rn64qp7br/)
 
 Nessa Sprint, a duplicação de código alcançou o resultado mais alto desde que a medição começou a ser realizada. O aumento nos pontos de duplicação foi considerável, ao analisar o gráfico é possível ver que na [Sprint 4](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-4), houve uma diminuição na duplicação. Será necessário intensa refatoração para melhorar o resultado desta métrica, o time como um todo irá gerar esforços conjuntos no intuito me melhorar este resultado.
-
