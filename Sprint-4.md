@@ -72,16 +72,21 @@ Critérios de aceitação
 
 # 3. Resultados
 ## 3.1 EVM
+![evm](https://i.imgsafe.org/5ea1a7d0af.png)
 
 ## 3.1.1 Gráficos
 ### Valor Agregado
+![valor agregado](https://i.imgsafe.org/5ea172d02b.png)
 
 ### Performance CPI/SPI
+![performance](https://i.imgsafe.org/5ea17b5763.png)
 
 ### Variação CV/SV
+![variação](https://i.imgsafe.org/5ea1854ad8.png)
 
 ## 3.2 Velocity
-[![Captura de Tela 2016-11-12 ?s 14.58.40.png](https://s17.postimg.org/72prnxxtb/Captura_de_Tela_2016_11_12_s_14_58_40.png)](https://postimg.org/image/p5iuf5tnv/)
+![Captura de Tela 2016-11-12 ?s 14.58.40.png](https://i.imgsafe.org/5ea16c98c2.png)
+
 ## 3.3 Qualidade
 A definição de cada métrica, bem como os indicadores utilizados encontram-se no [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Plano-de-Gerenciamento-de-Qualidade)
 
