@@ -81,19 +81,21 @@
 
 # 3. Resultados
 ## 3.1 EVM
-[Captura de Tela 2016-11-05 ?s 15.14.24.png](https://i.imgsafe.org/5e80608dc4.png)
+![Captura de Tela 2016-11-05 ?s 15.14.24.png](https://i.imgsafe.org/5e80608dc4.png)
 
 ### 3.1.1 Gráficos
 
 ### Valor agregado
-[![Captura de Tela 2016-11-05 ?s 15.38.11.png](https://s13.postimg.org/7lucqhydz/Captura_de_Tela_2016_11_05_s_15_38_11.png)](https://postimg.org/image/792ykbg43/)
+![Captura de Tela 2016-11-05 ?s 15.38.11.png](https://i.imgsafe.org/5e807cf754.png)
+
 ###Performance CPI/SPI
+![cpi.png](https://i.imgsafe.org/5e859e1fa2.png)
 
 ###Variação CV/SV
+![va.png](https://i.imgsafe.org/5e87609c54.png)
 
 ## 3.2 Velocity
-![](https://s11.postimg.org/ey8ci1aqr/Captura_de_Tela_2016_11_05_s_15_55_22.png)
-[![sprint2.png](https://s15.postimg.org/6w1ewp8tn/sprint2.png)](https://postimg.org/image/q14o6gnhj/)
+![sprint2.png](https://i.imgsafe.org/5e80792a16.png)
 
 ## 3.3 Qualidade
 A definição de cada métrica, bem como os indicadores utilizados encontram-se no [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Plano-de-Gerenciamento-de-Qualidade)
