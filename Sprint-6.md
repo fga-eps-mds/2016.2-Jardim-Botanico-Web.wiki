@@ -84,7 +84,7 @@ Configurar PDF para gerar
 # 2. Quadros
 ## 2.1 Quadro de Conhecimento
 
-## 2.1 Quadro de Conhecimento
+## 2.2 Quadro de Pareamento
 
 ![https://postimg.org/image/8y9fvl7gz/](https://s13.postimg.org/qbjqag2s7/pareamento6.jpg)
 
