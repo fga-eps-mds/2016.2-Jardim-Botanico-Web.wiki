@@ -5,6 +5,29 @@
 ## 1.2 Papeis
 ![Papeis](https://s3.postimg.org/q8z4in8b7/Capture3.jpg)
 ## 1.3. Histórias de Usuário
+**TS09 - Refatoração de código das controllers**
+
+**Como** Desenvolvedor
+
+**Desejo** refatorar os códigos das sprints anteriores
+
+**Para** que eu possa melhorar a estrutura interna do código
+
+**TS10 - Refatoração de código das models**
+
+**Como** Desenvolvedor
+
+**Desejo** refatorar os códigos das sprints anteriores
+
+**Para** que eu possa melhorar a estrutura interna do código
+
+**TS11 - Refatoração de código das views**
+
+**Como** Desenvolvedor
+
+**Desejo** refatorar os códigos das sprints anteriores
+
+**Para** que eu possa melhorar a estrutura interna do código
 
 # 2. Quadros
 ## 2.1 Quadro de Conhecimento
