@@ -96,6 +96,19 @@
 ![Sprint3.png](https://i.imgsafe.org/31b032c4e3.png)
 
 ## 2.3 Retrospectiva
+| Gostei | Gostaria |
+|--------|----------|
+| Eficiência no desenvolvimento | Melhor conhecimento em testes |
+| Aprendizado de JavaScript | Trabalho menos monótono |
+| Reuniões aos sábados | Resolução de conflitos no código |
+| Política do repositório | Presença de todos os membros nas reuniões |
+| Trabalhar com os Mapas  | Maior conhecimento em JavaScript |
+| Coaches | Melhor resultado na métrica de arquitetura (Rails Best Pratices) |
+| Relação de commits | Melhor resultado na métrica de duplicação (Flay) |
+| Muitos commits | 90% de cobertura |
+| Auxílio de GPP e coaches nas dificuldades |  |
+| Relação entre GPP-MDS e MDS-MDS | |
+| Interação entre GPP e MDS |  |
 # 3. Resultados
 ## 3.1 EVM
 
