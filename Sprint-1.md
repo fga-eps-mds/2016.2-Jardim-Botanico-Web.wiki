@@ -168,6 +168,10 @@
 
 ![Quadro de Conhecimento](https://uploaddeimagens.com.br/images/000/753/951/original/QCSprint1.png?1477312214)
 
+## 2.2 Quadro de Pareamento
+
+![https://postimg.org/image/7pgyw7q4z/](https://s13.postimg.org/tbvzd8opj/pareamento1.jpg)
+
 ## 2.3 Retrospectiva
 | Gostei | Gostaria |
 |--------|----------|
