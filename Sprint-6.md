@@ -9,6 +9,10 @@
 # 2. Quadros
 ## 2.1 Quadro de Conhecimento
 
+## 2.1 Quadro de Conhecimento
+
+![https://postimg.org/image/8y9fvl7gz/](https://s13.postimg.org/qbjqag2s7/pareamento6.jpg)
+
 ## 2.3 Retrospectiva
 # 3. Resultados
 ## 3.1 EVM
