@@ -191,7 +191,7 @@
 
 # 3. Resultados
 ## 3.1 EVM
-[![Captura de Tela 2016-11-05 ?s 15.02.10.png](https://i.imgsafe.org/5e57c072d2.png)
+![Captura de Tela 2016-11-05 ?s 15.02.10.png](https://i.imgsafe.org/5e57c072d2.png)
 
 ## 3.1.1 Gráficos
 
