@@ -196,17 +196,17 @@
 ## 3.1.1 Gráficos
 
 ### Valor Agregado
-[![Captura de Tela 2016-11-05 ?s 15.37.29.png](https://i.imgsafe.org/5e59104bae.png)
+![Captura de Tela 2016-11-05 ?s 15.37.29.png](https://i.imgsafe.org/5e59104bae.png)
 
 ### Performance CPI/SPI
-[![cpi.png](https://i.imgsafe.org/5e5a193d8e.png)
+![cpi.png](https://i.imgsafe.org/5e5a193d8e.png)
 
 ### Variação CV/SV
-[![cv.png](https://i.imgsafe.org/5e5b1ab079.png)
+![cv.png](https://i.imgsafe.org/5e5b1ab079.png)
 
 ## 3.2 Velocity
 
-[![sprint1.png](https://i.imgsafe.org/5e5c47964f.png)
+![sprint1.png](https://i.imgsafe.org/5e5c47964f.png)
 
 ## 3.3 Qualidade
 A definição de cada métrica, bem como os indicadores utilizados encontram-se no [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Plano-de-Gerenciamento-de-Qualidade)
