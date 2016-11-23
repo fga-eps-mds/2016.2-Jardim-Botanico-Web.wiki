@@ -6,6 +6,80 @@
 
 ## 1.3. Histórias de Usuário
 
+**TS12 - Refatoração dos mapas**
+
+**Como** Desenvolvedor
+
+**Desejo** refatorar os códigos das sprints anteriores
+
+**Para** que eu possa melhorar a estrutura interna do código
+
+**Critérios de aceitação**
+
+- Mostrar que área rosa é estação ecológica do JB
+- Mostrar que área verde é o JBB
+- Distancia das trilhas
+- Colocar textos nas trilhas
+- Colocar link do site original para atrativos
+- Colocar imagens nos textos
+- Colocar trilhas "mapa com varias trilhas.jpg"
+- Colocar vegetações remanescentes
+- Colocar textos nas vegetações
+- Modificar textos dos rios
+- Recomendações para trilhas (não temos informação)
+- Grau de dificuldade da trilhas (não temos informação)
+- Mudar area de captação dos rios (não temos informação)
+
+**TS13 - Refatoração de Visitas**
+
+**Como** Desenvolvedor**
+
+**Desejo** refatorar os códigos das sprints anteriores**
+
+**Para** que eu possa melhorar a estrutura interna do código
+
+**Critérios de aceitação**
+
+- Mudar de Visita para Educação Ambiental
+- Não existe visita agendada para pessoas físicas, só instituições de ensino e/ou grupos de inclusão.
+- As visitas tem como o intuito de educação ambiental.
+- Mudar de "Deseja acompanhamento de guia?" para "Deseja acompanhamento de Educador ambiental"
+
+Caso sim:
+
+"Sim, são até 45 alunos(no lugar pode ser 'pessoas'), acima de 10 anos"
+
+Caso não:
+
+"Não, não me encaixo nas características acima ou já conheço o jardim"
+- Permitir Horários Apenas de Terça a sexta.
+- Pagamento de taxa acima de 12 anos (incluindo professores)
+- Fazer recomendações depois da criação de visita
+- Para visita acompanhada e
+- Para visita não acompanhada
+- Mudar de "Instituição" para "Razão Social":
+- *Obs: Não tem visita (educação ambiental) para pessoa fisica
+- Escola publica
+- Escola privada
+- Grupos de inclusão
+
+**TS14 - Refatoração de Eventos**
+
+**Como** Desenvolvedor
+
+**Desejo** refatorar os códigos das sprints anteriores
+
+**Para** que eu possa melhorar a estrutura interna do código
+
+**Critério de aceitação**
+
+- Tirar "Serviço de limpeza"
+- Tirar "Uso comercial de imagens"
+Configurar PDF para gerar
+- Relatório semanal (semana seguinte)
+- Relatório mensal (mês anterior)
+- Possibilitar marcação de calendário ocupado pelo funcionário
+- Deixar claro que evento é passível de pagamento
 # 2. Quadros
 ## 2.1 Quadro de Conhecimento
 
