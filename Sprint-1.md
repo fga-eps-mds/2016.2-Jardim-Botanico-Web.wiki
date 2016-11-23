@@ -178,8 +178,8 @@
 | Interação entre GPP e MDS | Distribuição entre backend e frontend |
 | Auxílio de GPP e coaches nas dificuldades | Melhor conhecimento acerca das métricas |
 | Grupo de GPP | Mais dados do JBB |
-| Trabalhar com envio automatizado de emails  |  |
-| Coaches |  |
+| Trabalhar com envio automatizado de emails  | Melhor resultado na métrica de duplicação (Flay) |
+| Coaches | Mais testes, maior cobertura |
 | Relação de commits | |
 | Muitos commits |  |
 | Vagrant |  |
