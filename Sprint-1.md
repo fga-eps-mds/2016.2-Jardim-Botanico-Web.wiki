@@ -169,6 +169,22 @@
 ![Quadro de Conhecimento](https://uploaddeimagens.com.br/images/000/753/951/original/QCSprint1.png?1477312214)
 
 ## 2.3 Retrospectiva
+| Gostei | Gostaria |
+|--------|----------|
+| Eficiência no desenvolvimento | Melhor conhecimento em testes |
+| Aprendizado da linguagem | Pontualidade |
+| Reuniões aos sábados | Resolução de conflitos no código |
+| Cobrança foi coerente | Reuniões com horário definido |
+| Interação entre GPP e MDS | Distribuição entre backend e frontend |
+| Auxílio de GPP e coaches nas dificuldades | Melhor conhecimento acerca das métricas |
+| Grupo de GPP | Mais dados do JBB |
+| Trabalhar com envio automatizado de emails  |  |
+| Coaches |  |
+| Relação de commits | |
+| Muitos commits |  |
+| Vagrant |  |
+| Relação entre GPP-MDS e MDS-MDS | |
+
 # 3. Resultados
 ## 3.1 EVM
 [![Captura de Tela 2016-11-05 ?s 15.02.10.png](https://s15.postimg.org/cugukq7jf/Captura_de_Tela_2016_11_05_s_15_02_10.png)](https://postimg.org/image/rqfdsbixz/)
