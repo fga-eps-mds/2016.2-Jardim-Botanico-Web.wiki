@@ -101,6 +101,9 @@
 * Analisando o CV e observando o gráfico e a partir da definição do CV como a subtração entre o custo agregado e real, ambos acumulado, podemos dizer que valor gasto com o projeto está igual ao planejado até o momento, pois o seu resultado é 0.
 * Analisando o SV e observando o gráfico  e partir da definição do SV como a subtração entre o custo agregado e o acumulado, ambos acumulados, podemos dizer que o planejamento está como o planejado.
 
+### Burndown
+![Burndown sprint 2](https://i.imgsafe.org/748094b569.png)
+
 ## 3.2 Velocity
 ![sprint2.png](https://i.imgsafe.org/5e80792a16.png)
 * Na sprint 2, foram planejados 09 pontos e todos foram completados, avaliando o sprint 0, a sprint 1 e a sprint 2, o nosso velocity teve mais uma depreciação, resultando em 12.33 pontos, pelo fato de uma diminuição no numero de histórias planejadas para a sprint.
