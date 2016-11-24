@@ -124,8 +124,11 @@ Configurar PDF para gerar
 ### Cobertura (Rspec)
 
 ### Rails Bests Pratiques
-[![Selection_021.png](https://postimg.org/image/soupsomwd/)
+[![Selection_021.png](https://s22.postimg.org/rzbxgbmcx/Selection_021.png)](https://postimg.org/image/soupsomwd/)
 [![Selection_022.png](https://s4.postimg.org/44wpm14zx/Selection_022.png)](https://postimg.org/image/5wpogxocp/)
+[![Selection_023.png](https://s11.postimg.org/teqqlh043/Selection_023.png)](https://postimg.org/image/i2e53orf3/)
+[![Selection_024.png](https://s15.postimg.org/usprqicyz/Selection_024.png)](https://postimg.org/image/5motjobon/)
+
 ### Saikuro
 
 #### Complexidade por Métodos
