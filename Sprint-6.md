@@ -128,6 +128,8 @@ Configurar PDF para gerar
 [![Selection_022.png](https://s4.postimg.org/44wpm14zx/Selection_022.png)](https://postimg.org/image/5wpogxocp/)
 [![Selection_023.png](https://s11.postimg.org/teqqlh043/Selection_023.png)](https://postimg.org/image/i2e53orf3/)
 [![Selection_024.png](https://s15.postimg.org/usprqicyz/Selection_024.png)](https://postimg.org/image/5motjobon/)
+![](https://postimg.org/image/x6kstr8ov/)
+![](https://postimg.org/image/d0hauvd1b/)
 
 ### Saikuro
 
