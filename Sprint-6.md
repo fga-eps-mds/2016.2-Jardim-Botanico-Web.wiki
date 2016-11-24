@@ -128,13 +128,18 @@ Configurar PDF para gerar
 [![Selection_022.png](https://s4.postimg.org/44wpm14zx/Selection_022.png)](https://postimg.org/image/5wpogxocp/)
 [![Selection_023.png](https://s11.postimg.org/teqqlh043/Selection_023.png)](https://postimg.org/image/i2e53orf3/)
 [![Selection_024.png](https://s15.postimg.org/usprqicyz/Selection_024.png)](https://postimg.org/image/5motjobon/)
-![](https://postimg.org/image/x6kstr8ov/)
-![](https://postimg.org/image/d0hauvd1b/)
+[![Selection_025.png](https://s15.postimg.org/4jn134snf/Selection_025.png)](https://postimg.org/image/rl3m8vsav/)
+[![Selection_026.png](https://s12.postimg.org/qgaueqb4d/Selection_026.png)](https://postimg.org/image/pe0nw6sax/)
 
 ### Saikuro
 
 #### Complexidade por Métodos
-
+[![Selection_027.png](https://s15.postimg.org/rof26deln/Selection_027.png)](https://postimg.org/image/4zpv6sx7r/)
+[![Selection_028.png](https://s16.postimg.org/mezf0oj0l/Selection_028.png)](https://postimg.org/image/u7q2snozl/)
+[![Selection_029.png](https://s12.postimg.org/jukd3o7p9/Selection_029.png)](https://postimg.org/image/d43vu8kjd/)
+[![Selection_030.png](https://s14.postimg.org/njpvtfh6p/Selection_030.png)](https://postimg.org/image/9q1j4dol9/)
+[![Selection_031.png](https://s17.postimg.org/bydbltjrz/Selection_031.png)](https://postimg.org/image/yn2ile15n/)
+[![Selection_032.png](https://s14.postimg.org/a2w522u9d/Selection_032.png)](https://postimg.org/image/muab8l419/)
 ### Complexidade por Classes
 
 ### Stats
