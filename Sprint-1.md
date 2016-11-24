@@ -199,7 +199,7 @@
 
 ### Valor Agregado
 ![Captura de Tela 2016-11-05 ?s 15.37.29.png](https://i.imgsafe.org/5e59104bae.png)
-* Ao fim desta sprint, chegamos a conclusão de que todos os pontos planejados foram executados, pois as três retas se encontram. 
+* O gráfico do valor agregado avalia os custos planejados, reais e agregados. Ao final da sprint 1, todos os pontos planejados foram executados, resultando no encontro das três retas, igualmente a sprint 0. 
 
 ### Performance CPI/SPI
 ![cpi.png](https://i.imgsafe.org/5e5a193d8e.png)
