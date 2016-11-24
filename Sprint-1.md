@@ -191,7 +191,7 @@
 
 # 3. Resultados
 ## 3.1 EVM
-![Captura de Tela 2016-11-05 ?s 15.02.10.png](https://i.imgsafe.org/5e57c072d2.png)
+![Captura de Tela 2016-11-05 ?s 15.02.10.png](https://i.imgsafe.org/6e61bc1e83.png)
 ## Descrição dos resultados:
 * Na sprint 1, todos os pontos planejados foram completados. E em comparação a sprint 0, o custo atual da sprint foi bem menor, pelo fato de que o time não ter a maturidade suficiente para pontuar as histórias da maneira adequada. 
 
