@@ -192,21 +192,28 @@
 # 3. Resultados
 ## 3.1 EVM
 ![Captura de Tela 2016-11-05 ?s 15.02.10.png](https://i.imgsafe.org/5e57c072d2.png)
+## Descrição dos resultados:
+* Na sprint 1, todos os pontos planejados foram completados. E em comparação a sprint 0, o custo atual da sprint foi bem menor, pelo fato de que o time não ter a maturidade suficiente para pontuar as histórias da maneira adequada. 
 
 ## 3.1.1 Gráficos
 
 ### Valor Agregado
 ![Captura de Tela 2016-11-05 ?s 15.37.29.png](https://i.imgsafe.org/5e59104bae.png)
+* Ao fim desta sprint, chegamos a conclusão de que todos os pontos planejados foram executados, pois as três retas se encontram. 
 
 ### Performance CPI/SPI
 ![cpi.png](https://i.imgsafe.org/5e5a193d8e.png)
+* Como o CPI é calculado pela divisão entre o custo planejado acumulado pelo custo atual acumulado da sprint e o SPI é o calculado pelo custo planejado acumulado pelo valor previsto acumulado do projeto. 
+* A partir da observação do gráfico de performance, é observado que os valores do CPI e SPI são iguais a 1, logo o andamento do projeto está ocorrendo como o planejado. 
 
 ### Variação CV/SV
 ![cv.png](https://i.imgsafe.org/5e5b1ab079.png)
+* Analisando o CV e observando o gráfico e a partir da definição do CV como a subtração entre o custo agregado e real, ambos acumulado, podemos dizer que valor gasto com o projeto está igual ao planejado até o momento, pois o seu resultado é 0.
+* Analisando o SV e observando o gráfico  e partir da definição do SV como a subtração entre o custo agregado e o acumulado, ambos acumulados, podemos dizer que o planejamento está como o planejado.
 
 ## 3.2 Velocity
-
 ![sprint1.png](https://i.imgsafe.org/5e5c47964f.png)
+* Na sprint 1, foram planejados 10 pontos e todos foram completados, avaliando o sprint 0 e a sprint 1, o nosso velocity teve uma depreciação, resultando em 14 pontos, pelo fato das pontuações da sprint 0 estarem com os pontos acima do que realmente valiam, a partir da sprint 1 as histórias foram repontuadas da maneira correta. 
 
 ## 3.3 Qualidade
 A definição de cada métrica, bem como os indicadores utilizados encontram-se no [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Plano-de-Gerenciamento-de-Qualidade)
