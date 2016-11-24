@@ -84,6 +84,9 @@ Critérios de aceitação
 ### Variação CV/SV
 ![variação](https://i.imgsafe.org/5ea1854ad8.png)
 
+### Burndown
+![Burndown sprint 4](https://i.imgsafe.org/748609b6e8.png)
+
 ## 3.2 Velocity
 ![Captura de Tela 2016-11-12 ?s 14.58.40.png](https://i.imgsafe.org/5ea16c98c2.png)
 
