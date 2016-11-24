@@ -89,6 +89,16 @@ Configurar PDF para gerar
 ![https://postimg.org/image/8y9fvl7gz/](https://s13.postimg.org/qbjqag2s7/pareamento6.jpg)
 
 ## 2.3 Retrospectiva
+| Gostei | Gostaria |
+|--------|----------|
+| Escopo finalizado a tempo | Menor correria as vésperas da entrega |
+| Grupo de GPP | Mais histórias de usuário JBB |
+| Reuniões aos sábados | Não perder código em merge |
+| Histórias de Refatoração | Que houvesse melhor comunicação |
+| Ver evolução do conhecimento a partir da refatoração | |
+| Interação entre GPP e MDS | |
+| Relação entre GPP-MDS e MDS-MDS | |
+| Reação do cliente com o resultado | |
 # 3. Resultados
 ## 3.1 EVM
 ![evm](https://i.imgsafe.org/5ed7a4912f.png)
