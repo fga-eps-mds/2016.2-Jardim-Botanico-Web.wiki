@@ -82,20 +82,28 @@
 # 3. Resultados
 ## 3.1 EVM
 ![Captura de Tela 2016-11-05 ?s 15.14.24.png](https://i.imgsafe.org/5e80608dc4.png)
+## Descrição dos resultados:
+* Na sprint 2, todos os pontos planejados foram completados, 9, um número menor  de pontos em consideração as sprints 1 e 0. E em comparação a sprint 1, o custo atual da sprint foi um pouco menor, pelo fato das histórias de usuários que eram possíveis de realizar terem sido finalizadas, pois estavam faltando alguns mapas por parte do cliente. 
 
 ### 3.1.1 Gráficos
 
 ### Valor agregado
 ![Captura de Tela 2016-11-05 ?s 15.38.11.png](https://i.imgsafe.org/5e807cf754.png)
+* * O gráfico do valor agregado avalia os custos planejados, reais e agregados. Ao final da sprint 2, todos os pontos planejados foram executados, resultando no encontro das três retas, igualmente a sprint 1. 
 
 ###Performance CPI/SPI
 ![cpi.png](https://i.imgsafe.org/5e859e1fa2.png)
+* Como o CPI é calculado pela divisão entre o custo planejado acumulado pelo custo atual acumulado da sprint e o SPI é o calculado pelo custo planejado acumulado pelo valor previsto acumulado do projeto. 
+* A partir da observação do gráfico de performance, é observado que os valores do CPI e SPI são iguais a 1, logo o andamento do projeto está ocorrendo como o planejado. 
 
 ###Variação CV/SV
 ![va.png](https://i.imgsafe.org/5e87609c54.png)
+* Analisando o CV e observando o gráfico e a partir da definição do CV como a subtração entre o custo agregado e real, ambos acumulado, podemos dizer que valor gasto com o projeto está igual ao planejado até o momento, pois o seu resultado é 0.
+* Analisando o SV e observando o gráfico  e partir da definição do SV como a subtração entre o custo agregado e o acumulado, ambos acumulados, podemos dizer que o planejamento está como o planejado.
 
 ## 3.2 Velocity
 ![sprint2.png](https://i.imgsafe.org/5e80792a16.png)
+* Na sprint 2, foram planejados 09 pontos e todos foram completados, avaliando o sprint 0, a sprint 1 e a sprint 2, o nosso velocity teve mais uma depreciação, resultando em 12.33 pontos, pelo fato de uma diminuição no numero de histórias planejadas para a sprint.
 
 ## 3.3 Qualidade
 A definição de cada métrica, bem como os indicadores utilizados encontram-se no [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Plano-de-Gerenciamento-de-Qualidade)
