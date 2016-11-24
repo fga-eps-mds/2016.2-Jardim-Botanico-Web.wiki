@@ -113,6 +113,9 @@ Configurar PDF para gerar
 ### Variação CV/SV
 ![variacao](https://i.imgsafe.org/5ed7b17dad.png)
 
+### Burndown
+![Burndown sprint 6](https://i.imgsafe.org/748bb7bd04.png)
+
 ## 3.2 Velocity
 ![velocity](https://i.imgsafe.org/5edba4b0b0.png)
 
