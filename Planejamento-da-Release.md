@@ -1,5 +1,5 @@
 ## 1. Duração da Release
-A segunda Release ocorrerá do dia 26/09/2016 até o dia 23/11/2016. _Planeja-se que ela se comporta com 6 sprints, 3 sprints de uma semana e 3 sprints de duas semanas._(em análise)
+A segunda Release ocorrerá do dia 26/09/2016 até o dia 23/11/2016. Planeja-se que ela se comporta com 6 sprints, 3 sprints de uma semana e 3 sprints de duas semanas.(em análise)
 
 ## 2. Histórias 
 Consta no Backlog de Produto 14 Histórias de Usuário e 4 Histórias Técnicas, com o total de 18 histórias.(Inicial)
