@@ -62,6 +62,9 @@
 ### Variação CV/SV
 ![variação](https://i.imgsafe.org/5eb757fd07.png)
 
+### Burndown
+![Burndown sprint 5](https://i.imgsafe.org/7489081ece.png)
+
 ## 3.2 Velocity
 ![velocity](https://i.imgsafe.org/5eb755d0b7.png)
 
