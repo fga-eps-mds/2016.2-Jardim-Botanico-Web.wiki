@@ -129,6 +129,9 @@ Configurar PDF para gerar
 
 ### Cobertura (Rspec)
 [![Rspec_Sprint6.jpg](https://s17.postimg.org/gkc3xxbwf/Rspec_Sprint6.jpg)](https://postimg.org/image/b8x7d7ptn/)
+### Análise dos Resultados:
+Ao final desta Sprint, a cobertura de testes teve uma pequena baixa em relação a Sprint 5. O time se esforçou bastante para manter a cobertura cima de 90%, e encara este resultado como bastante positivo, gerando valor ao produto.
+
 ### Rails Bests Pratiques
 [![Selection_021.png](https://s22.postimg.org/rzbxgbmcx/Selection_021.png)](https://postimg.org/image/soupsomwd/)
 [![Selection_022.png](https://s4.postimg.org/44wpm14zx/Selection_022.png)](https://postimg.org/image/5wpogxocp/)
