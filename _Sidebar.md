@@ -4,7 +4,7 @@
 
 [__Artefatos de Gerenciamento (GPP)__](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Artefatos-de-Gerenciamento-(GPP))
 
-[__Postmortem__](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Postmortem)
+[__Postmortem - R1__](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Postmortem)
 
 ### Release 2
 
@@ -32,7 +32,8 @@
 [**EVM**](https://docs.google.com/spreadsheets/d/1D6DzLdB_cNC8pv65XLTf5ChuvacoI_dIM2qTNLJH9ps/edit#gid=0)
 
 [**Velocity**](https://docs.google.com/spreadsheets/d/1D6DzLdB_cNC8pv65XLTf5ChuvacoI_dIM2qTNLJH9ps/edit#gid=1611030506)
-[__Postmortem__](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Postmortem---Release-2)
+
+[__Postmortem - R2__](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Postmortem---Release-2)
 
 ### Apresentações
 [**Release 1**](https://docs.google.com/presentation/d/1dIBCXae9ozvTlZtB-AvxQlPU1jaNujJecf43CpVqOl4/edit#slide=id.g173875182f_11_9)
