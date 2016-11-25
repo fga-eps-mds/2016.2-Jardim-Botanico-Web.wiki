@@ -132,7 +132,7 @@ Configurar PDF para gerar
 [![Selection_026.png](https://s12.postimg.org/qgaueqb4d/Selection_026.png)](https://postimg.org/image/pe0nw6sax/)
 
 
-Análise dos Resultados:
+### Análise dos Resultados:
 
 Por meio da visualização do gráfico. observa-se que houve um grande aumento nos pontos que apresentam alguma divergência quanto as boas práticas de arquitetura. O gráfico mostra que da Sprint 0 até a Sprint 3 o número de pontos de divergência estava crescendo, porém após as refatorações de código promovidas na Sprint4 e Sprint 5, foi possível reduzir o número de pontos de divergência a 30 pontos, o melhor resultado desde que a medição começou a ser feita. Em contrapartida a este resultado nessa Sprint o número voltou a subir, e avançou para 48.8. O aumento no número de pontos de divergência se deve a presença de um arquivo: user_information.html.erb. Este arquivo é responsável pelo apontamento de 18 pontos. Se subtraírmos estes 18 pontos do indice, voltarímos ao ótimo resulrado alcançado na Sprint 5, de 30 pontos. Neste caso, é necessário checar esse arquivo, no intuíto de se corrigir este problema. 
 
@@ -150,6 +150,11 @@ Por meio da visualização do gráfico. observa-se que houve um grande aumento n
 [![Selection_034.png](https://s17.postimg.org/r9u2cuiwf/Selection_034.png)](https://postimg.org/image/eifw6c94b/)
 [![Selection_035.png](https://s21.postimg.org/a0o43vmx3/Selection_035.png)](https://postimg.org/image/64as7w1xf/)
 [![Selection_036.png](https://s15.postimg.org/csv1r6drf/Selection_036.png)](https://postimg.org/image/p7htri59j/)
+
+### Análise dos Resultados:
+
+A partir da tabela, observa-se que a complexidade ciclomática dos métodos em geral continua com um resultado bom. O método com maior complexidade continua sendo o User#valid_name apresentando uma complexidade mediana, assim como nas Sprints anterios. Nessa Sprint houveram novos métodos que apresentaram complexidade mediana como EventsPdf#header e VisitationsPdf#header. As classes com maior complexidade continuam sendo a model User, e as controllers visitation_controller e events_controller, porém os métodos destas classes apresentam baixa complexidade. O time está atento a complexidade ciclomática e irá monitorar a evolução destes métodos, por hora, o time reconhece que não é necessário refatorar o código para diminuir a complexidade, visto que, de modo geral a complexidade está baixa.
+
 ### Stats
 [![Selection_037.png](https://s15.postimg.org/gnq651awb/Selection_037.png)](https://postimg.org/image/lmdojkep3/)
 [![Selection_038.png](https://s21.postimg.org/nxkevip1z/Selection_038.png)](https://postimg.org/image/3q6z37rkj/)
