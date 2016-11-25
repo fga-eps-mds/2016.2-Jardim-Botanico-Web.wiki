@@ -4,7 +4,9 @@ Para a segunda Release do time responsável pelo desenvolvimento do projeto JBB-
 # 2.Resultado da Segunda Release
 
 ## 2.1 Escopo
+O projeto do JBB-Web passou por algumas modificações em relação ao planejamento inicial, iniciando na própria sprint 0, onde não tínhamos maturidade o suficiente para pontuar algumas histórias, resultando na má avaliação das mesmas e ocasionando em uma nova pontuação para certas histórias. Porém, após esse episódio, o projeto ocorreu de maneira uniforme ao planejamento, sempre com foco na qualidade do código e buscando os princípios ágeis.
 
+Todas as funcionalidades previstas inicialmente para o software foram desenvolvidas. Analisando o desenvolvimento, pelo ponto de vista dos pontos de usuário, inicialmente foram previstos 77 pontos para serem desenvolvidos, entretanto essas histórias foram repontuadas, pois estavam prevendo um trabalho exacerbado. Após esse incidente foram adicionadas novas histórias de usuário, totalizando 75 pontos, um número ainda inferior aos pontos inicialmente previstos. 
 
 ## 2.2 Tempo
  
