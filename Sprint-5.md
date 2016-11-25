@@ -51,7 +51,8 @@
 # 3. Resultados
 ## 3.1 EVM
 ![evm](https://i.imgsafe.org/5eb75bff6e.png)
-* Na sprint 5, foram planejados 4 pontos e todos estes 4 foram completos, porém foram completos 9 pontos, pois 5 pontos ficaram de débito da última sprint. 
+## Descrição dos resultados:
+* Na sprint 5, foi possível terminar todas as histórias prevista para a sprint, inicialmente foram previstos 9 pontos para serem cumpridos e foram completados 10 pontos, sendo 1 dos pontos que entraram com dívida para a próxima Sprint. Abaixamos os pontos planejados, pois como na sprint anterior não foi possível finalizar todas as histórias, achamos necessário planejar de acordo com a sprint anterior. Logo, houve um pico no valor agregado em comparação com o valor real e o valor planejado, estes últimos resultaram com valores equivalentes. 
 
 ## 3.1.1 Gráficos
 ### Valor Agregado
