@@ -11,7 +11,7 @@
 ## 2.3 Custo
 
 ## 2.4 Burndown da Release
-
+[![Burndown_Release.jpg](https://s17.postimg.org/systgjdcv/Burndown_Release.jpg)](https://postimg.org/image/r6zulmtzv/)
 
 ## 2.5 Velocity
 
