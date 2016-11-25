@@ -156,7 +156,9 @@ Alguns dos problemas apontados se devem ao fato da existencia de helpers vazios,
 ![](http://imageshack.com/a/img921/626/8uULPP.png)
 ![](http://imageshack.com/a/img923/8246/3FXy6M.png)
 #### Complexidade por Classes
+
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Selecao_017.png)
+
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Selecao_018.png)
 
 ### Análise dos Resultados:
