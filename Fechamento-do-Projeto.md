@@ -15,6 +15,7 @@ Todas as funcionalidades previstas inicialmente para o software foram desenvolvi
 [![EVM_Release_2.jpg](https://s22.postimg.org/qt4jm4p8x/EVM_Release_2.jpg)](https://postimg.org/image/56pj53qod/)
 
 Ao final da Release, o custo real do projeto ficou em R$ 90.587,77, valor igual ao custo planejado, devido ao fato de todos os pontos planejados terem sido completos. Para mais informações, acessar a [EVM](https://docs.google.com/spreadsheets/d/1D6DzLdB_cNC8pv65XLTf5ChuvacoI_dIM2qTNLJH9ps/edit#gid=1982468249).
+Utilizando o custo real do projeto (R$ 90.587,44) +  custo da primeira Release (R$ 64,386.98), chegamos a um custo do projeto total de R$ 154.974,42, contabilizando os custos com mão de obra e aquisições.
 
 ## 2.4 Burndown da Release
 [![Burndown_Release.jpg](https://s17.postimg.org/systgjdcv/Burndown_Release.jpg)](https://postimg.org/image/r6zulmtzv/)
