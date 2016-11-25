@@ -43,6 +43,19 @@ A partir desta tabela observa-se a evolução no conhecimento de cada membro da 
 
 
 # 4. Qualidade
+Para obter informações detalhadas a respeito das métricas, acesse:
+[Sprint 0](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-0)
+[Sprint 1](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-1)
+[Sprint 2](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-2)
+[Sprint 3](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-3)
+[Sprint 4](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-4)
+[Sprint 5](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-5)
+[Sprint 6](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-6)
+
+
+
+
+
 
 ## 4.1 Cobertura (Rspec)
 [![Rspec_Sprint6.jpg](https://s17.postimg.org/gkc3xxbwf/Rspec_Sprint6.jpg)](https://postimg.org/image/b8x7d7ptn/)
