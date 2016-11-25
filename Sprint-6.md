@@ -157,8 +157,11 @@ Por meio da visualização do gráfico. observa-se que houve um grande aumento n
 [![Selection_032.png](https://s14.postimg.org/a2w522u9d/Selection_032.png)](https://postimg.org/image/muab8l419/)
 ### Complexidade por Classes
 [![Selection_033.png](https://s12.postimg.org/cmd4bq54d/Selection_033.png)](https://postimg.org/image/qssv6yfzd/)
+
 [![Selection_034.png](https://s17.postimg.org/r9u2cuiwf/Selection_034.png)](https://postimg.org/image/eifw6c94b/)
+
 [![Selection_035.png](https://s21.postimg.org/a0o43vmx3/Selection_035.png)](https://postimg.org/image/64as7w1xf/)
+
 [![Selection_036.png](https://s15.postimg.org/csv1r6drf/Selection_036.png)](https://postimg.org/image/p7htri59j/)
 
 ### Análise dos Resultados:
