@@ -15,7 +15,7 @@ Papel | Descrição
 Obs: As atividades de tracking que diz respeito a controlar as métricas e os custos, além de atualizar a Wiki conforme o projeto está sendo executado são divididas pelos integrantes do time.
 
 ## 5. RoadMap Inicial X Final
-As Histórias com fundo vermelho foram incluídas e não estavam presentes no planejamento inicial.
+Poucas mudanças foram necessárias no planejamento inicial, porém durante a execução do projeto o time notou a necessidade de replanejar a Sprint 5. Isso se deve ao fato de que na Sprint 4, duas histórias "TS04 - Testes de Aceitação", e a história "TS07 - Internacionalização" não foram concluídas. Neste caso, essas histórias entraram como dívida para a Sprint 5. 
 
 [![Backlog_0.png](https://s17.postimg.org/9jrtwxc4f/Backlog_0.png)](https://postimg.org/image/7f7gvuahn/)
 
