@@ -101,24 +101,23 @@ Configurar PDF para gerar
 | Reação do cliente com o resultado | |
 # 3. Resultados
 ## 3.1 EVM
-![evm](https://i.imgsafe.org/5ed7a4912f.png)
+[![EVMSprint6.jpg](https://s22.postimg.org/y8sqar1m9/EVMSprint6.jpg)](https://postimg.org/image/wtr5m10j1/)
 ## Descrição dos resultados:
 * Na sprint 6, foi possível terminar todas as histórias prevista para a sprint, inicialmente foram previstos 6 pontos que foram executados com sucesso. Como foi a sprint final antes da entrega do produto, obteve poucas histórias a serem feitas. Portanto, houve o valor agregado, real e planejados resultaram em valores equivalentes. 
 
 ## 3.1.1 Gráficos
 ### Valor Agregado
-![valor agregado](https://i.imgsafe.org/5ed796b45b.png)
-
+[![Valor_AgregadoSprint6.jpg](https://s17.postimg.org/tzlaumbgv/Valor_Agregado_Sprint6.jpg)](https://postimg.org/image/jpivvdll7/)
 * O gráfico do valor agregado avalia os custos planejados, reais e agregados. Ao final da sprint 6, 6 pontos foram completos, os mesmos pontos que foram planejados, aproximando as retas de valor agregado e de valor real. 
 
 ### Performance CPI/SPI
-![performance](https://i.imgsafe.org/5ed7a9369e.png)
+[![CPIxSPISprint6.jpg](https://s22.postimg.org/60cqm9z1t/CPIx_SPISprint6.jpg)](https://postimg.org/image/am8uumkkt/)
 
 * O CPI é calculado pela divisão entre o custo planejado acumulado pelo custo atual acumulado da sprint e o SPI é calculado pelo custo planejado acumulado pelo valor previsto acumulado do projeto. 
 * A partir da observação do gráfico de performance, é observado que os valores do CPI e SPI [continuar]. 
  
 ### Variação CV/SV
-![variacao](https://i.imgsafe.org/5ed7b17dad.png)
+[![CVxSVSprint6.jpg](https://s21.postimg.org/ujfqu7tc7/CVx_SVSprint6.jpg)](https://postimg.org/image/gczzyzigz/)
 
 ### Burndown
 ![Burndown sprint 6](https://i.imgsafe.org/748bb7bd04.png)
