@@ -133,7 +133,9 @@ A partir da análise deste gráfico, percebe-se que houve um aumento significati
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Sprint2Selecao_012.png)
 ### Complexidade por Classes
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Selecao_026.png)
+
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Selecao_027.png)
+
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Selecao_028.png)
 
 ### Análise dos Resultados:
