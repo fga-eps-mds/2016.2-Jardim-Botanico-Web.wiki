@@ -80,6 +80,10 @@
 ## 3.3 Qualidade
 
 ### Cobertura (Rspec)
+[![Rspec_Sprint6.jpg](https://s11.postimg.org/t27uqfqeb/Rspec_Sprint6.jpg)](https://postimg.org/image/ot34o9n4v/)
+
+### Análise dos Resultados:
+A cobertura de testes desta Sprint obteve um pequeno aumento em relação a Sprint 4. O resultado é bastante positivo e acima da meta (90%). O time pretende manter o crescimento da cobertura até a Sprint 6.
 
 ### Rails Bests Pratiques
 [![Selection_005.png](https://s14.postimg.org/61le4kqe9/Selection_005.png)](https://postimg.org/image/z3zo7ecnx/)
