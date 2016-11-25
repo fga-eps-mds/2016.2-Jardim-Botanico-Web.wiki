@@ -50,22 +50,21 @@
 | Reação do cliente com o resultado | |
 # 3. Resultados
 ## 3.1 EVM
-![evm](https://i.imgsafe.org/5eb75bff6e.png)
-## Descrição dos resultados:
+[![EVM_Sprint5.jpg](https://s13.postimg.org/yeoz4g1mf/EVM_Sprint5.jpg)](https://postimg.org/image/3x94cwe9f/)## Descrição dos resultados:
 * Na sprint 5, foi possível terminar todas as histórias prevista para a sprint, inicialmente foram previstos 9 pontos para serem cumpridos e foram completados 10 pontos, sendo 1 dos pontos que entraram com dívida para a próxima Sprint. Abaixamos os pontos planejados, pois como na sprint anterior não foi possível finalizar todas as histórias, achamos necessário planejar de acordo com a sprint anterior. Logo, houve um pico no valor agregado em comparação com o valor real e o valor planejado, estes últimos resultaram com valores equivalentes. 
 
 ## 3.1.1 Gráficos
 ### Valor Agregado
-![valor agregado](https://i.imgsafe.org/5eb7444041.png)
+[![Valor_AgregadoSprint5.jpg](https://s4.postimg.org/w76ovvrv1/Valor_Agregado_Sprint5.jpg)](https://postimg.org/image/59cru577t/)
 * O gráfico do valor agregado avalia os custos planejados, reais e agregados. Ao final da sprint 5, 10 pontos foram completos, 5 dos planejados e 5 de débitos da última sprint, resultando no encontro das três retas, diferentemente da sprint passada. 
 
 ### Performance CPI/SPI
-![performance](https://i.imgsafe.org/5eb74e3ab4.png)
+[![CPIxSPISprint5.jpg](https://s13.postimg.org/ssz8qw9nb/CPIx_SPISprint5.jpg)](https://postimg.org/image/sg7ukprdf/)
 * O CPI é calculado pela divisão entre o custo planejado acumulado pelo custo atual acumulado da sprint e o SPI é calculado pelo custo planejado acumulado pelo valor previsto acumulado do projeto. 
 * A partir da observação do gráfico de performance, é observado que os valores do CPI e SPI obtiveram alterações, pois foram pagos os pontos de débitos da sprint anterior. 
 
 ### Variação CV/SV
-![variação](https://i.imgsafe.org/5eb757fd07.png)
+[![CVxSVSprint5.jpg](https://s21.postimg.org/m95deqf6f/CVx_SVSprint5.jpg)](https://postimg.org/image/v467p93yr/)
 * Analisando o CV e observando o gráfico e a partir da definição do CV como a subtração entre o custo agregado e real, ambos acumulado, podemos dizer que valor gasto com o projeto está igual ao planejado até o momento, pois o seu resultado é 0.
 * Analisando o SV e observando o gráfico  e partir da definição do SV como a subtração entre o custo agregado e o acumulado, ambos acumulados, podemos dizer que o planejamento está como o planejado, diferentemente da sprint passada. 
 
