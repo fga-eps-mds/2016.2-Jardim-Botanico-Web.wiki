@@ -31,4 +31,3 @@ Poucas mudanças foram necessárias no planejamento inicial, porém durante a ex
 
 [![Backlog_6.png](https://s13.postimg.org/nu7qn40t3/Backlog_6.png)](https://postimg.org/image/m2ers7hg3/)
 
-[![BacklogTotal.png](https://s12.postimg.org/nzx4ogznh/Backlog_Total.png)](https://postimg.org/image/ibqtxkvax/)
