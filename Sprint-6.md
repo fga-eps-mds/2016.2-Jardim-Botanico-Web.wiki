@@ -126,11 +126,12 @@ Configurar PDF para gerar
 ![velocity](https://i.imgsafe.org/5edba4b0b0.png)
 
 ## 3.3 Qualidade
+A definição de cada métrica, bem como os indicadores utilizados encontram-se no [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Plano-de-Gerenciamento-de-Qualidade)
 
 ### Cobertura (Rspec)
 [![Rspec_Sprint6.jpg](https://s17.postimg.org/gkc3xxbwf/Rspec_Sprint6.jpg)](https://postimg.org/image/b8x7d7ptn/)
 ### Análise dos Resultados:
-Ao final desta Sprint, a cobertura de testes teve uma pequena baixa em relação a Sprint 5. O time se esforçou bastante para manter a cobertura cima de 90%, e encara este resultado como bastante positivo, gerando valor ao produto.
+Ao final desta Sprint, a cobertura de testes teve uma pequena baixa em relação a Sprint 5. O time se esforçou bastante para manter a cobertura cima de 90%, e encara este resultado como bastante positivo. Apesar da cobertura não ser 100%, o time entende que para obter esse resultado, exigiria um grande esforço que aumentaria os custos do projeto.
 
 ### Rails Bests Pratiques
 [![Selection_021.png](https://s22.postimg.org/rzbxgbmcx/Selection_021.png)](https://postimg.org/image/soupsomwd/)
