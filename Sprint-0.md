@@ -110,8 +110,24 @@ Como foi uma Sprint de Refinação e Análise dos documentos, não houve respons
 | Cliente se oferecer para participar do processo | |
 
 # 3. Resultados
+## 3.1 EVM
+[![EVM.jpg](https://s4.postimg.org/5udxdo0ql/EVM.jpg)](https://postimg.org/image/t8lwplint/)
 
-## 3.1 Qualidade
+### 3.1.1 Gráficos
+#### Valor Agregado
+[![Valor_Agregado.jpg](https://s3.postimg.org/qjf7dvm6b/Valor_Agregado.jpg)](https://postimg.org/image/jsyq4fz0f/)
+
+#### Performance CPI/SPI
+[![CPIxPerformance.jpg](https://s11.postimg.org/vamk27l1v/CPIx_Performance.jpg)](https://postimg.org/image/jy9ykfccv/)
+#### Variação CV/SV
+[![CVxSV.jpg](https://s12.postimg.org/vetprpptp/CVx_SV.jpg)](https://postimg.org/image/m71hb0ird/)
+#### Burndown
+
+
+### 3.2 Velocity
+
+
+## 3.3 Qualidade
 
 A definição de cada métrica, bem como os indicadores utilizados encontram-se no [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Plano-de-Gerenciamento-de-Qualidade)
 
