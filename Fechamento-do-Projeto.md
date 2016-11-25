@@ -1,5 +1,5 @@
 # 1.Resumo da Segunda Release
-
+Para a segunda Release do time responsável pelo desenvolvimento do projeto JBB-Web, composto por integrantes das disciplinas de GPP e MDS, foram utilizadas os métodos de desenvolvimento ágeis, mais especificamente utilizando o SCRUM e o XP. O período dessa release se deu entre 25 de setembro de 2016 até 29 de novembro de 2016.
 
 # 2.Resultado da Segunda Release
 
