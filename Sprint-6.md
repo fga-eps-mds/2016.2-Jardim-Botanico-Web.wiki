@@ -158,6 +158,7 @@ A partir da tabela, observa-se que a complexidade ciclomática dos métodos em g
 ### Stats
 [![Selection_037.png](https://s15.postimg.org/gnq651awb/Selection_037.png)](https://postimg.org/image/lmdojkep3/)
 [![Selection_038.png](https://s21.postimg.org/nxkevip1z/Selection_038.png)](https://postimg.org/image/3q6z37rkj/)
+Com base no gráfico, observa-se que o número de linhas de código (LOC) obteve um pequeno aumento, isso se deve ao escopo dessa Sprint, as histórias técnicas desenvolvidas não visavam acréscimo de novas funcionalidades, então este resultado era esperado. Observa-se que o número de linhas de teste (LOT) manteve-se com o mesmo valor. Em relação a coesão, o número médio de métodos por Controllers aumentou de 6 na Sprint 5 para 7 nessa Sprint. Observa-se que o número médio de métodos por Helpers continuou em 0 nessa Sprint. Isso se deve as refatorações realizadas para melhorar as métricas de arquitetura (Rails Best Pratices), e muitos erros apontados por essa métrica eram de métodos vazios em Helpers. O número médio de métodos para Models não variou. Numa comparação geral entre a Sprint 5 os resultados obtidos foram equivalêntes.
 ### Flay
 [![Selection_039.png](https://s22.postimg.org/6bcp1ottd/Selection_039.png)](https://postimg.org/image/eguqzui25/)
 [![Selection_041.png](https://s22.postimg.org/4mod65hpt/Selection_041.png)](https://postimg.org/image/y1u1f5m99/)
