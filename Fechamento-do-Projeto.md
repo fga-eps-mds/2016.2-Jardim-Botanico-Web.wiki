@@ -21,9 +21,10 @@
 
 ## 3.1. Conhecimento
 ### 3.1.1. Conhecimento Inicial 
-
+![Quadro de Conhecimento](https://uploaddeimagens.com.br/images/000/748/727/original/Quadro_de_Conhecimento.png?1476840308)
 
 ### 3.1.2. Conhecimento Final
+![Quadro de Conhecimento](https://uploaddeimagens.com.br/images/000/748/727/original/Quadro_de_Conhecimento.png?1476840308)
 
 
 ### 3.1.3. Descrição
