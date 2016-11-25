@@ -23,7 +23,7 @@
   * [**Sprint 5**](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-5)
   * [**Sprint 6**](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-6)
 
-[**Fechamento do Projeto**]()
+[**Fechamento do Projeto**](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Fechamento-do-Projeto)
 
 [**Quadro de Conhecimento**](https://docs.google.com/spreadsheets/d/1zDvs-c2f4HCV7XsuQa78Kun6KrcDkiAg--V0hf4kC-I/edit#gid=649207614)
 
