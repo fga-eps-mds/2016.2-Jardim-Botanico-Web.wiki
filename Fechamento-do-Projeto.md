@@ -45,19 +45,19 @@ A partir desta tabela observa-se a evolução no conhecimento de cada membro da 
 # 4. Qualidade
 Para obter informações detalhadas a respeito das métricas, acesse:
 
->[Sprint 0](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-0)
+>[Sprint 0](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-0#33-qualidade)
 
->[Sprint 1](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-1)
+>[Sprint 1](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-1#33-qualidade)
 
->[Sprint 2](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-2)
+>[Sprint 2](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-2#33-qualidade)
 
->[Sprint 3](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-3)
+>[Sprint 3](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-3#33-qualidade)
 
->[Sprint 4](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-4)
+>[Sprint 4](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-4#33-qualidade)
 
->[Sprint 5](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-5)
+>[Sprint 5](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-5#33-qualidade)
 
->[Sprint 6](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-6)
+>[Sprint 6](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Sprint-6#33-qualidade)
 
 
 ## 4.1 Cobertura (Rspec)
