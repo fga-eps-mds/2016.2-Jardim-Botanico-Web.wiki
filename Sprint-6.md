@@ -131,6 +131,11 @@ Configurar PDF para gerar
 [![Selection_025.png](https://s15.postimg.org/4jn134snf/Selection_025.png)](https://postimg.org/image/rl3m8vsav/)
 [![Selection_026.png](https://s12.postimg.org/qgaueqb4d/Selection_026.png)](https://postimg.org/image/pe0nw6sax/)
 
+
+Análise dos Resultados:
+
+Por meio da visualização do gráfico. observa-se que houve um grande aumento nos pontos que apresentam alguma divergência quanto as boas práticas de arquitetura. O gráfico mostra que da Sprint 0 até a Sprint 3 o número de pontos de divergência estava crescendo, porém após as refatorações de código promovidas na Sprint4 e Sprint 5, foi possível reduzir o número de pontos de divergência a 30 pontos, o melhor resultado desde que a medição começou a ser feita. Em contrapartida a este resultado nessa Sprint o número voltou a subir, e avançou para 48.8. O aumento no número de pontos de divergência se deve a presença de um arquivo: user_information.html.erb. Este arquivo é responsável pelo apontamento de 18 pontos. Se subtraírmos estes 18 pontos do indice, voltarímos ao ótimo resulrado alcançado na Sprint 5, de 30 pontos. Neste caso, é necessário checar esse arquivo, no intuíto de se corrigir este problema. 
+
 ### Saikuro
 
 #### Complexidade por Métodos
@@ -153,3 +158,5 @@ Configurar PDF para gerar
 [![Selection_041.png](https://s22.postimg.org/4mod65hpt/Selection_041.png)](https://postimg.org/image/y1u1f5m99/)
 [![Selection_042.png](https://s11.postimg.org/lt1xtf7n7/Selection_042.png)](https://postimg.org/image/5i1tx3v5b/)
 [![Selection_043.png](https://s21.postimg.org/xr5pl2h5z/Selection_043.png)](https://postimg.org/image/xr5pl2h5v/)
+
+
