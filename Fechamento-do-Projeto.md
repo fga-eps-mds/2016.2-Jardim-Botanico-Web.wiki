@@ -11,7 +11,7 @@ Todas as funcionalidades previstas inicialmente para o software foram desenvolvi
 ## 2.2 Tempo
 O projeto está divido em 6 Sprints e teve início no dia 26/09/2016 com a Sprint 0 e finalizou-se no dia 25/11/2016 com a Sprint 6. As sprints tiveram duração fixa de uma semana, porém as Sprints 3 e 6 foram maiores. A Sprint 3 durou duas semanas, e a Sprint 6 durou 4 dias. Abaixo, encontra-se um cronograma detalhado:
 [![Crongrama.jpg](https://s15.postimg.org/8lhzvkdff/Crongrama.jpg)](https://postimg.org/image/d7e43wyyf/)
-[![Crongrama2.jpg](https://s11.postimg.org/uy05bxg3n/Crongrama2.jpg)](https://postimg.org/image/ul8r5qxtr/)
+[![Crongrama2.jpg](https://s21.postimg.org/jg3pe35ev/Crongrama2.jpg)](https://postimg.org/image/wx0nwyfqb/)
 [![Crongrama3.jpg](https://s16.postimg.org/mnilqofr9/Crongrama3.jpg)](https://postimg.org/image/wxl0px5mp/)
 ## 2.3 Custo
 [![EVM_Release.jpg](https://s21.postimg.org/utrt9rmmf/EVM_Release.jpg)](https://postimg.org/image/4lgoke2ir/)
