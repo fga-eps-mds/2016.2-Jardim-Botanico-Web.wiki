@@ -247,7 +247,9 @@ Alguns dos problemas apontados se devem ao fato da existencia de helpers vazios,
 
 #### Complexidade por Classes
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Selecao_021.png)
+
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Selecao_022.png)
+
 ![](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/imgs/Selecao_023.png)
 
 ### Análise dos Resultados: 
