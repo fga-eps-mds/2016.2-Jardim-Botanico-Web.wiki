@@ -80,8 +80,7 @@
 ## 3.3 Qualidade
 
 ### Cobertura (Rspec)
-[![Rspec_Sprint6.jpg](https://s11.postimg.org/t27uqfqeb/Rspec_Sprint6.jpg)](https://postimg.org/image/ot34o9n4v/)
-
+[![rspec_Sprint5.jpg](https://s17.postimg.org/euz3ylzf3/rspec_Sprint5.jpg)](https://postimg.org/image/cqeqxixsb/)
 ### Análise dos Resultados:
 A cobertura de testes desta Sprint obteve um pequeno aumento em relação a Sprint 4. O resultado é bastante positivo e acima da meta (90%). O time pretende manter o crescimento da cobertura até a Sprint 6.
 
