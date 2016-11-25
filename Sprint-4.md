@@ -131,10 +131,15 @@ Por meio das ações de refatoração promovidas, foi possível reduzir o númer
 
 ### Complexidade por Classes
 ![](http://imageshack.com/a/img922/947/STVUJ7.png)
+
 ![](http://imageshack.com/a/img921/8382/LoUStZ.png)
+
 ![](http://imageshack.com/a/img924/6241/QRQw27.png)
+
 ![](http://imageshack.com/a/img921/5880/Edo0DX.png)
+
 ![](http://imageshack.com/a/img922/5932/Gh8No4.png)
+
 ![](http://imageshack.com/a/img924/1322/FSdvtu.png)
 
 ### Análise dos Resultados:
