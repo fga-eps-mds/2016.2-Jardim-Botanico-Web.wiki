@@ -128,7 +128,7 @@ Configurar PDF para gerar
 ## 3.3 Qualidade
 
 ### Cobertura (Rspec)
-
+[![Rspec_Sprint6.jpg](https://s17.postimg.org/gkc3xxbwf/Rspec_Sprint6.jpg)](https://postimg.org/image/b8x7d7ptn/)
 ### Rails Bests Pratiques
 [![Selection_021.png](https://s22.postimg.org/rzbxgbmcx/Selection_021.png)](https://postimg.org/image/soupsomwd/)
 [![Selection_022.png](https://s4.postimg.org/44wpm14zx/Selection_022.png)](https://postimg.org/image/5wpogxocp/)
