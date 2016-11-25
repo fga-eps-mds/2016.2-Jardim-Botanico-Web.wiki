@@ -24,6 +24,8 @@ Poucas mudanças foram necessárias no planejamento inicial, porém durante a ex
 ![sprint 3](https://i.imgsafe.org/896ce9bc32.png)
 ![sprint 4](https://i.imgsafe.org/896d075e28.png)
 
+Total de pontos da sprint: 77
+
 ### 5.2 RoadMap Final
 [![Backlog_0.png](https://s17.postimg.org/9jrtwxc4f/Backlog_0.png)](https://postimg.org/image/7f7gvuahn/)
 
@@ -38,3 +40,5 @@ Poucas mudanças foram necessárias no planejamento inicial, porém durante a ex
 [![Backlog_5.jpg](https://s18.postimg.org/ryc8lmq2x/Backlog_5.jpg)](https://postimg.org/image/ma5xuqlqd/)
 
 [![Backlog_6.png](https://s13.postimg.org/nu7qn40t3/Backlog_6.png)](https://postimg.org/image/m2ers7hg3/)
+
+Total de pontos da sprint: 75
