@@ -122,10 +122,10 @@ Como foi uma Sprint de Refinação e Análise dos documentos, não houve respons
 #### Variação CV/SV
 [![CVxSV.jpg](https://s12.postimg.org/vetprpptp/CVx_SV.jpg)](https://postimg.org/image/m71hb0ird/)
 #### Burndown
-
+[![Burndown.jpg](https://s11.postimg.org/xyfvwx0qb/Burndown.jpg)](https://postimg.org/image/bmi33j1m7/)
 
 ### 3.2 Velocity
-
+[![Velocity.jpg](https://s17.postimg.org/l83itysxb/Velocity.jpg)](https://postimg.org/image/hbq6xz7xn/)
 
 ## 3.3 Qualidade
 
