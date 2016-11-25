@@ -115,8 +115,8 @@ Configurar PDF para gerar
 ![performance](https://i.imgsafe.org/5ed7a9369e.png)
 
 * O CPI é calculado pela divisão entre o custo planejado acumulado pelo custo atual acumulado da sprint e o SPI é calculado pelo custo planejado acumulado pelo valor previsto acumulado do projeto. 
-* A partir da observação do gráfico de performance, é observado que os valores do CPI e SPI obtiveram alterações, pois foram pagos os pontos de débitos da sprint anterior. 
-
+* A partir da observação do gráfico de performance, é observado que os valores do CPI e SPI [continuar]. 
+ 
 ### Variação CV/SV
 ![variacao](https://i.imgsafe.org/5ed7b17dad.png)
 
