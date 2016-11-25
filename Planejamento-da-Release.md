@@ -14,7 +14,9 @@ Papel | Descrição
 
 Obs: As atividades de tracking que diz respeito a controlar as métricas e os custos, além de atualizar a Wiki conforme o projeto está sendo executado são divididas pelos integrantes do time.
 
-## 5. RoadMap
+## 5. RoadMap Inicial X Final
+As Histórias com fundo vermelho foram incluídas e não estavam presentes no planejamento inicial.
+
 [![Backlog_0.png](https://s17.postimg.org/9jrtwxc4f/Backlog_0.png)](https://postimg.org/image/7f7gvuahn/)
 
 [![Backlog_1.jpg](https://s17.postimg.org/6arqqhlcf/Backlog_1.jpg)](https://postimg.org/image/bm6nb77ez/)
