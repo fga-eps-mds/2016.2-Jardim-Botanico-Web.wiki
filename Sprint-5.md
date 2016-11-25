@@ -57,7 +57,7 @@
 ## 3.1.1 Gráficos
 ### Valor Agregado
 ![valor agregado](https://i.imgsafe.org/5eb7444041.png)
-* O gráfico do valor agregado avalia os custos planejados, reais e agregados. Ao final da sprint 5, 9 pontos foram completos, 4 dos planejados e 5 de débitos da última sprint, resultando no encontro das três retas, diferentemente da sprint passada. 
+* O gráfico do valor agregado avalia os custos planejados, reais e agregados. Ao final da sprint 5, 10 pontos foram completos, 5 dos planejados e 5 de débitos da última sprint, resultando no encontro das três retas, diferentemente da sprint passada. 
 
 ### Performance CPI/SPI
 ![performance](https://i.imgsafe.org/5eb74e3ab4.png)
