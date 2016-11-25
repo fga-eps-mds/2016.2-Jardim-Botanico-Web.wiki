@@ -149,3 +149,7 @@ Configurar PDF para gerar
 [![Selection_037.png](https://s15.postimg.org/gnq651awb/Selection_037.png)](https://postimg.org/image/lmdojkep3/)
 [![Selection_038.png](https://s21.postimg.org/nxkevip1z/Selection_038.png)](https://postimg.org/image/3q6z37rkj/)
 ### Flay
+[![Selection_039.png](https://s22.postimg.org/6bcp1ottd/Selection_039.png)](https://postimg.org/image/eguqzui25/)
+[![Selection_041.png](https://s22.postimg.org/4mod65hpt/Selection_041.png)](https://postimg.org/image/y1u1f5m99/)
+[![Selection_042.png](https://s11.postimg.org/lt1xtf7n7/Selection_042.png)](https://postimg.org/image/5i1tx3v5b/)
+[![Selection_043.png](https://s21.postimg.org/xr5pl2h5z/Selection_043.png)](https://postimg.org/image/xr5pl2h5v/)
