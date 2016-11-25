@@ -1,7 +1,7 @@
 # 1. Planejamento da Sprint
 
 ## 1.1 Backlog da Sprint
-O time definiu que a Sprint 0 seria apenas para refatorar e refinar algumas funcionalidades pendentes da Release anterior, portanto, não houve pontuação para essas histórias.
+O time definiu que a Sprint 0 seria apenas para refatorar e refinar algumas funcionalidades pendentes da Release anterior.
 
 ![Backlog da Sprint](https://uploaddeimagens.com.br/images/000/752/694/full/Captura_de_tela_de_2016-10-22_15-43-26.png?1477158307)
 
@@ -87,6 +87,8 @@ Como foi uma Sprint de Refinação e Análise dos documentos, não houve respons
 ## 2.2 Quadro de Pareamento
 ![pareamento-0](https://uploaddeimagens.com.br/images/000/750/408/full/Pareamento-0.png?1476982807)
 ## 2.3 Retrospectiva
+
+Aqui foi feita a retrospectiva de toda a Release 1, o "Gostei" e "Gostaria" de cada membro, para evitar que aconteça as ações que deram errado.
 
 | Gostei | Gostaria |
 |--------|----------|
