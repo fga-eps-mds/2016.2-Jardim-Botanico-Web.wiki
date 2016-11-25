@@ -3,7 +3,7 @@
 ![Backlog da Sprint 6](https://i.imgsafe.org/31a04d1a7a.png)
 
 ## 1.2 Papeis
-
+![papeis](https://s17.postimg.org/qjm5jlq1b/PAPEIS.png)
 ## 1.3. Histórias de Usuário
 
 **TS12 - Refatoração dos mapas**
