@@ -24,12 +24,12 @@
 ![Quadro de Conhecimento](https://uploaddeimagens.com.br/images/000/748/727/original/Quadro_de_Conhecimento.png?1476840308)
 
 ### 3.1.2. Conhecimento Final
-[![quadroConhecimento.png](https://s14.postimg.org/tytgglqld/quadro_Conhecimento.png)](https://postimg.org/image/c8rrvkd0d/)
+[![Quadro.png](https://s16.postimg.org/r8hqjchx1/Quadro.png)](https://postimg.org/image/nc4encwxd/)
 
 
 ### 3.1.3. Descrição
+A partir desta tabela observa-se a evolução no conhecimento de cada membro da equipe, os integrantes concluíram que evoluíram na linguagem de desenvolvimento, em HTML/CSS, Javascript, SQL e em testes. Esta evolução foi construída gradativamente durante todo o projeto. A equipe está muito satisfeita com o conhecimento e experiência adquiridos neste projeto. 
 
- 
 ## 3.2. Pareamento
 
 
@@ -73,3 +73,4 @@
 
 
 # 5. Conclusão
+Com base nos resultados obtidos, concluí-se que o esforço empenhado pelo time proporcionou bons resultados para o cliente, e para o próprio time. A equipe está satisfeita com os resultados obtidos ao longo do semestre, o projeto proporcionou uma experiência para os alunos que nenhuma outra matéria cursada havia proporcionado. O desenvolvimento do trabalho comum cliente real fez toda a diferença para a disciplina. Por fim, o time agradece a toda equipe do Jardim Botânico por participar deste projeto.  
