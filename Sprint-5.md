@@ -51,22 +51,29 @@
 # 3. Resultados
 ## 3.1 EVM
 ![evm](https://i.imgsafe.org/5eb75bff6e.png)
+* Na sprint 5, foram planejados 4 pontos e todos estes 4 foram completos, porém foram completos 9 pontos, pois 5 pontos ficaram de débito da última sprint. 
 
 ## 3.1.1 Gráficos
 ### Valor Agregado
 ![valor agregado](https://i.imgsafe.org/5eb7444041.png)
+* O gráfico do valor agregado avalia os custos planejados, reais e agregados. Ao final da sprint 5, 9 pontos foram completos, 4 dos planejados e 5 de débitos da última sprint, resultando no encontro das três retas, diferentemente da sprint passada. 
 
 ### Performance CPI/SPI
 ![performance](https://i.imgsafe.org/5eb74e3ab4.png)
+* Como o CPI é calculado pela divisão entre o custo planejado acumulado pelo custo atual acumulado da sprint e o SPI é o calculado pelo custo planejado acumulado pelo valor previsto acumulado do projeto. 
+* A partir da observação do gráfico de performance, é observado que os valores do CPI e SPI são iguais a 1, logo o andamento do projeto está ocorrendo como o planejado, diferentemente da sprint passada. 
 
 ### Variação CV/SV
 ![variação](https://i.imgsafe.org/5eb757fd07.png)
+* Analisando o CV e observando o gráfico e a partir da definição do CV como a subtração entre o custo agregado e real, ambos acumulado, podemos dizer que valor gasto com o projeto está igual ao planejado até o momento, pois o seu resultado é 0.
+* Analisando o SV e observando o gráfico  e partir da definição do SV como a subtração entre o custo agregado e o acumulado, ambos acumulados, podemos dizer que o planejamento está como o planejado, diferentemente da sprint passada. 
 
 ### Burndown
 ![Burndown sprint 5](https://i.imgsafe.org/7489081ece.png)
 
 ## 3.2 Velocity
 ![velocity](https://i.imgsafe.org/5eb755d0b7.png)
+* Na sprint 5, foram planejados 4 pontos e todos foram completados, somando com os 5 de débitos da última sprint, totalizaram 9 pontos completados. Avaliando o sprint 0, a sprint 1, a sprint 2, a sprint 3, a sprint 4 e a sprint 5 o nosso velocity acabou diminuindo mais um pouco, resultando em 11.17 pontos, pelo fato do ritmo de trabalho ter diminuído.
 
 ## 3.3 Qualidade
 
