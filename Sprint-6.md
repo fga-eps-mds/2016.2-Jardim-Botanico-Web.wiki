@@ -102,6 +102,8 @@ Configurar PDF para gerar
 # 3. Resultados
 ## 3.1 EVM
 ![evm](https://i.imgsafe.org/5ed7a4912f.png)
+## Descrição dos resultados:
+* Na sprint 6, foi possível terminar todas as histórias prevista para a sprint, inicialmente foram previstos 6 pontos que foram executados com sucesso. Como foi a sprint final antes da entrega do produto, obteve poucas histórias a serem feitas. Portanto, houve o valor agregado, real e planejados resultaram em valores equivalentes. 
 
 ## 3.1.1 Gráficos
 ### Valor Agregado
