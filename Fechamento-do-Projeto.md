@@ -41,7 +41,7 @@ A partir desta tabela observa-se a evolução no conhecimento de cada membro da 
 # 4. Qualidade
 
 ## 4.1 Cobertura (Rspec)
-
+[![rspec_Sprint5.jpg](https://s17.postimg.org/euz3ylzf3/rspec_Sprint5.jpg)](https://postimg.org/image/cqeqxixsb/)
 ## 4.2 Rails Bests Pratiques
 [![Selection_021.png](https://s22.postimg.org/rzbxgbmcx/Selection_021.png)](https://postimg.org/image/soupsomwd/)
 
