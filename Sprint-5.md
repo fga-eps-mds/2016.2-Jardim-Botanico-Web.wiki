@@ -78,11 +78,12 @@
 * Na sprint 5, foram planejados 4 pontos e todos foram completados, somando com os 5 de débitos da última sprint, totalizaram 9 pontos completados. Avaliando o sprint 0, a sprint 1, a sprint 2, a sprint 3, a sprint 4 e a sprint 5 o nosso velocity acabou diminuindo mais um pouco, resultando em 11.17 pontos, pelo fato do ritmo de trabalho ter diminuído.
 
 ## 3.3 Qualidade
+A definição de cada métrica, bem como os indicadores utilizados encontram-se no [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Plano-de-Gerenciamento-de-Qualidade)
 
 ### Cobertura (Rspec)
 [![rspec_Sprint5.jpg](https://s17.postimg.org/euz3ylzf3/rspec_Sprint5.jpg)](https://postimg.org/image/cqeqxixsb/)
 ### Análise dos Resultados:
-A cobertura de testes desta Sprint obteve um pequeno aumento em relação a Sprint 4. O resultado é bastante positivo e acima da meta (90%). O time pretende manter o crescimento da cobertura até a Sprint 6.
+A cobertura de testes desta Sprint obteve um pequeno aumento em relação a Sprint 4. O resultado é bastante positivo e acima da meta (90%). Concluí-se que a equipe alcançou um resultado positivo com essa métrica, esse resultado mostra a evolução do time no desenvolvimento dos testes unitários. O ti* me pretende manter o crescimento da cobertura até a Sprint 6.
 
 ### Rails Bests Pratiques
 [![Selection_005.png](https://s14.postimg.org/61le4kqe9/Selection_005.png)](https://postimg.org/image/z3zo7ecnx/)
