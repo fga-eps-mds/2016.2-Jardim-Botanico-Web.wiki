@@ -9,7 +9,8 @@
 ## 2.2 Tempo
  
 ## 2.3 Custo
-
+[![EVM_Release.jpg](https://s21.postimg.org/utrt9rmmf/EVM_Release.jpg)](https://postimg.org/image/4lgoke2ir/)
+[![EVM_Release_2.jpg](https://s22.postimg.org/qt4jm4p8x/EVM_Release_2.jpg)](https://postimg.org/image/56pj53qod/)
 ## 2.4 Burndown da Release
 [![Burndown_Release.jpg](https://s17.postimg.org/systgjdcv/Burndown_Release.jpg)](https://postimg.org/image/r6zulmtzv/)
 
