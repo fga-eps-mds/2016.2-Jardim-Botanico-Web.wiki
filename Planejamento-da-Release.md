@@ -17,6 +17,14 @@ Obs: As atividades de tracking que diz respeito a controlar as métricas e os cu
 ## 5. RoadMap Inicial X Final
 Poucas mudanças foram necessárias no planejamento inicial, porém durante a execução do projeto o time notou a necessidade de replanejar a Sprint 5. Isso se deve ao fato de que na Sprint 4, duas histórias "TS04 - Testes de Aceitação", e a história "TS07 - Internacionalização" não foram concluídas. Neste caso, essas histórias entraram como dívida para a Sprint 5. 
 
+### 5.1 RoadMap Inicial
+![sprint 0](https://i.imgsafe.org/896cc394dd.png)
+![sprint 1](https://i.imgsafe.org/896cd5a54e.png)
+![sprint 2](https://i.imgsafe.org/896ce0f163.png)
+![sprint 3](https://i.imgsafe.org/896ce9bc32.png)
+![sprint 4](https://i.imgsafe.org/896d075e28.png)
+
+### 5.2 RoadMap Final
 [![Backlog_0.png](https://s17.postimg.org/9jrtwxc4f/Backlog_0.png)](https://postimg.org/image/7f7gvuahn/)
 
 [![Backlog_1.jpg](https://s17.postimg.org/6arqqhlcf/Backlog_1.jpg)](https://postimg.org/image/bm6nb77ez/)
@@ -30,4 +38,3 @@ Poucas mudanças foram necessárias no planejamento inicial, porém durante a ex
 [![Backlog_5.jpg](https://s18.postimg.org/ryc8lmq2x/Backlog_5.jpg)](https://postimg.org/image/ma5xuqlqd/)
 
 [![Backlog_6.png](https://s13.postimg.org/nu7qn40t3/Backlog_6.png)](https://postimg.org/image/m2ers7hg3/)
-
