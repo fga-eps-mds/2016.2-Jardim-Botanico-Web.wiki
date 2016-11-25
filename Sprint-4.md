@@ -73,22 +73,30 @@ Critérios de aceitação
 # 3. Resultados
 ## 3.1 EVM
 ![evm](https://i.imgsafe.org/5eaed52e5a.png)
+## Descrição dos resultados:
+* Na sprint 4, não conseguimos terminar todas as histórias prevista para a sprint, inicialmente foram previstos 13 pontos para serem cumpridos, porém apenas 8 destes foram completados. Planejamos que conseguiríamos realizar o mesmo número de pontos da sprint passada, porém não foi possível, por serem histórias técnicas de uma demanda técnica diferenciada e fatores extra disciplina. Logo, isso resultou na diminuição do valor agregado e do custo real em comparação ao valor planejado, tanto da sprint, quanto do acumulado do projeto. 
 
 ## 3.1.1 Gráficos
 ### Valor Agregado
 ![valor agregado](https://i.imgsafe.org/5ea172d02b.png)
+* O gráfico do valor agregado avalia os custos planejados, reais e agregados. Ao final da sprint 4, a reta do valor agregado e custo real do projeto ficaram abaixo da reta do valor planejado, pois nem todas as histórias planejadas foram completas.
 
 ### Performance CPI/SPI
 ![performance](https://i.imgsafe.org/5ea17b5763.png)
+* Como o CPI é calculado pela divisão entre o custo planejado acumulado pelo custo atual acumulado da sprint e o SPI é o calculado pelo custo planejado acumulado pelo valor previsto acumulado do projeto. 
+* A partir da observação do gráfico de performance, é observado que o valor do CPI continuou 1, pois é o valor agregado e real continuam iguais, porém o SPI (índice de performance planejado) diminuiu para 0,92, significando que entregamos menos do que o planejado. 
 
 ### Variação CV/SV
 ![variação](https://i.imgsafe.org/5ea1854ad8.png)
+* Analisando o CV e observando o gráfico e a partir da definição do CV como a subtração entre o custo agregado e real, ambos acumulado, podemos dizer que valor gasto com o projeto está igual ao planejado até o momento, pois o seu resultado é 0.
+* Analisando o SV e observando o gráfico  e partir da definição do SV como a subtração entre o custo agregado e o acumulado, logo o valor ficou negativo, resultando em R$6.039,18. Significando uma variação no cronograma.
 
 ### Burndown
 ![Burndown sprint 4](https://i.imgsafe.org/748609b6e8.png)
 
 ## 3.2 Velocity
 ![Captura de Tela 2016-11-12 ?s 14.58.40.png](https://i.imgsafe.org/5ea16c98c2.png)
+* Na sprint 4, foram planejados 13 pontos, porém apenas 8 foram completando, avaliando o sprint 0, a sprint 1, a sprint 2, a sprint 3 e a sprint 4, o nosso velocity acabou diminuindo em relação a sprint 3, resultando em 11.6 pontos, o menor valor até o momento do projeto, pelo fato de todas as histórias planejadas terem sido finalizadas. 
 
 ## 3.3 Qualidade
 A definição de cada métrica, bem como os indicadores utilizados encontram-se no [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki/Plano-de-Gerenciamento-de-Qualidade)
