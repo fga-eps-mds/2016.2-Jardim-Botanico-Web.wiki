@@ -29,4 +29,4 @@ As Histórias com fundo vermelho foram incluídas e não estavam presentes no pl
 
 [![Backlog_5.jpg](https://s18.postimg.org/ryc8lmq2x/Backlog_5.jpg)](https://postimg.org/image/ma5xuqlqd/)
 
-
+[![Backlog_6.png](https://s13.postimg.org/nu7qn40t3/Backlog_6.png)](https://postimg.org/image/m2ers7hg3/)
