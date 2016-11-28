@@ -40,4 +40,4 @@
 ### Apresentações
 [**Release 1**](https://docs.google.com/presentation/d/1dIBCXae9ozvTlZtB-AvxQlPU1jaNujJecf43CpVqOl4/edit#slide=id.g173875182f_11_9)
 
-[**Release 2**](https://github.com/fga-gpp-mds/2016.2-Time06-Jardim-Botanico-Web/wiki/)
+[**Release 2**](https://docs.google.com/presentation/d/1Zx8NlyEt3ab04oCKHBcqyy-bASKzttwZJEyRF-nc9v0/edit#slide=id.g19cfb80c4d_0_73)
