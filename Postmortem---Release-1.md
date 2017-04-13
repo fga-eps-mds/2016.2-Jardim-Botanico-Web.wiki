@@ -24,7 +24,7 @@ Este documento mostra os pontos positivos e negativos da primeira release do pro
   * "Vocês não tem nada, ta tudo atrasado"
   * "Vocês acham que eu to estressado? Vocês nunca me viram estressado"
   * "Vocês tão muito f*didos"
-  * "O Ygor que matar vocês"
+  * "O Ygor quer matar vocês"
   * "São 2:15 França"
   * "Cadê o França?"
   * "Não gosta de Pizza"
