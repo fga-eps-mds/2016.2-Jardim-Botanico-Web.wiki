@@ -19,3 +19,15 @@ Este documento mostra os pontos positivos e negativos da primeira release do pro
   * Comunicação
   * Gerenciamento do tempo
   * Planejamento
+* Frases do Daniel:
+  * "Gente, quero saber uma coisa. Eu vou ter que codar!?!"
+  * "Vocês não tem nada, ta tudo atrasado"
+  * "Vocês acham que eu to estressado? Vocês nunca me viram estressado"
+  * "Vocês tão muito f*didos"
+  * "O Ygor que matar vocês"
+  * "São 2:15 França"
+  * "Cadê o França?"
+  * "Não gosta de Pizza"
+  * "Oq que eu falei Nicacio?"
+  * "Com 15 anos ele tava fazendo filho"
+ 
